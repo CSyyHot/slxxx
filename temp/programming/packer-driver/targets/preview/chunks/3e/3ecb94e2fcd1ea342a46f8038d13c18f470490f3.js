@@ -1,0 +1,35 @@
+System.register(["cc"], function (_export, _context) {
+  "use strict";
+
+  var _cclegacy, _crd, ElimLocColor;
+
+  return {
+    setters: [function (_cc) {
+      _cclegacy = _cc.cclegacy;
+    }],
+    execute: function () {
+      _crd = true;
+
+      _cclegacy._RF.push({}, "f991cLHjVhOIZtZz95HdSNi", "GameConfig", undefined);
+
+      _export("ElimLocColor", ElimLocColor = /*#__PURE__*/function (ElimLocColor) {
+        ElimLocColor["None"] = "\u6A59\u8272";
+        ElimLocColor["Orange"] = "\u6A59\u8272";
+        ElimLocColor["Pink"] = "\u7C89\u8272";
+        ElimLocColor["Purple"] = "\u7D2B\u8272";
+        ElimLocColor["Red"] = "\u7EA2\u8272";
+        ElimLocColor["Green"] = "\u7EFF\u8272";
+        ElimLocColor["BluePurple"] = "\u84DD\u7D2B\u8272";
+        ElimLocColor["Blue"] = "\u84DD\u8272";
+        ElimLocColor["Brown"] = "\u8910\u8272";
+        ElimLocColor["Gold"] = "\u91D1\u8272";
+        return ElimLocColor;
+      }({}));
+
+      _cclegacy._RF.pop();
+
+      _crd = false;
+    }
+  };
+});
+//# sourceMappingURL=3ecb94e2fcd1ea342a46f8038d13c18f470490f3.js.map

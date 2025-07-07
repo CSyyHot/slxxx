@@ -1,0 +1,106 @@
+import { _decorator, Component, Prefab } from "cc";
+import EventName from "../../common/EventName";
+import Item_ElimLoc from "../item/Item_ElimLoc";
+import Item_Sprite from "../item/Item_Sprite";
+import Item_bubble from "../item/Item_bubble";
+import { v2, tween } from "cc";
+import { v3 } from "cc";
+import { Node } from "cc";
+import { oops } from "../../../../extensions/oops-plugin-framework/assets/core/Oops";
+import { PoolType } from "../../common/PoolType";
+import { GameComponent } from "../../../../extensions/oops-plugin-framework/assets/module/common/GameComponent";
+import { instantiate } from "cc";
+
+const { ccclass, property, inspector } = _decorator;
+
+@ccclass
+export default class UI_Game extends GameComponent {
+    @property(Node)
+    levelNode: Node = new Node();
+    @property(Node)
+    elimNode: Node = new Node();;
+    @property(Item_ElimLoc)
+    commonNode: Item_ElimLoc = new Item_ElimLoc();
+    @property(Prefab)
+    prefabElim: Prefab = new Prefab();
+    @property(Prefab)
+    prefabSprite: Prefab = new Prefab();
+
+    protected onLoad(): void {
+        this.addEvent();
+    }
+
+    private addEvent() {
+        oops.message.on(EventName.GAME_BUBBLE_BOOM, this.onHandler, this);
+    }
+
+    protected start(): void {
+        oops.pool.preload(30, PoolType.Item_ElimLoc, 'game');
+        oops.pool.preload(30, PoolType.Item_Sprite, 'game');
+        this.createPrefabNodeAsync(`level/level${1}`, 'game').then((node) => {
+            this.levelNode.addChild(node);
+        });
+    }
+
+    protected onHandler(event: string, arg: any) {
+        switch (event) {
+            case EventName.GAME_BUBBLE_BOOM:
+                this.onGetBubbleBoom(arg);
+                break;
+        }
+    }
+
+    private onGetBubbleBoom(bubble: Item_bubble) {
+        let roots = this.elimNode.getComponentsInChildren(Item_ElimLoc);
+        let bubbleRoot = bubble.getBubbleRoot();
+        let sprites = bubbleRoot.getComponentsInChildren(Item_Sprite);
+        let call:Function = () => { bubble.remove()}
+        for (let i = 0; i < sprites.length; i++) {
+            let sp = sprites[i];
+            let el = roots.find(elim => elim.checkCanMove(sp));
+            let callback:Function = i == sprites.length - 1 ? call : ()=>{};
+            if (el) {
+                this.move(el, sp, callback);
+            }
+            else {
+                this.move(this.commonNode, sp, callback);
+            }
+        }
+    }
+
+
+    private moveToElimLoc(bubble: Item_bubble) {
+
+
+    }
+
+    private move(tree: Item_ElimLoc, sp: Item_Sprite, callback: Function) {
+        // let items = instantiate(this.prefabSprite);
+
+        tree.pushCorlor(sp.color);
+        let node = sp.node;
+        let spPos = node.uiTransform.convertToWorldSpaceAR(v3(0, 0));
+        let spWPos = tree.node.uiTransform.convertToNodeSpaceAR(spPos);
+        let aimPoslc = tree.getNowLocation();
+        let aimPosWd = tree.node.uiTransform.convertToWorldSpaceAR(aimPoslc);
+        let aimPos = node.parent?.uiTransform.convertToNodeSpaceAR(aimPosWd);
+        let bubble = sp.node.parent?.getComponent(Item_bubble);
+
+
+        tween(node).to(1, { position: aimPos }).call(() => {
+            let color = sp.color
+            let item = oops.pool.show(PoolType.Item_Sprite);
+            item.setScale(v3(0.5, 0.5, 0.5))
+            let cmp = item.getComponent(Item_Sprite);
+            if (cmp) {
+                tree.pushToRoot(cmp, aimPoslc);
+                console.log(color);
+                cmp.init(color);
+                callback && callback();
+            }
+        }).start();
+
+
+    }
+
+}

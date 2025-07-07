@@ -1,0 +1,1 @@
+{"version":3,"sources":["file:///Users/coco/Documents/creator/oops-framework/assets/script/game/role/RoleEvent.ts"],"names":["RoleEvent"],"mappings":";;;;;;;;;;;;;;AAAA;2BACYA,S,0BAAAA,S;AAAAA,QAAAA,S;eAAAA,S","sourcesContent":["/** 角色模块全局事件 */\r\nexport enum RoleEvent {\r\n    /** 修改职业事件 */\r\n    ChangeJob = \"ChangeJob\"\r\n}"]}
