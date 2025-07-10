@@ -1,663 +1,0 @@
-2025-6-18 21:31:11-log: Cannot access game frame or container.
-2025-6-18 21:31:11-debug: asset-db:require-engine-code (1565ms)
-2025-6-18 21:31:12-log: meshopt wasm decoder initialized
-2025-6-18 21:31:12-log: [box2d]:box2d wasm lib loaded.
-2025-6-18 21:31:12-log: [bullet]:bullet wasm lib loaded.
-2025-6-18 21:31:12-log: Cocos Creator v3.8.5
-2025-6-18 21:31:14-debug: [Assets Memory track]: asset-db-plugin-register: builder start:86.00MB, end 179.20MB, increase: 93.20MB
-2025-6-18 21:31:14-debug: [Assets Memory track]: asset-db-plugin-register: project start:122.21MB, end 176.27MB, increase: 54.06MB
-2025-6-18 21:31:14-debug: [Assets Memory track]: asset-db:worker-init: initPlugin start:121.89MB, end 176.30MB, increase: 54.41MB
-2025-6-18 21:31:12-log: Using legacy pipeline
-2025-6-18 21:31:12-log: Forward render pipeline initialized.
-2025-6-18 21:31:12-debug: [Assets Memory track]: asset-db:worker-init: initEngine start:29.26MB, end 121.48MB, increase: 92.22MB
-2025-6-18 21:31:14-debug: asset-db:worker-init: initPlugin (2230ms)
-2025-6-18 21:31:14-debug: [Assets Memory track]: asset-db:worker-init start:29.25MB, end 176.41MB, increase: 147.15MB
-2025-6-18 21:31:14-debug: Run asset db hook programming:beforePreStart ...
-2025-6-18 21:31:14-debug: Run asset db hook programming:beforePreStart success!
-2025-6-18 21:31:14-debug: Run asset db hook engine-extends:beforePreStart ...
-2025-6-18 21:31:14-debug: Run asset db hook engine-extends:beforePreStart success!
-2025-6-18 21:31:14-debug: asset-db:worker-init (3997ms)
-2025-6-18 21:31:14-debug: asset-db-hook-programming-beforePreStart (107ms)
-2025-6-18 21:31:14-debug: asset-db-hook-engine-extends-beforePreStart (106ms)
-2025-6-18 21:31:14-debug: Preimport db internal success
-2025-6-18 21:31:14-debug: Preimport db assets success
-2025-6-18 21:31:14-debug: Preimport db oops-framework success
-2025-6-18 21:31:14-debug: Run asset db hook programming:afterPreStart ...
-2025-6-18 21:31:14-debug: starting packer-driver...
-2025-6-18 21:31:15-debug: initialize scripting environment...
-2025-6-18 21:31:15-debug: [[Executor]] prepare before lock
-2025-6-18 21:31:15-debug: Set detail map pack:///resolution-detail-map.json: {}
-2025-6-18 21:31:15-debug: [[Executor]] prepare after unlock
-2025-6-18 21:31:15-debug: Run asset db hook programming:afterPreStart success!
-2025-6-18 21:31:15-debug: Run asset db hook engine-extends:afterPreStart ...
-2025-6-18 21:31:15-debug: Run asset db hook engine-extends:afterPreStart success!
-2025-6-18 21:31:15-debug: [Assets Memory track]: asset-db:worker-init: preStart start:176.42MB, end 181.67MB, increase: 5.25MB
-2025-6-18 21:31:15-debug: Start up the 'internal' database...
-2025-6-18 21:31:15-debug: asset-db-hook-programming-afterPreStart (1010ms)
-2025-6-18 21:31:15-debug: asset-db:worker-effect-data-processing (464ms)
-2025-6-18 21:31:15-debug: asset-db-hook-engine-extends-afterPreStart (464ms)
-2025-6-18 21:31:15-debug: [Assets Memory track]: asset-db:worker-startup-database[internal] start:176.50MB, end 192.88MB, increase: 16.38MB
-2025-6-18 21:31:15-debug: Start up the 'assets' database...
-2025-6-18 21:31:15-debug: asset-db:worker-startup-database[internal] (1386ms)
-2025-6-18 21:31:15-debug: [Assets Memory track]: asset-db:worker-startup-database[assets] start:178.60MB, end 194.60MB, increase: 16.00MB
-2025-6-18 21:31:15-debug: Start up the 'oops-framework' database...
-2025-6-18 21:31:15-debug: asset-db:worker-startup-database[assets] (1222ms)
-2025-6-18 21:31:15-debug: [Assets Memory track]: asset-db:worker-startup-database[oops-framework] start:180.30MB, end 194.88MB, increase: 14.58MB
-2025-6-18 21:31:15-debug: [Assets Memory track]: asset-db:worker-init: startup start:181.69MB, end 194.89MB, increase: 13.20MB
-2025-6-18 21:31:15-debug: lazy register asset handler json
-2025-6-18 21:31:15-debug: lazy register asset handler spine-data
-2025-6-18 21:31:15-debug: lazy register asset handler dragonbones
-2025-6-18 21:31:15-debug: lazy register asset handler dragonbones-atlas
-2025-6-18 21:31:15-debug: lazy register asset handler terrain
-2025-6-18 21:31:15-debug: lazy register asset handler javascript
-2025-6-18 21:31:15-debug: lazy register asset handler typescript
-2025-6-18 21:31:15-debug: lazy register asset handler scene
-2025-6-18 21:31:15-debug: lazy register asset handler prefab
-2025-6-18 21:31:15-debug: lazy register asset handler sprite-frame
-2025-6-18 21:31:15-debug: lazy register asset handler text
-2025-6-18 21:31:15-debug: lazy register asset handler buffer
-2025-6-18 21:31:15-debug: lazy register asset handler image
-2025-6-18 21:31:15-debug: lazy register asset handler sign-image
-2025-6-18 21:31:15-debug: lazy register asset handler alpha-image
-2025-6-18 21:31:15-debug: lazy register asset handler texture
-2025-6-18 21:31:15-debug: lazy register asset handler texture-cube
-2025-6-18 21:31:15-debug: lazy register asset handler erp-texture-cube
-2025-6-18 21:31:15-debug: lazy register asset handler render-texture
-2025-6-18 21:31:15-debug: lazy register asset handler texture-cube-face
-2025-6-18 21:31:15-debug: lazy register asset handler rt-sprite-frame
-2025-6-18 21:31:15-debug: lazy register asset handler gltf
-2025-6-18 21:31:15-debug: lazy register asset handler gltf-mesh
-2025-6-18 21:31:15-debug: lazy register asset handler gltf-animation
-2025-6-18 21:31:15-debug: lazy register asset handler gltf-skeleton
-2025-6-18 21:31:15-debug: lazy register asset handler gltf-material
-2025-6-18 21:31:15-debug: lazy register asset handler gltf-scene
-2025-6-18 21:31:15-debug: lazy register asset handler gltf-embeded-image
-2025-6-18 21:31:15-debug: lazy register asset handler fbx
-2025-6-18 21:31:15-debug: lazy register asset handler material
-2025-6-18 21:31:15-debug: lazy register asset handler physics-material
-2025-6-18 21:31:15-debug: lazy register asset handler effect
-2025-6-18 21:31:15-debug: lazy register asset handler effect-header
-2025-6-18 21:31:15-debug: lazy register asset handler audio-clip
-2025-6-18 21:31:15-debug: lazy register asset handler *
-2025-6-18 21:31:15-debug: lazy register asset handler animation-clip
-2025-6-18 21:31:15-debug: lazy register asset handler animation-graph-variant
-2025-6-18 21:31:15-debug: lazy register asset handler animation-mask
-2025-6-18 21:31:15-debug: lazy register asset handler ttf-font
-2025-6-18 21:31:15-debug: lazy register asset handler bitmap-font
-2025-6-18 21:31:15-debug: lazy register asset handler particle
-2025-6-18 21:31:15-debug: lazy register asset handler tiled-map
-2025-6-18 21:31:15-debug: lazy register asset handler label-atlas
-2025-6-18 21:31:15-debug: lazy register asset handler render-pipeline
-2025-6-18 21:31:15-debug: lazy register asset handler sprite-atlas
-2025-6-18 21:31:15-debug: lazy register asset handler render-flow
-2025-6-18 21:31:15-debug: lazy register asset handler directory
-2025-6-18 21:31:15-debug: lazy register asset handler instantiation-material
-2025-6-18 21:31:15-debug: lazy register asset handler instantiation-mesh
-2025-6-18 21:31:15-debug: lazy register asset handler instantiation-skeleton
-2025-6-18 21:31:15-debug: lazy register asset handler instantiation-animation
-2025-6-18 21:31:15-debug: lazy register asset handler video-clip
-2025-6-18 21:31:15-debug: lazy register asset handler render-stage
-2025-6-18 21:31:15-debug: lazy register asset handler animation-graph
-2025-6-18 21:31:15-debug: lazy register asset handler auto-atlas
-2025-6-18 21:31:15-debug: asset-db:worker-startup-database[oops-framework] (1232ms)
-2025-6-18 21:31:15-debug: asset-db:start-database (1458ms)
-2025-6-18 21:31:15-debug: asset-db:ready (9086ms)
-2025-6-18 21:31:15-debug: init worker message success
-2025-6-18 21:31:16-debug: [Build Memory track]: builder:worker-init start:193.10MB, end 204.55MB, increase: 11.45MB
-2025-6-18 21:31:16-debug: programming:execute-script (1ms)
-2025-6-18 21:31:16-debug: builder:worker-init (883ms)
-2025-6-18 21:31:21-debug: refresh db internal success
-2025-6-18 21:31:21-debug: refresh db assets success
-2025-6-18 21:31:21-debug: refresh db oops-framework success
-2025-6-18 21:31:21-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:31:21-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:31:21-debug: asset-db:refresh-all-database (63ms)
-2025-6-18 21:31:21-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:31:21-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
-2025-6-18 21:36:20-debug: refresh db internal success
-2025-6-18 21:36:20-debug: refresh db assets success
-2025-6-18 21:36:20-debug: refresh db oops-framework success
-2025-6-18 21:36:20-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:36:20-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:36:20-debug: asset-db:refresh-all-database (72ms)
-2025-6-18 21:36:20-debug: asset-db:worker-effect-data-processing (2ms)
-2025-6-18 21:36:20-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
-2025-6-18 21:36:26-debug: refresh db internal success
-2025-6-18 21:36:26-debug: refresh db assets success
-2025-6-18 21:36:26-debug: refresh db oops-framework success
-2025-6-18 21:36:26-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:36:26-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:36:26-debug: asset-db:refresh-all-database (67ms)
-2025-6-18 21:36:26-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:36:26-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:37:00-debug: refresh db internal success
-2025-6-18 21:37:00-debug: refresh db assets success
-2025-6-18 21:37:00-debug: refresh db oops-framework success
-2025-6-18 21:37:00-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:37:00-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:37:00-debug: asset-db:refresh-all-database (55ms)
-2025-6-18 21:37:00-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:37:00-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:37:35-debug: refresh db internal success
-2025-6-18 21:37:35-debug: refresh db assets success
-2025-6-18 21:37:35-debug: refresh db oops-framework success
-2025-6-18 21:37:35-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:37:35-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:37:35-debug: asset-db:refresh-all-database (54ms)
-2025-6-18 21:37:35-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:37:35-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:38:10-debug: refresh db internal success
-2025-6-18 21:38:10-debug: refresh db assets success
-2025-6-18 21:38:10-debug: refresh db oops-framework success
-2025-6-18 21:38:10-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:38:10-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:38:10-debug: asset-db:refresh-all-database (55ms)
-2025-6-18 21:38:10-debug: asset-db:worker-effect-data-processing (2ms)
-2025-6-18 21:38:10-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
-2025-6-18 21:39:17-debug: refresh db internal success
-2025-6-18 21:39:17-debug: refresh db assets success
-2025-6-18 21:39:17-debug: refresh db oops-framework success
-2025-6-18 21:39:17-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:39:17-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:39:17-debug: asset-db:refresh-all-database (58ms)
-2025-6-18 21:39:17-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:39:17-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:39:46-debug: refresh db internal success
-2025-6-18 21:39:46-debug: refresh db assets success
-2025-6-18 21:39:46-debug: refresh db oops-framework success
-2025-6-18 21:39:46-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:39:46-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:39:46-debug: asset-db:refresh-all-database (57ms)
-2025-6-18 21:39:46-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:39:46-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:40:19-debug: refresh db internal success
-2025-6-18 21:40:19-debug: refresh db assets success
-2025-6-18 21:40:19-debug: refresh db oops-framework success
-2025-6-18 21:40:19-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:40:19-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:40:19-debug: asset-db:refresh-all-database (50ms)
-2025-6-18 21:40:19-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:40:28-debug: refresh db internal success
-2025-6-18 21:40:28-debug: refresh db assets success
-2025-6-18 21:40:28-debug: refresh db oops-framework success
-2025-6-18 21:40:28-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:40:28-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:40:28-debug: asset-db:refresh-all-database (57ms)
-2025-6-18 21:40:28-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:40:28-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:40:35-debug: refresh db internal success
-2025-6-18 21:40:35-debug: refresh db assets success
-2025-6-18 21:40:35-debug: refresh db oops-framework success
-2025-6-18 21:40:35-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:40:35-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:40:35-debug: asset-db:refresh-all-database (52ms)
-2025-6-18 21:40:35-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:40:35-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:41:14-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:41:14-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (10ms)
-2025-6-18 21:41:45-debug: refresh db internal success
-2025-6-18 21:41:45-debug: refresh db assets success
-2025-6-18 21:41:45-debug: refresh db oops-framework success
-2025-6-18 21:41:45-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:41:45-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:41:45-debug: asset-db:refresh-all-database (59ms)
-2025-6-18 21:41:45-debug: asset-db:worker-effect-data-processing (2ms)
-2025-6-18 21:41:45-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
-2025-6-18 21:41:52-debug: refresh db internal success
-2025-6-18 21:41:52-debug: refresh db assets success
-2025-6-18 21:41:52-debug: refresh db oops-framework success
-2025-6-18 21:41:52-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:41:52-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:41:52-debug: asset-db:refresh-all-database (55ms)
-2025-6-18 21:41:52-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:41:52-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:46:36-debug: refresh db internal success
-2025-6-18 21:46:36-debug: refresh db assets success
-2025-6-18 21:46:36-debug: refresh db oops-framework success
-2025-6-18 21:46:36-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:46:36-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:46:36-debug: asset-db:refresh-all-database (59ms)
-2025-6-18 21:46:36-debug: asset-db:worker-effect-data-processing (2ms)
-2025-6-18 21:46:36-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
-2025-6-18 21:50:14-debug: refresh db internal success
-2025-6-18 21:50:14-debug: refresh db assets success
-2025-6-18 21:50:14-debug: refresh db oops-framework success
-2025-6-18 21:50:14-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:50:14-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:50:14-debug: asset-db:refresh-all-database (49ms)
-2025-6-18 21:50:14-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:50:53-debug: refresh db internal success
-2025-6-18 21:50:53-debug: refresh db assets success
-2025-6-18 21:50:54-debug: refresh db oops-framework success
-2025-6-18 21:50:54-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:50:54-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:50:54-debug: asset-db:refresh-all-database (61ms)
-2025-6-18 21:50:54-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:50:54-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/叶形.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/五边形.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/十字.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/圆三角.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/六边形.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/十字.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/圆三角.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/五边形.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/叶形.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/六边形.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/十字.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/圆三角.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/五边形.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/叶形.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/六边形.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/大方.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/大圆.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/小圆.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/小六边形 .pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/小方.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/大方.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/小圆.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/大圆.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/小六边形 .png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/小方.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/大方.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/小圆.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/大圆.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/小六边形 .png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/小方.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/短条.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/等边三角.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/小矩形.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/长条.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/骨头.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/等边三角.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/长条.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/短条.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/小矩形.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/等边三角.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/长条.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/短条.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/小矩形.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/骨头.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/board/骨头.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:11-debug: asset-db:reimport-assetef93b588-7b7d-4092-8da0-0dcbcb79d90c (486ms)
-2025-6-18 21:51:11-debug: asset-db:reimport-asset6fe50622-a304-487b-bf56-b91b71c1c5ac (484ms)
-2025-6-18 21:51:11-debug: asset-db:reimport-assete8e4f18c-a2a2-44fd-941b-c1f1b8d1038e (483ms)
-2025-6-18 21:51:11-debug: asset-db:reimport-asset7c995ac2-5c2f-411f-a83f-886b32907143 (482ms)
-2025-6-18 21:51:11-debug: asset-db:reimport-assetfd70ef7e-d8df-43bb-b203-8cbab497d37e (482ms)
-2025-6-18 21:51:11-debug: asset-db:reimport-asset5f91aba1-d62d-4c7a-86dd-6cb316a5b8c2 (481ms)
-2025-6-18 21:51:11-debug: asset-db:reimport-assetdf56ce9f-8db8-4cba-b209-e61eb73ad6af (480ms)
-2025-6-18 21:51:11-debug: asset-db:reimport-asset9f46bf23-3216-4fa8-a8f6-d2c904505771 (480ms)
-2025-6-18 21:51:11-debug: asset-db:reimport-assetc8124c19-de6e-43d3-b0fa-8ca11e59d768 (479ms)
-2025-6-18 21:51:11-debug: asset-db:reimport-assete647d986-d04d-41c0-a753-f2efec0da06d (478ms)
-2025-6-18 21:51:11-debug: asset-db:reimport-asseta0bc00f7-3370-43c2-9857-95be3ec299ad (477ms)
-2025-6-18 21:51:11-debug: asset-db:reimport-asset855329fb-4a4a-4d2d-a0e1-7e8b35af2dec (476ms)
-2025-6-18 21:51:11-debug: asset-db:reimport-asset64d76972-982e-4932-908d-725bd48394c9 (476ms)
-2025-6-18 21:51:11-debug: asset-db:reimport-asset97e6190f-3252-4c27-b22d-34421dc145f2 (475ms)
-2025-6-18 21:51:11-debug: asset-db:reimport-asset21bac4e0-e392-4076-80e8-74592fd549be (474ms)
-2025-6-18 21:51:21-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/gameview/downleave.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:21-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/gameview/中间树枝.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:21-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/gameview/小树枝.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:21-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/gameview/upleave.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:21-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/gameview/downleave.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:21-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/gameview/中间树枝.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:21-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/gameview/小树枝.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:21-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/gameview/upleave.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:21-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/gameview/downleave.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:21-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/gameview/中间树枝.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:21-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/gameview/小树枝.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:21-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/gameview/upleave.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 21:51:21-debug: asset-db:reimport-asset674fe510-87a8-4254-b119-8d109a52c330 (35ms)
-2025-6-18 21:51:21-debug: asset-db:reimport-assete10b3a34-0806-440f-9e9b-d840d9379e04 (34ms)
-2025-6-18 21:51:21-debug: asset-db:reimport-assetebe0e99b-9be5-4399-891e-e88d1e73c1b7 (32ms)
-2025-6-18 21:51:21-debug: asset-db:reimport-asset78918019-2889-4697-ba51-e41a45272b87 (33ms)
-2025-6-18 21:51:51-debug: refresh db internal success
-2025-6-18 21:51:51-debug: refresh db assets success
-2025-6-18 21:51:51-debug: refresh db oops-framework success
-2025-6-18 21:51:51-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:51:51-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:51:51-debug: asset-db:refresh-all-database (56ms)
-2025-6-18 21:51:51-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:51:51-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:52:05-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:52:05-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (10ms)
-2025-6-18 21:52:18-debug: refresh db internal success
-2025-6-18 21:52:18-debug: refresh db assets success
-2025-6-18 21:52:18-debug: refresh db oops-framework success
-2025-6-18 21:52:18-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:52:18-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:52:18-debug: asset-db:refresh-all-database (53ms)
-2025-6-18 21:52:18-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:52:18-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:53:28-debug: refresh db internal success
-2025-6-18 21:53:28-debug: refresh db assets success
-2025-6-18 21:53:28-debug: refresh db oops-framework success
-2025-6-18 21:53:28-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:53:28-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:53:28-debug: asset-db:refresh-all-database (50ms)
-2025-6-18 21:53:28-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:53:28-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
-2025-6-18 21:53:49-debug: refresh db internal success
-2025-6-18 21:53:49-debug: refresh db assets success
-2025-6-18 21:53:49-debug: refresh db oops-framework success
-2025-6-18 21:53:49-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:53:49-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:53:49-debug: asset-db:refresh-all-database (50ms)
-2025-6-18 21:53:49-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:53:49-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:54:20-debug: refresh db internal success
-2025-6-18 21:54:20-debug: refresh db assets success
-2025-6-18 21:54:20-debug: refresh db oops-framework success
-2025-6-18 21:54:20-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:54:20-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:54:20-debug: asset-db:refresh-all-database (54ms)
-2025-6-18 21:54:20-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:54:20-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:55:02-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:55:02-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (9ms)
-2025-6-18 21:55:02-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:55:02-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (7ms)
-2025-6-18 21:55:07-debug: refresh db internal success
-2025-6-18 21:55:07-debug: refresh db assets success
-2025-6-18 21:55:07-debug: refresh db oops-framework success
-2025-6-18 21:55:07-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:55:07-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:55:07-debug: asset-db:refresh-all-database (52ms)
-2025-6-18 21:55:07-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:55:07-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:55:21-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:55:21-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (14ms)
-2025-6-18 21:55:21-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:55:21-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (7ms)
-2025-6-18 21:55:33-debug: refresh db internal success
-2025-6-18 21:55:33-debug: refresh db assets success
-2025-6-18 21:55:33-debug: refresh db oops-framework success
-2025-6-18 21:55:33-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:55:33-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:55:33-debug: asset-db:refresh-all-database (57ms)
-2025-6-18 21:55:33-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:55:33-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:55:46-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:55:46-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (12ms)
-2025-6-18 21:55:46-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 21:55:46-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (5ms)
-2025-6-18 21:55:51-debug: refresh db internal success
-2025-6-18 21:55:51-debug: refresh db assets success
-2025-6-18 21:55:51-debug: refresh db oops-framework success
-2025-6-18 21:55:51-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:55:51-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:55:51-debug: asset-db:refresh-all-database (54ms)
-2025-6-18 21:55:51-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:55:51-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:56:48-debug: refresh db internal success
-2025-6-18 21:56:48-debug: refresh db assets success
-2025-6-18 21:56:48-debug: refresh db oops-framework success
-2025-6-18 21:56:48-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:56:48-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:56:48-debug: asset-db:refresh-all-database (52ms)
-2025-6-18 21:56:48-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:56:48-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 21:57:05-debug: refresh db internal success
-2025-6-18 21:57:05-debug: refresh db assets success
-2025-6-18 21:57:05-debug: refresh db oops-framework success
-2025-6-18 21:57:05-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 21:57:05-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 21:57:05-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 21:57:05-debug: asset-db:refresh-all-database (53ms)
-2025-6-18 21:57:05-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 22:17:35-debug: refresh db internal success
-2025-6-18 22:17:35-debug: refresh db assets success
-2025-6-18 22:17:35-debug: refresh db oops-framework success
-2025-6-18 22:17:35-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 22:17:35-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 22:17:35-debug: asset-db:refresh-all-database (88ms)
-2025-6-18 22:17:35-debug: asset-db:worker-effect-data-processing (2ms)
-2025-6-18 22:17:35-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
-2025-6-18 22:17:58-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:17:58-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (10ms)
-2025-6-18 22:17:59-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:17:59-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (6ms)
-2025-6-18 22:34:10-debug: refresh db internal success
-2025-6-18 22:34:10-debug: refresh db assets success
-2025-6-18 22:34:10-debug: refresh db oops-framework success
-2025-6-18 22:34:10-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 22:34:10-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 22:34:10-debug: asset-db:refresh-all-database (88ms)
-2025-6-18 22:34:10-debug: asset-db:worker-effect-data-processing (2ms)
-2025-6-18 22:34:10-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
-2025-6-18 22:34:12-debug: refresh db internal success
-2025-6-18 22:34:12-debug: refresh db assets success
-2025-6-18 22:34:12-debug: refresh db oops-framework success
-2025-6-18 22:34:12-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 22:34:12-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 22:34:12-debug: asset-db:refresh-all-database (50ms)
-2025-6-18 22:34:12-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 22:34:12-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 22:34:23-debug: start remove asset /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_ElimLoc.prefab...
-2025-6-18 22:34:23-debug: start refresh asset from /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_ElimLoc.prefab...
-2025-6-18 22:34:23-debug: %cDestroy%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_ElimLoc.prefabbackground: #ffb8b8; color: #000;color: #000;
-2025-6-18 22:34:23-debug: refresh asset /Users/coco/Documents/creator/oops-framework/assets/res/game/item success
-2025-6-18 22:34:23-debug: remove asset /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_ElimLoc.prefab success
-2025-6-18 22:34:23-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/itembackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:34:25-debug: start refresh asset from /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_ElimLoc.prefab...
-2025-6-18 22:34:25-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_ElimLoc.prefabbackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:34:25-debug: refresh asset /Users/coco/Documents/creator/oops-framework/assets/res/game/item success
-2025-6-18 22:34:25-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/itembackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:34:37-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:34:37-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (9ms)
-2025-6-18 22:36:31-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:36:31-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (9ms)
-2025-6-18 22:36:31-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:36:31-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (7ms)
-2025-6-18 22:36:32-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:36:32-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (6ms)
-2025-6-18 22:37:57-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:37:57-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (10ms)
-2025-6-18 22:38:26-debug: refresh db internal success
-2025-6-18 22:38:26-debug: refresh db assets success
-2025-6-18 22:38:26-debug: refresh db oops-framework success
-2025-6-18 22:38:26-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 22:38:26-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 22:38:26-debug: asset-db:refresh-all-database (63ms)
-2025-6-18 22:38:26-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 22:38:26-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 22:39:56-debug: refresh db internal success
-2025-6-18 22:39:56-debug: refresh db assets success
-2025-6-18 22:39:56-debug: refresh db oops-framework success
-2025-6-18 22:39:56-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 22:39:56-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 22:39:56-debug: asset-db:refresh-all-database (49ms)
-2025-6-18 22:39:56-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 22:39:56-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 22:40:55-debug: refresh db internal success
-2025-6-18 22:40:55-debug: refresh db assets success
-2025-6-18 22:40:55-debug: refresh db oops-framework success
-2025-6-18 22:40:55-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 22:40:55-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 22:40:55-debug: asset-db:refresh-all-database (55ms)
-2025-6-18 22:40:55-debug: asset-db:worker-effect-data-processing (2ms)
-2025-6-18 22:40:55-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
-2025-6-18 22:41:17-debug: refresh db internal success
-2025-6-18 22:41:17-debug: refresh db assets success
-2025-6-18 22:41:17-debug: refresh db oops-framework success
-2025-6-18 22:41:17-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 22:41:17-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 22:41:17-debug: asset-db:refresh-all-database (54ms)
-2025-6-18 22:42:18-debug: refresh db internal success
-2025-6-18 22:42:18-debug: refresh db assets success
-2025-6-18 22:42:18-debug: refresh db oops-framework success
-2025-6-18 22:42:18-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 22:42:18-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 22:42:18-debug: asset-db:refresh-all-database (56ms)
-2025-6-18 22:42:18-debug: asset-db:worker-effect-data-processing (2ms)
-2025-6-18 22:42:18-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
-2025-6-18 22:42:25-debug: refresh db internal success
-2025-6-18 22:42:25-debug: refresh db assets success
-2025-6-18 22:42:25-debug: refresh db oops-framework success
-2025-6-18 22:42:25-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 22:42:25-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 22:42:25-debug: asset-db:refresh-all-database (51ms)
-2025-6-18 22:42:25-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 22:42:25-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 22:46:14-debug: refresh db internal success
-2025-6-18 22:46:14-debug: refresh db assets success
-2025-6-18 22:46:14-debug: refresh db oops-framework success
-2025-6-18 22:46:14-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 22:46:14-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 22:46:14-debug: asset-db:refresh-all-database (90ms)
-2025-6-18 22:46:14-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
-2025-6-18 22:46:14-debug: asset-db:worker-effect-data-processing (3ms)
-2025-6-18 22:46:26-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:46:26-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (12ms)
-2025-6-18 22:46:27-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:46:27-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (7ms)
-2025-6-18 22:50:55-debug: refresh db internal success
-2025-6-18 22:50:55-debug: refresh db assets success
-2025-6-18 22:50:55-debug: refresh db oops-framework success
-2025-6-18 22:50:55-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 22:50:55-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 22:50:55-debug: asset-db:refresh-all-database (86ms)
-2025-6-18 22:50:55-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 22:50:55-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 22:52:16-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:52:16-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (13ms)
-2025-6-18 22:52:42-debug: refresh db internal success
-2025-6-18 22:52:42-debug: refresh db assets success
-2025-6-18 22:52:42-debug: refresh db oops-framework success
-2025-6-18 22:52:42-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 22:52:42-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 22:52:42-debug: asset-db:refresh-all-database (86ms)
-2025-6-18 22:52:42-debug: asset-db:worker-effect-data-processing (2ms)
-2025-6-18 22:52:42-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
-2025-6-18 22:52:45-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:52:46-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (14ms)
-2025-6-18 22:53:21-debug: refresh db internal success
-2025-6-18 22:53:21-debug: refresh db assets success
-2025-6-18 22:53:22-debug: refresh db oops-framework success
-2025-6-18 22:53:22-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 22:53:22-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 22:53:22-debug: asset-db:refresh-all-database (51ms)
-2025-6-18 22:53:22-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 22:53:22-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 22:54:10-debug: refresh db internal success
-2025-6-18 22:54:10-debug: refresh db assets success
-2025-6-18 22:54:10-debug: refresh db oops-framework success
-2025-6-18 22:54:10-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 22:54:10-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 22:54:10-debug: asset-db:refresh-all-database (50ms)
-2025-6-18 22:54:10-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 22:54:10-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/橙色.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/绿色.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/粉色.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/红色.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/紫色.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/绿色.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/橙色.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/红色.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/粉色.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/紫色.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/绿色.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/橙色.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/红色.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/粉色.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/紫色.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/蓝紫.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/蓝色.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/金色.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/褐色.pngbackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/蓝紫.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/金色.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/蓝色.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cReImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/褐色.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/蓝紫.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/金色.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/蓝色.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/res/sprite/褐色.png@f9941background: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:35-debug: asset-db:reimport-assetbe65254b-9d3a-42e9-b72f-1b0fe5db3e64 (172ms)
-2025-6-18 22:54:35-debug: asset-db:reimport-asset9ae775c2-c863-4496-af2f-0a03d07fe72f (169ms)
-2025-6-18 22:54:35-debug: asset-db:reimport-assetf62a4442-4110-4f85-8771-da8148dfafa8 (168ms)
-2025-6-18 22:54:35-debug: asset-db:reimport-asset2f299c94-0f95-4d59-b17f-581cc2dba2cd (168ms)
-2025-6-18 22:54:35-debug: asset-db:reimport-asset87fc601c-7d08-4061-9761-37890040b5ba (167ms)
-2025-6-18 22:54:35-debug: asset-db:reimport-assetb629fefb-9d0a-4788-9f18-4d7e74006164 (166ms)
-2025-6-18 22:54:35-debug: asset-db:reimport-assetbec43a24-b564-4680-9c9c-dfe60d6be1e9 (166ms)
-2025-6-18 22:54:35-debug: asset-db:reimport-asset3ca04fe7-99c9-4bfa-bcf8-967bb034bf04 (165ms)
-2025-6-18 22:54:35-debug: asset-db:reimport-assetc600de0f-b2ed-4bee-afc7-3d5bd2756015 (164ms)
-2025-6-18 22:54:56-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:54:56-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (13ms)
-2025-6-18 22:55:24-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:55:24-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (9ms)
-2025-6-18 22:55:28-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:55:28-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (11ms)
-2025-6-18 22:55:28-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:55:29-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (10ms)
-2025-6-18 22:56:46-debug: programming:execute-script (1ms)
-2025-6-18 22:56:49-debug: start remove asset /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_Sprite.prefab...
-2025-6-18 22:56:49-debug: start refresh asset from /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_Sprite.prefab...
-2025-6-18 22:56:49-debug: %cDestroy%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_Sprite.prefabbackground: #ffb8b8; color: #000;color: #000;
-2025-6-18 22:56:49-debug: refresh asset /Users/coco/Documents/creator/oops-framework/assets/res/game/item success
-2025-6-18 22:56:49-debug: remove asset /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_Sprite.prefab success
-2025-6-18 22:56:49-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/itembackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:56:51-debug: start refresh asset from /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_Sprite.prefab...
-2025-6-18 22:56:51-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_Sprite.prefabbackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:56:51-debug: refresh asset /Users/coco/Documents/creator/oops-framework/assets/res/game/item success
-2025-6-18 22:56:51-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/itembackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:58:05-debug: refresh db internal success
-2025-6-18 22:58:05-debug: refresh db assets success
-2025-6-18 22:58:05-debug: refresh db oops-framework success
-2025-6-18 22:58:05-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 22:58:05-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 22:58:05-debug: asset-db:refresh-all-database (88ms)
-2025-6-18 22:58:05-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-18 22:58:05-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
-2025-6-18 22:58:21-debug: start remove asset /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_Bubble.prefab...
-2025-6-18 22:58:21-debug: start refresh asset from /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_Bubble.prefab...
-2025-6-18 22:58:21-debug: %cDestroy%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_Bubble.prefabbackground: #ffb8b8; color: #000;color: #000;
-2025-6-18 22:58:21-debug: refresh asset /Users/coco/Documents/creator/oops-framework/assets/res/game/item success
-2025-6-18 22:58:21-debug: remove asset /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_Bubble.prefab success
-2025-6-18 22:58:21-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/itembackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:59:39-debug: start refresh asset from /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_Bubble.prefab...
-2025-6-18 22:59:39-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/item/Item_Bubble.prefabbackground: #aaff85; color: #000;color: #000;
-2025-6-18 22:59:39-debug: refresh asset /Users/coco/Documents/creator/oops-framework/assets/res/game/item success
-2025-6-18 22:59:39-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/itembackground: #aaff85; color: #000;color: #000;
-2025-6-18 23:37:19-debug: refresh db internal success
-2025-6-18 23:37:19-debug: refresh db assets success
-2025-6-18 23:37:19-debug: refresh db oops-framework success
-2025-6-18 23:37:19-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-18 23:37:19-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-18 23:37:19-debug: asset-db:refresh-all-database (162ms)
-2025-6-18 23:37:19-debug: asset-db:worker-effect-data-processing (2ms)
-2025-6-18 23:37:19-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
-2025-6-18 23:39:02-debug: programming:execute-script (1ms)
-2025-6-18 23:39:04-debug: start remove asset /Users/coco/Documents/creator/oops-framework/assets/res/game/level/level1.prefab...
-2025-6-18 23:39:04-debug: start refresh asset from /Users/coco/Documents/creator/oops-framework/assets/res/game/level/level1.prefab...
-2025-6-18 23:39:04-debug: %cDestroy%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/level/level1.prefabbackground: #ffb8b8; color: #000;color: #000;
-2025-6-18 23:39:04-debug: refresh asset /Users/coco/Documents/creator/oops-framework/assets/res/game/level success
-2025-6-18 23:39:04-debug: remove asset /Users/coco/Documents/creator/oops-framework/assets/res/game/level/level1.prefab success
-2025-6-18 23:39:04-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/levelbackground: #aaff85; color: #000;color: #000;
-2025-6-18 23:39:39-debug: start refresh asset from /Users/coco/Documents/creator/oops-framework/assets/res/game/level/level1.prefab...
-2025-6-18 23:39:39-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/level/level1.prefabbackground: #aaff85; color: #000;color: #000;
-2025-6-18 23:39:39-debug: refresh asset /Users/coco/Documents/creator/oops-framework/assets/res/game/level success
-2025-6-18 23:39:39-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/levelbackground: #aaff85; color: #000;color: #000;
-2025-6-18 23:39:52-debug: programming:execute-script (1ms)
-2025-6-18 23:39:54-debug: start remove asset /Users/coco/Documents/creator/oops-framework/assets/res/game/prefabs/UI_Game.prefab...
-2025-6-18 23:39:54-debug: start refresh asset from /Users/coco/Documents/creator/oops-framework/assets/res/game/prefabs/UI_Game.prefab...
-2025-6-18 23:39:54-debug: %cDestroy%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/prefabs/UI_Game.prefabbackground: #ffb8b8; color: #000;color: #000;
-2025-6-18 23:39:54-debug: remove asset /Users/coco/Documents/creator/oops-framework/assets/res/game/prefabs/UI_Game.prefab success
-2025-6-18 23:39:54-debug: refresh asset /Users/coco/Documents/creator/oops-framework/assets/res/game/prefabs success
-2025-6-18 23:39:54-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/prefabsbackground: #aaff85; color: #000;color: #000;
-2025-6-18 23:39:57-debug: start refresh asset from /Users/coco/Documents/creator/oops-framework/assets/res/game/prefabs/UI_Game.prefab...
-2025-6-18 23:39:57-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/prefabs/UI_Game.prefabbackground: #aaff85; color: #000;color: #000;
-2025-6-18 23:39:57-debug: refresh asset /Users/coco/Documents/creator/oops-framework/assets/res/game/prefabs success
-2025-6-18 23:39:57-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/prefabsbackground: #aaff85; color: #000;color: #000;
-2025-6-19 00:19:41-debug: refresh db internal success
-2025-6-19 00:19:41-debug: refresh db assets success
-2025-6-19 00:19:41-debug: refresh db oops-framework success
-2025-6-19 00:19:41-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-6-19 00:19:41-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-6-19 00:19:41-debug: asset-db:refresh-all-database (87ms)
-2025-6-19 00:19:41-debug: asset-db:worker-effect-data-processing (1ms)
-2025-6-19 00:19:41-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
-2025-6-19 00:19:44-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/res/game/prefabs/UI_Game.prefabbackground: #aaff85; color: #000;color: #000;
-2025-6-19 00:19:44-debug: asset-db:reimport-assetf7cacafc-a860-4b44-97e3-713c6f11b70f (8ms)
-2025-6-19 00:19:49-debug: %cImport%c: /Users/coco/Documents/creator/oops-framework/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-6-19 00:19:49-debug: asset-db:reimport-assetba0b085f-f8d5-40b0-9964-2fd25728d707 (6ms)

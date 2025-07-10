@@ -1,0 +1,833 @@
+2025-7-8 11:18:03-debug: start **** info
+2025-7-8 11:18:03-log: Cannot access game frame or container.
+2025-7-8 11:18:04-debug: asset-db:require-engine-code (887ms)
+2025-7-8 11:18:04-log: [bullet]:bullet wasm lib loaded.
+2025-7-8 11:18:04-log: [box2d]:box2d wasm lib loaded.
+2025-7-8 11:18:04-log: meshopt wasm decoder initialized
+2025-7-8 11:18:04-log: Forward render pipeline initialized.
+2025-7-8 11:18:04-debug: [Assets Memory track]: asset-db:worker-init: initEngine start:30.98MB, end 79.58MB, increase: 48.60MB
+2025-7-8 11:18:04-debug: [Assets Memory track]: asset-db-plugin-register: programming start:80.44MB, end 83.60MB, increase: 3.16MB
+2025-7-8 11:18:04-log: Using legacy pipeline
+2025-7-8 11:18:06-debug: [Assets Memory track]: asset-db-plugin-register: builder start:83.65MB, end 175.17MB, increase: 91.52MB
+2025-7-8 11:18:06-debug: [Assets Memory track]: asset-db-plugin-register: project start:80.30MB, end 178.61MB, increase: 98.32MB
+2025-7-8 11:18:06-debug: [Assets Memory track]: asset-db-plugin-register: engine-extends start:175.42MB, end 178.54MB, increase: 3.12MB
+2025-7-8 11:18:04-log: Cocos Creator v3.8.5
+2025-7-8 11:18:06-debug: [Assets Memory track]: asset-db:worker-init: initPlugin start:79.60MB, end 178.64MB, increase: 99.04MB
+2025-7-8 11:18:06-debug: run package(cocos-service) handler(enable) success!
+2025-7-8 11:18:06-debug: run package(cocos-service) handler(enable) start
+2025-7-8 11:18:06-debug: run package(im-plugin) handler(enable) start
+2025-7-8 11:18:06-debug: run package(im-plugin) handler(enable) success!
+2025-7-8 11:18:06-debug: run package(oops-framework) handler(enable) success!
+2025-7-8 11:18:06-debug: run package(oops-framework) handler(enable) start
+2025-7-8 11:18:06-debug: run package(oops-plugin-hot-update) handler(enable) start
+2025-7-8 11:18:06-debug: run package(oops-plugin-hot-update) handler(enable) success!
+2025-7-8 11:18:06-debug: run package(placeholder) handler(enable) success!
+2025-7-8 11:18:06-debug: run package(placeholder) handler(enable) start
+2025-7-8 11:18:06-debug: asset-db:worker-init: initPlugin (2118ms)
+2025-7-8 11:18:06-debug: [Assets Memory track]: asset-db:worker-init start:30.97MB, end 179.04MB, increase: 148.07MB
+2025-7-8 11:18:06-debug: Run asset db hook programming:beforePreStart success!
+2025-7-8 11:18:06-debug: Run asset db hook engine-extends:beforePreStart ...
+2025-7-8 11:18:06-debug: Run asset db hook engine-extends:beforePreStart success!
+2025-7-8 11:18:06-debug: Run asset db hook programming:beforePreStart ...
+2025-7-8 11:18:06-debug: asset-db:worker-init (3669ms)
+2025-7-8 11:18:06-debug: asset-db-hook-programming-beforePreStart (310ms)
+2025-7-8 11:18:06-debug: asset-db-hook-engine-extends-beforePreStart (309ms)
+2025-7-8 11:18:07-debug: Preimport db internal success
+2025-7-8 11:18:07-debug: Preimport db assets success
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\commonbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\modulebackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\corebackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\gamebackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\guibackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utilsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animatorbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator-movebackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator-effectbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\ecsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\behavior-treebackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\collectionbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\camerabackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\extensionbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-viewbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\networkbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\render-texturebackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\guibackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\module\commonbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\audiobackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\module\configbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\eventbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\loaderbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\logbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\timerbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\gui\layerbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\gui\promptbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\randombackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\storagebackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator-effect\2dbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator\corebackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\gui\buttonbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\gui\languagebackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\gui\labelbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\uibackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\Root.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\network\protocolbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\Oops.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\game\GameManager.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\ArrayUtil.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\gui\GuiEnum.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\CameraUtil.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\DeviceUtil.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\EncryptUtil.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\ImageUtil.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\JsonUtil.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\LayerUtil.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\MathUtil.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\PlatformUtil.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\PhysicsUtil.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\ObjectUtil.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\RegexUtil.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\RotateUtil.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\Vec3Util.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\TimeUtils.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\StringUtil.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\utils\ViewUtil.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator\AnimatorAnimation.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator\AnimatorDragonBones.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator\AnimatorCustomization.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator\AnimatorSkeletal.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator\AnimatorSpine.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator\AnimatorSpineSecondary.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator-effect\Effect2DFollow3D.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator-effect\EffectDelayRelease.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator-effect\EffectEvent.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator-effect\EffectFinishedRelease.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator-effect\EffectSingleCase.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator-move\MoveTo.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator-move\MoveRigidBody.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator-move\MoveTranslate.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\behavior-tree\BehaviorTree.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\behavior-tree\BranchNode.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\behavior-tree\BTreeNode.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\behavior-tree\Decorator.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\behavior-tree\IControl.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\behavior-tree\index.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\behavior-tree\Priority.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\behavior-tree\Task.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\behavior-tree\Sequence.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\behavior-tree\Selector.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\camera\FreeFlightCamera.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\camera\OrbitCamera.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\collection\AsyncQueue.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\collection\Collection.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\collection\List.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\ecs\ECS.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\ecs\ECSComp.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\ecs\ECSEntity.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\ecs\ECSMask.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\ecs\ECSGroup.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\ecs\ECSMatcher.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\ecs\ECSModel.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\ecs\ECSSystem.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\extension\ArrayExt.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\extension\DirectorExt.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\extension\DateExt.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\extension\NodeDragExt.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\extension\NodeExt.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\ViewModel.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\StringFormat.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\JsonOb.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\VMBase.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\VMCompsEdit.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\VMCustom.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\VMEnv.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\VMEvent.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\VMLabel.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\VMModify.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\VMParent.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\VMProgress.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\VMState.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\network\HttpRequest.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\network\NetInterface.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\network\NetManager.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\network\NetProtocolPako.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\network\NetNode.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\network\WebSock.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\render-texture\RtToModel.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\render-texture\RtToSprite.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\module\common\CCComp.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\module\common\CCVMParentComp.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\module\common\GameCollision.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\module\common\GameComponent.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\module\common\ModuleUtil.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\module\config\BuildTimeConstants.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\module\config\GameConfig.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\module\config\Config.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\module\config\GameQueryConfig.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\audio\AudioEffect.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\audio\AudioEffectPool.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\audio\AudioMusic.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\audio\AudioManager.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\event\EventDispatcher.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\event\EventMessage.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\event\MessageManager.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\loader\ResLoader.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\log\Logger.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\random\RandomManager.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\random\SeedRandom.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\storage\StorageManager.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\storage\StorageSecurityCrypto.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\storage\StorageSecuritySimple.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\timer\Timer.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\gui\layer\DelegateComponent.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\gui\layer\LayerDialog.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\common\timer\TimerManager.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\gui\layer\Defines.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\gui\layer\LayerEnum.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\gui\layer\LayerManager.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\gui\layer\LayerNotify.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\gui\layer\LayerPopup.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\gui\layer\LayerUI.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\gui\layer\UIConfig.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\gui\prompt\CommonPrompt.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\gui\prompt\LoadingIndicator.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\core\gui\prompt\Notify.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator\core\AnimatorBase.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator\core\AnimatorCondition.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator\core\AnimatorController.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator\core\AnimatorParams.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator\core\AnimatorStateLogic.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator\core\AnimatorState.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator\core\AnimatorTransition.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator-effect\2d\Ambilight.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator-effect\2d\FlashSpine.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator-effect\2d\FlashSprite.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\animator-effect\2d\SpineFinishedRelease.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\gui\button\ButtonEffect.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\gui\button\ButtonSimple.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\gui\button\ButtonTouchLong.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\gui\label\LabelChange.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\gui\label\LabelTime.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\gui\button\UIButton.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\gui\label\LabelNumber.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\gui\language\Language.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\gui\language\LanguageData.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\gui\language\LanguageLabel.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\gui\language\LanguagePack.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\gui\language\LanguageSpine.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\gui\language\LanguageSprite.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\ui\BhvButtonGroup.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\ui\BhvSwitchPage.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\ui\BhvFrameIndex.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\ui\BhvRollNumber.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:07-debug: Preimport db oops-framework success
+2025-7-8 11:18:07-debug: Run asset db hook programming:afterPreStart ...
+2025-7-8 11:18:07-debug: starting packer-driver...
+2025-7-8 11:18:38-debug: initialize scripting environment...
+2025-7-8 11:18:38-debug: [[Executor]] prepare before lock
+2025-7-8 11:18:38-debug: Set detail map pack:///resolution-detail-map.json: {}
+2025-7-8 11:18:38-debug: [[Executor]] prepare after unlock
+2025-7-8 11:18:38-debug: Run asset db hook engine-extends:afterPreStart ...
+2025-7-8 11:18:38-debug: Run asset db hook programming:afterPreStart success!
+2025-7-8 11:18:38-debug: Start up the 'internal' database...
+2025-7-8 11:18:38-debug: Run asset db hook engine-extends:afterPreStart success!
+2025-7-8 11:18:39-debug: asset-db-hook-engine-extends-afterPreStart (570ms)
+2025-7-8 11:18:39-debug: asset-db-hook-programming-afterPreStart (31778ms)
+2025-7-8 11:18:39-debug: asset-db:worker-effect-data-processing (569ms)
+2025-7-8 11:18:39-debug: Start up the 'assets' database...
+2025-7-8 11:18:39-debug: asset-db:worker-startup-database[internal] (32883ms)
+2025-7-8 11:18:39-debug: Start up the 'oops-framework' database...
+2025-7-8 11:18:39-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\model-view\README.mdbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:39-debug: asset-db:worker-startup-database[assets] (32468ms)
+2025-7-8 11:18:39-debug: %cImport%c: D:\WorkSpace\slxxx\extensions\oops-plugin-framework\assets\libs\network\protocol\pako.min.jsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:18:39-debug: [Assets Memory track]: asset-db:worker-init: startup start:144.59MB, end 167.75MB, increase: 23.15MB
+2025-7-8 11:18:39-debug: lazy register asset handler *
+2025-7-8 11:18:39-debug: lazy register asset handler text
+2025-7-8 11:18:39-debug: lazy register asset handler directory
+2025-7-8 11:18:39-debug: lazy register asset handler spine-data
+2025-7-8 11:18:39-debug: lazy register asset handler json
+2025-7-8 11:18:39-debug: lazy register asset handler dragonbones
+2025-7-8 11:18:39-debug: lazy register asset handler dragonbones-atlas
+2025-7-8 11:18:39-debug: lazy register asset handler javascript
+2025-7-8 11:18:39-debug: lazy register asset handler terrain
+2025-7-8 11:18:39-debug: lazy register asset handler scene
+2025-7-8 11:18:39-debug: lazy register asset handler typescript
+2025-7-8 11:18:39-debug: lazy register asset handler sprite-frame
+2025-7-8 11:18:39-debug: lazy register asset handler prefab
+2025-7-8 11:18:39-debug: lazy register asset handler tiled-map
+2025-7-8 11:18:39-debug: lazy register asset handler buffer
+2025-7-8 11:18:39-debug: lazy register asset handler sign-image
+2025-7-8 11:18:39-debug: lazy register asset handler alpha-image
+2025-7-8 11:18:39-debug: lazy register asset handler image
+2025-7-8 11:18:39-debug: lazy register asset handler texture
+2025-7-8 11:18:39-debug: lazy register asset handler erp-texture-cube
+2025-7-8 11:18:39-debug: lazy register asset handler texture-cube
+2025-7-8 11:18:39-debug: lazy register asset handler rt-sprite-frame
+2025-7-8 11:18:39-debug: lazy register asset handler gltf
+2025-7-8 11:18:39-debug: lazy register asset handler texture-cube-face
+2025-7-8 11:18:39-debug: lazy register asset handler gltf-mesh
+2025-7-8 11:18:39-debug: lazy register asset handler gltf-animation
+2025-7-8 11:18:39-debug: lazy register asset handler gltf-skeleton
+2025-7-8 11:18:39-debug: lazy register asset handler render-texture
+2025-7-8 11:18:39-debug: lazy register asset handler gltf-embeded-image
+2025-7-8 11:18:39-debug: lazy register asset handler gltf-material
+2025-7-8 11:18:39-debug: lazy register asset handler gltf-scene
+2025-7-8 11:18:39-debug: lazy register asset handler material
+2025-7-8 11:18:39-debug: lazy register asset handler fbx
+2025-7-8 11:18:39-debug: lazy register asset handler physics-material
+2025-7-8 11:18:39-debug: lazy register asset handler effect
+2025-7-8 11:18:39-debug: lazy register asset handler audio-clip
+2025-7-8 11:18:39-debug: lazy register asset handler effect-header
+2025-7-8 11:18:39-debug: lazy register asset handler animation-graph
+2025-7-8 11:18:39-debug: lazy register asset handler animation-graph-variant
+2025-7-8 11:18:39-debug: lazy register asset handler animation-clip
+2025-7-8 11:18:39-debug: lazy register asset handler ttf-font
+2025-7-8 11:18:39-debug: lazy register asset handler bitmap-font
+2025-7-8 11:18:39-debug: lazy register asset handler animation-mask
+2025-7-8 11:18:39-debug: lazy register asset handler particle
+2025-7-8 11:18:39-debug: lazy register asset handler sprite-atlas
+2025-7-8 11:18:39-debug: lazy register asset handler label-atlas
+2025-7-8 11:18:39-debug: lazy register asset handler render-pipeline
+2025-7-8 11:18:39-debug: lazy register asset handler render-stage
+2025-7-8 11:18:39-debug: lazy register asset handler auto-atlas
+2025-7-8 11:18:39-debug: lazy register asset handler render-flow
+2025-7-8 11:18:39-debug: lazy register asset handler instantiation-material
+2025-7-8 11:18:39-debug: lazy register asset handler instantiation-mesh
+2025-7-8 11:18:39-debug: lazy register asset handler instantiation-animation
+2025-7-8 11:18:39-debug: lazy register asset handler instantiation-skeleton
+2025-7-8 11:18:39-debug: lazy register asset handler video-clip
+2025-7-8 11:18:39-debug: asset-db:start-database (33268ms)
+2025-7-8 11:18:39-debug: asset-db:ready (39821ms)
+2025-7-8 11:18:39-debug: asset-db:worker-startup-database[oops-framework] (32717ms)
+2025-7-8 11:18:39-debug: init worker message success
+2025-7-8 11:18:39-debug: programming:execute-script (6ms)
+2025-7-8 11:18:40-log: [oops-plugin-hot-update] 热更新插件加载
+2025-7-8 11:18:40-debug: [Build Memory track]: builder:worker-init start:171.58MB, end 183.65MB, increase: 12.06MB
+2025-7-8 11:18:40-debug: builder:worker-init (894ms)
+2025-7-8 11:18:57-debug: refresh db internal success
+2025-7-8 11:18:57-debug: refresh db assets success
+2025-7-8 11:18:57-debug: refresh db oops-framework success
+2025-7-8 11:18:57-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 11:18:57-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 11:18:58-debug: asset-db:worker-effect-data-processing (823ms)
+2025-7-8 11:18:58-debug: asset-db:refresh-all-database (1117ms)
+2025-7-8 11:18:58-debug: asset-db-hook-engine-extends-afterRefresh (824ms)
+2025-7-8 11:18:58-debug: Query all assets info in project
+2025-7-8 11:18:58-debug: init custom config: keepNodeUuid: false, useCache: true
+2025-7-8 11:18:58-debug: 查询 Asset Bundle start, progress: 0%
+2025-7-8 11:18:58-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 11:18:58-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1
+2025-7-8 11:18:58-debug:   Number of all scripts: 208
+2025-7-8 11:18:58-debug:   Number of other assets: 502
+2025-7-8 11:18:58-debug:   Number of all scenes: 1
+2025-7-8 11:18:58-debug: // ---- build task 查询 Asset Bundle ---- (9ms)
+2025-7-8 11:18:58-debug: run build task 查询 Asset Bundle success in 9 ms√, progress: 5%
+2025-7-8 11:18:58-debug: [Build Memory track]: 查询 Asset Bundle start:171.66MB, end 172.07MB, increase: 419.36KB
+2025-7-8 11:18:58-debug: 查询 Asset Bundle start, progress: 5%
+2025-7-8 11:18:58-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 11:18:58-debug: // ---- build task 查询 Asset Bundle ---- (4ms)
+2025-7-8 11:18:58-debug: 整理部分构建选项内数据到 settings.json start, progress: 10%
+2025-7-8 11:18:58-debug: run build task 查询 Asset Bundle success in 4 ms√, progress: 10%
+2025-7-8 11:18:58-debug: [Build Memory track]: 查询 Asset Bundle start:172.10MB, end 172.26MB, increase: 162.48KB
+2025-7-8 11:18:58-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 11:18:58-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (2ms)
+2025-7-8 11:18:58-debug: run build task 整理部分构建选项内数据到 settings.json success in 2 ms√, progress: 12%
+2025-7-8 11:18:58-debug: 填充脚本数据到 settings.json start, progress: 12%
+2025-7-8 11:18:58-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:172.30MB, end 172.33MB, increase: 31.80KB
+2025-7-8 11:18:58-debug: // ---- build task 填充脚本数据到 settings.json ----
+2025-7-8 11:18:58-debug: run build task 填充脚本数据到 settings.json success in 1 ms√, progress: 13%
+2025-7-8 11:18:58-debug: [Build Memory track]: 填充脚本数据到 settings.json start:172.37MB, end 170.98MB, increase: -1421.16KB
+2025-7-8 11:18:58-debug: 整理部分构建选项内数据到 settings.json start, progress: 13%
+2025-7-8 11:18:58-debug: // ---- build task 填充脚本数据到 settings.json ---- (1ms)
+2025-7-8 11:18:58-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 11:18:58-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (7ms)
+2025-7-8 11:18:58-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:171.01MB, end 171.17MB, increase: 157.49KB
+2025-7-8 11:18:58-debug: run build task 整理部分构建选项内数据到 settings.json success in 7 ms√, progress: 15%
+2025-7-8 11:21:02-debug: refresh db internal success
+2025-7-8 11:21:02-debug: refresh db assets success
+2025-7-8 11:21:03-debug: refresh db oops-framework success
+2025-7-8 11:21:03-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 11:21:03-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 11:21:03-debug: asset-db:refresh-all-database (252ms)
+2025-7-8 11:21:03-debug: asset-db:worker-effect-data-processing (2ms)
+2025-7-8 11:21:03-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+2025-7-8 11:21:47-debug: refresh db internal success
+2025-7-8 11:21:47-debug: refresh db assets success
+2025-7-8 11:21:47-debug: refresh db oops-framework success
+2025-7-8 11:21:47-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 11:21:47-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 11:21:47-debug: asset-db:refresh-all-database (333ms)
+2025-7-8 11:21:47-debug: asset-db:worker-effect-data-processing (1ms)
+2025-7-8 11:21:47-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+2025-7-8 11:22:38-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\game\prefabs\UI_Game.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:22:38-debug: asset-db:reimport-assetf7cacafc-a860-4b44-97e3-713c6f11b70f (10ms)
+2025-7-8 11:22:39-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\game\prefabs\UI_Game.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-8 11:22:39-debug: asset-db:reimport-assetf7cacafc-a860-4b44-97e3-713c6f11b70f (10ms)
+2025-7-8 11:22:44-debug: Query all assets info in project
+2025-7-8 11:22:44-debug: init custom config: keepNodeUuid: false, useCache: true
+2025-7-8 11:22:44-debug: 查询 Asset Bundle start, progress: 0%
+2025-7-8 11:22:44-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 11:22:44-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1
+2025-7-8 11:22:44-debug:   Number of all scripts: 208
+2025-7-8 11:22:44-debug:   Number of other assets: 502
+2025-7-8 11:22:44-debug:   Number of all scenes: 1
+2025-7-8 11:22:44-debug: // ---- build task 查询 Asset Bundle ---- (15ms)
+2025-7-8 11:22:44-debug: [Build Memory track]: 查询 Asset Bundle start:177.63MB, end 176.04MB, increase: -1625.92KB
+2025-7-8 11:22:44-debug: run build task 查询 Asset Bundle success in 15 ms√, progress: 5%
+2025-7-8 11:22:44-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 11:22:44-debug: 查询 Asset Bundle start, progress: 5%
+2025-7-8 11:22:44-debug: [Build Memory track]: 查询 Asset Bundle start:176.07MB, end 176.22MB, increase: 154.43KB
+2025-7-8 11:22:44-debug: // ---- build task 查询 Asset Bundle ---- (5ms)
+2025-7-8 11:22:44-debug: 整理部分构建选项内数据到 settings.json start, progress: 10%
+2025-7-8 11:22:44-debug: run build task 查询 Asset Bundle success in 5 ms√, progress: 10%
+2025-7-8 11:22:44-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 11:22:44-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (3ms)
+2025-7-8 11:22:44-debug: run build task 整理部分构建选项内数据到 settings.json success in 3 ms√, progress: 12%
+2025-7-8 11:22:44-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:176.27MB, end 175.60MB, increase: -681.36KB
+2025-7-8 11:22:44-debug: // ---- build task 填充脚本数据到 settings.json ----
+2025-7-8 11:22:44-debug: 填充脚本数据到 settings.json start, progress: 12%
+2025-7-8 11:22:44-debug: // ---- build task 填充脚本数据到 settings.json ---- (2ms)
+2025-7-8 11:22:44-debug: run build task 填充脚本数据到 settings.json success in 2 ms√, progress: 13%
+2025-7-8 11:22:44-debug: [Build Memory track]: 填充脚本数据到 settings.json start:175.64MB, end 175.67MB, increase: 36.60KB
+2025-7-8 11:22:44-debug: 整理部分构建选项内数据到 settings.json start, progress: 13%
+2025-7-8 11:22:44-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 11:22:44-debug: run build task 整理部分构建选项内数据到 settings.json success in 6 ms√, progress: 15%
+2025-7-8 11:22:44-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:175.71MB, end 175.85MB, increase: 149.14KB
+2025-7-8 11:22:44-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (6ms)
+2025-7-8 11:23:16-debug: refresh db internal success
+2025-7-8 11:23:16-debug: refresh db assets success
+2025-7-8 11:23:16-debug: refresh db oops-framework success
+2025-7-8 11:23:16-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 11:23:16-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 11:23:16-debug: asset-db:refresh-all-database (357ms)
+2025-7-8 11:23:16-debug: asset-db:worker-effect-data-processing (2ms)
+2025-7-8 11:23:16-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+2025-7-8 11:31:27-debug: refresh db internal success
+2025-7-8 11:31:27-debug: refresh db assets success
+2025-7-8 11:31:27-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 11:31:27-debug: refresh db oops-framework success
+2025-7-8 11:31:27-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 11:31:27-debug: asset-db:refresh-all-database (205ms)
+2025-7-8 11:31:27-debug: asset-db:worker-effect-data-processing (1ms)
+2025-7-8 11:31:27-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
+2025-7-8 13:36:36-debug: refresh db internal success
+2025-7-8 13:36:36-debug: refresh db assets success
+2025-7-8 13:36:36-debug: refresh db oops-framework success
+2025-7-8 13:36:36-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 13:36:36-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 13:36:36-debug: asset-db:refresh-all-database (524ms)
+2025-7-8 13:36:36-debug: asset-db:worker-effect-data-processing (7ms)
+2025-7-8 13:36:36-debug: asset-db-hook-engine-extends-afterRefresh (11ms)
+2025-7-8 13:39:47-debug: refresh db internal success
+2025-7-8 13:39:47-debug: %cImport%c: D:\WorkSpace\slxxx\assets\script\commonbackground: #aaff85; color: #000;color: #000;
+2025-7-8 13:39:47-debug: refresh db assets success
+2025-7-8 13:39:47-debug: refresh db oops-framework success
+2025-7-8 13:39:47-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 13:39:47-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 13:39:47-debug: asset-db:refresh-all-database (421ms)
+2025-7-8 13:39:47-debug: asset-db:worker-effect-data-processing (6ms)
+2025-7-8 13:39:47-debug: asset-db-hook-engine-extends-afterRefresh (7ms)
+2025-7-8 13:40:04-debug: start refresh asset from D:\WorkSpace\slxxx\assets\script\common\SingletonMgr.ts...
+2025-7-8 13:40:04-debug: %cImport%c: D:\WorkSpace\slxxx\assets\script\common\SingletonMgr.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 13:40:04-debug: refresh asset D:\WorkSpace\slxxx\assets\script\common success
+2025-7-8 13:40:04-debug: %cImport%c: D:\WorkSpace\slxxx\assets\script\commonbackground: #aaff85; color: #000;color: #000;
+2025-7-8 13:40:05-warn: 为更好地打开脚本，请在 {preferences} -> {program} -> {scriptEditor} 里配置打开脚本的应用程序
+2025-7-8 13:40:06-debug: Query all assets info in project
+2025-7-8 13:40:06-debug: init custom config: keepNodeUuid: false, useCache: true
+2025-7-8 13:40:06-debug: 查询 Asset Bundle start, progress: 0%
+2025-7-8 13:40:06-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 13:40:06-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1
+2025-7-8 13:40:06-debug:   Number of all scripts: 209
+2025-7-8 13:40:06-debug:   Number of all scenes: 1
+2025-7-8 13:40:06-debug:   Number of other assets: 502
+2025-7-8 13:40:06-debug: run build task 查询 Asset Bundle success in 77 ms√, progress: 5%
+2025-7-8 13:40:06-debug: // ---- build task 查询 Asset Bundle ---- (77ms)
+2025-7-8 13:40:06-debug: [Build Memory track]: 查询 Asset Bundle start:181.81MB, end 182.23MB, increase: 427.94KB
+2025-7-8 13:40:06-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 13:40:06-debug: 查询 Asset Bundle start, progress: 5%
+2025-7-8 13:40:06-debug: // ---- build task 查询 Asset Bundle ---- (6ms)
+2025-7-8 13:40:06-debug: run build task 查询 Asset Bundle success in 6 ms√, progress: 10%
+2025-7-8 13:40:06-debug: [Build Memory track]: 查询 Asset Bundle start:182.27MB, end 181.68MB, increase: -598.37KB
+2025-7-8 13:40:06-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 13:40:06-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (3ms)
+2025-7-8 13:40:06-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:181.72MB, end 181.76MB, increase: 38.92KB
+2025-7-8 13:40:06-debug: 整理部分构建选项内数据到 settings.json start, progress: 10%
+2025-7-8 13:40:06-debug: run build task 整理部分构建选项内数据到 settings.json success in 3 ms√, progress: 12%
+2025-7-8 13:40:06-debug: 填充脚本数据到 settings.json start, progress: 12%
+2025-7-8 13:40:06-debug: // ---- build task 填充脚本数据到 settings.json ----
+2025-7-8 13:40:06-debug: [Build Memory track]: 填充脚本数据到 settings.json start:181.79MB, end 181.82MB, increase: 33.50KB
+2025-7-8 13:40:06-debug: // ---- build task 填充脚本数据到 settings.json ---- (2ms)
+2025-7-8 13:40:06-debug: run build task 填充脚本数据到 settings.json success in 2 ms√, progress: 13%
+2025-7-8 13:40:06-debug: 整理部分构建选项内数据到 settings.json start, progress: 13%
+2025-7-8 13:40:06-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 13:40:07-debug: run build task 整理部分构建选项内数据到 settings.json success in 350 ms√, progress: 15%
+2025-7-8 13:40:07-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:181.86MB, end 182.00MB, increase: 147.14KB
+2025-7-8 13:40:07-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (350ms)
+2025-7-8 13:49:49-debug: refresh db internal success
+2025-7-8 13:49:49-debug: %cImport%c: D:\WorkSpace\slxxx\assets\script\common\SingletonMgr.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 13:49:49-debug: refresh db assets success
+2025-7-8 13:49:49-debug: refresh db oops-framework success
+2025-7-8 13:49:49-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 13:49:49-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 13:49:49-debug: asset-db:refresh-all-database (382ms)
+2025-7-8 13:49:49-debug: asset-db:worker-effect-data-processing (3ms)
+2025-7-8 13:49:49-debug: asset-db-hook-engine-extends-afterRefresh (4ms)
+2025-7-8 13:49:50-debug: Query all assets info in project
+2025-7-8 13:49:50-debug: init custom config: keepNodeUuid: false, useCache: true
+2025-7-8 13:49:50-debug: 查询 Asset Bundle start, progress: 0%
+2025-7-8 13:49:50-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 13:49:50-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1
+2025-7-8 13:49:50-debug:   Number of all scripts: 209
+2025-7-8 13:49:50-debug:   Number of other assets: 502
+2025-7-8 13:49:50-debug:   Number of all scenes: 1
+2025-7-8 13:49:50-debug: // ---- build task 查询 Asset Bundle ---- (24ms)
+2025-7-8 13:49:50-debug: run build task 查询 Asset Bundle success in 24 ms√, progress: 5%
+2025-7-8 13:49:50-debug: [Build Memory track]: 查询 Asset Bundle start:183.89MB, end 183.85MB, increase: -43.45KB
+2025-7-8 13:49:50-debug: 查询 Asset Bundle start, progress: 5%
+2025-7-8 13:49:50-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 13:49:50-debug: // ---- build task 查询 Asset Bundle ---- (4ms)
+2025-7-8 13:49:50-debug: run build task 查询 Asset Bundle success in 4 ms√, progress: 10%
+2025-7-8 13:49:50-debug: [Build Memory track]: 查询 Asset Bundle start:183.89MB, end 184.03MB, increase: 142.57KB
+2025-7-8 13:49:50-debug: 整理部分构建选项内数据到 settings.json start, progress: 10%
+2025-7-8 13:49:50-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 13:49:50-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (4ms)
+2025-7-8 13:49:50-debug: run build task 整理部分构建选项内数据到 settings.json success in 4 ms√, progress: 12%
+2025-7-8 13:49:50-debug: 填充脚本数据到 settings.json start, progress: 12%
+2025-7-8 13:49:50-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:184.44MB, end 184.09MB, increase: -357.73KB
+2025-7-8 13:49:50-debug: // ---- build task 填充脚本数据到 settings.json ----
+2025-7-8 13:49:50-debug: // ---- build task 填充脚本数据到 settings.json ---- (1ms)
+2025-7-8 13:49:50-debug: run build task 填充脚本数据到 settings.json success in 1 ms√, progress: 13%
+2025-7-8 13:49:50-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 13:49:50-debug: [Build Memory track]: 填充脚本数据到 settings.json start:184.12MB, end 184.15MB, increase: 26.26KB
+2025-7-8 13:49:50-debug: 整理部分构建选项内数据到 settings.json start, progress: 13%
+2025-7-8 13:49:51-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (6ms)
+2025-7-8 13:49:51-debug: run build task 整理部分构建选项内数据到 settings.json success in 6 ms√, progress: 15%
+2025-7-8 13:49:51-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:184.18MB, end 184.30MB, increase: 129.66KB
+2025-7-8 13:49:57-debug: refresh db internal success
+2025-7-8 13:49:57-debug: refresh db assets success
+2025-7-8 13:49:57-debug: refresh db oops-framework success
+2025-7-8 13:49:57-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 13:49:57-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 13:49:57-debug: asset-db:refresh-all-database (682ms)
+2025-7-8 13:49:57-debug: asset-db:worker-effect-data-processing (-4ms)
+2025-7-8 13:49:57-debug: asset-db-hook-engine-extends-afterRefresh (-3ms)
+2025-7-8 13:56:43-debug: refresh db internal success
+2025-7-8 13:56:43-debug: %cImport%c: D:\WorkSpace\slxxx\assets\script\game\logic\Logic_game.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 13:56:43-debug: refresh db assets success
+2025-7-8 13:56:43-debug: refresh db oops-framework success
+2025-7-8 13:56:43-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 13:56:43-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 13:56:43-debug: asset-db:refresh-all-database (261ms)
+2025-7-8 13:56:43-debug: asset-db:worker-effect-data-processing (9ms)
+2025-7-8 13:56:43-debug: asset-db-hook-engine-extends-afterRefresh (10ms)
+2025-7-8 13:56:44-debug: Query all assets info in project
+2025-7-8 13:56:44-debug: init custom config: keepNodeUuid: false, useCache: true
+2025-7-8 13:56:44-debug: 查询 Asset Bundle start, progress: 0%
+2025-7-8 13:56:44-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 13:56:44-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1
+2025-7-8 13:56:44-debug:   Number of all scripts: 209
+2025-7-8 13:56:44-debug:   Number of other assets: 502
+2025-7-8 13:56:44-debug:   Number of all scenes: 1
+2025-7-8 13:56:44-debug: run build task 查询 Asset Bundle success in 11 ms√, progress: 5%
+2025-7-8 13:56:44-debug: // ---- build task 查询 Asset Bundle ---- (11ms)
+2025-7-8 13:56:44-debug: [Build Memory track]: 查询 Asset Bundle start:173.35MB, end 172.88MB, increase: -477.23KB
+2025-7-8 13:56:44-debug: 查询 Asset Bundle start, progress: 5%
+2025-7-8 13:56:44-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 13:56:44-debug: // ---- build task 查询 Asset Bundle ---- (7ms)
+2025-7-8 13:56:44-debug: run build task 查询 Asset Bundle success in 7 ms√, progress: 10%
+2025-7-8 13:56:44-debug: 整理部分构建选项内数据到 settings.json start, progress: 10%
+2025-7-8 13:56:44-debug: [Build Memory track]: 查询 Asset Bundle start:172.91MB, end 171.59MB, increase: -1352.68KB
+2025-7-8 13:56:44-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 13:56:44-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (3ms)
+2025-7-8 13:56:44-debug: run build task 整理部分构建选项内数据到 settings.json success in 3 ms√, progress: 12%
+2025-7-8 13:56:44-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:171.62MB, end 171.64MB, increase: 26.04KB
+2025-7-8 13:56:44-debug: 填充脚本数据到 settings.json start, progress: 12%
+2025-7-8 13:56:44-debug: // ---- build task 填充脚本数据到 settings.json ----
+2025-7-8 13:56:44-debug: [Build Memory track]: 填充脚本数据到 settings.json start:171.67MB, end 171.70MB, increase: 26.42KB
+2025-7-8 13:56:44-debug: run build task 填充脚本数据到 settings.json success in 3 ms√, progress: 13%
+2025-7-8 13:56:44-debug: // ---- build task 填充脚本数据到 settings.json ---- (3ms)
+2025-7-8 13:56:44-debug: 整理部分构建选项内数据到 settings.json start, progress: 13%
+2025-7-8 13:56:44-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 13:56:44-debug: run build task 整理部分构建选项内数据到 settings.json success in 8 ms√, progress: 15%
+2025-7-8 13:56:44-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:171.72MB, end 171.85MB, increase: 132.79KB
+2025-7-8 13:56:44-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (8ms)
+2025-7-8 14:11:29-debug: refresh db internal success
+2025-7-8 14:11:29-debug: refresh db assets success
+2025-7-8 14:11:29-debug: refresh db oops-framework success
+2025-7-8 14:11:29-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 14:11:29-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 14:11:29-debug: asset-db:refresh-all-database (434ms)
+2025-7-8 14:11:29-debug: asset-db:worker-effect-data-processing (3ms)
+2025-7-8 14:11:29-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
+2025-7-8 14:11:50-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\game\level\level1.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-8 14:11:50-debug: asset-db:reimport-assetf3c1a152-5d73-4a05-9a74-6d2c7e6e6a92 (10ms)
+2025-7-8 14:11:50-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\game\level\level1.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-8 14:11:50-debug: asset-db:reimport-assetf3c1a152-5d73-4a05-9a74-6d2c7e6e6a92 (6ms)
+2025-7-8 14:19:03-debug: refresh db internal success
+2025-7-8 14:19:03-debug: %cImport%c: D:\WorkSpace\slxxx\assets\script\game\item\Item_bubble.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 14:19:03-debug: %cImport%c: D:\WorkSpace\slxxx\assets\script\game\ui\LevelBase.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 14:19:03-debug: refresh db assets success
+2025-7-8 14:19:03-debug: refresh db oops-framework success
+2025-7-8 14:19:03-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 14:19:04-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 14:19:04-debug: asset-db:refresh-all-database (484ms)
+2025-7-8 14:19:04-debug: asset-db:worker-effect-data-processing (11ms)
+2025-7-8 14:19:04-debug: asset-db-hook-engine-extends-afterRefresh (23ms)
+2025-7-8 14:19:06-debug: Query all assets info in project
+2025-7-8 14:19:06-debug: init custom config: keepNodeUuid: false, useCache: true
+2025-7-8 14:19:06-debug: 查询 Asset Bundle start, progress: 0%
+2025-7-8 14:19:06-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 14:19:06-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1
+2025-7-8 14:19:06-debug:   Number of all scenes: 1
+2025-7-8 14:19:06-debug:   Number of all scripts: 209
+2025-7-8 14:19:06-debug:   Number of other assets: 502
+2025-7-8 14:19:06-debug: // ---- build task 查询 Asset Bundle ---- (106ms)
+2025-7-8 14:19:06-debug: run build task 查询 Asset Bundle success in 106 ms√, progress: 5%
+2025-7-8 14:19:06-debug: [Build Memory track]: 查询 Asset Bundle start:175.11MB, end 174.53MB, increase: -598.21KB
+2025-7-8 14:19:06-debug: 查询 Asset Bundle start, progress: 5%
+2025-7-8 14:19:06-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 14:19:06-debug: // ---- build task 查询 Asset Bundle ---- (5ms)
+2025-7-8 14:19:06-debug: run build task 查询 Asset Bundle success in 5 ms√, progress: 10%
+2025-7-8 14:19:06-debug: 整理部分构建选项内数据到 settings.json start, progress: 10%
+2025-7-8 14:19:06-debug: [Build Memory track]: 查询 Asset Bundle start:174.56MB, end 174.70MB, increase: 150.16KB
+2025-7-8 14:19:06-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 14:19:06-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (3ms)
+2025-7-8 14:19:06-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:174.73MB, end 174.76MB, increase: 26.71KB
+2025-7-8 14:19:06-debug: run build task 整理部分构建选项内数据到 settings.json success in 3 ms√, progress: 12%
+2025-7-8 14:19:06-debug: 填充脚本数据到 settings.json start, progress: 12%
+2025-7-8 14:19:06-debug: // ---- build task 填充脚本数据到 settings.json ----
+2025-7-8 14:19:06-debug: // ---- build task 填充脚本数据到 settings.json ---- (2ms)
+2025-7-8 14:19:06-debug: [Build Memory track]: 填充脚本数据到 settings.json start:174.79MB, end 174.81MB, increase: 26.26KB
+2025-7-8 14:19:06-debug: 整理部分构建选项内数据到 settings.json start, progress: 13%
+2025-7-8 14:19:06-debug: run build task 填充脚本数据到 settings.json success in 2 ms√, progress: 13%
+2025-7-8 14:19:06-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 14:19:06-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (49ms)
+2025-7-8 14:19:06-debug: run build task 整理部分构建选项内数据到 settings.json success in 49 ms√, progress: 15%
+2025-7-8 14:19:06-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:174.84MB, end 174.97MB, increase: 137.41KB
+2025-7-8 14:19:06-debug: Query all assets info in project
+2025-7-8 14:19:06-debug: init custom config: keepNodeUuid: false, useCache: true
+2025-7-8 14:19:06-debug: 查询 Asset Bundle start, progress: 0%
+2025-7-8 14:19:06-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 14:19:06-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1
+2025-7-8 14:19:06-debug:   Number of all scripts: 209
+2025-7-8 14:19:06-debug:   Number of other assets: 502
+2025-7-8 14:19:06-debug:   Number of all scenes: 1
+2025-7-8 14:19:06-debug: // ---- build task 查询 Asset Bundle ---- (28ms)
+2025-7-8 14:19:06-debug: run build task 查询 Asset Bundle success in 28 ms√, progress: 5%
+2025-7-8 14:19:06-debug: [Build Memory track]: 查询 Asset Bundle start:175.57MB, end 175.76MB, increase: 193.36KB
+2025-7-8 14:19:06-debug: 查询 Asset Bundle start, progress: 5%
+2025-7-8 14:19:06-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 14:19:06-debug: // ---- build task 查询 Asset Bundle ---- (7ms)
+2025-7-8 14:19:06-debug: [Build Memory track]: 查询 Asset Bundle start:175.79MB, end 175.93MB, increase: 140.71KB
+2025-7-8 14:19:06-debug: 整理部分构建选项内数据到 settings.json start, progress: 10%
+2025-7-8 14:19:06-debug: run build task 查询 Asset Bundle success in 7 ms√, progress: 10%
+2025-7-8 14:19:06-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 14:19:06-debug: 填充脚本数据到 settings.json start, progress: 12%
+2025-7-8 14:19:06-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (2ms)
+2025-7-8 14:19:06-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:175.96MB, end 175.98MB, increase: 25.67KB
+2025-7-8 14:19:06-debug: run build task 整理部分构建选项内数据到 settings.json success in 2 ms√, progress: 12%
+2025-7-8 14:19:06-debug: // ---- build task 填充脚本数据到 settings.json ----
+2025-7-8 14:19:06-debug: // ---- build task 填充脚本数据到 settings.json ---- (2ms)
+2025-7-8 14:19:06-debug: run build task 填充脚本数据到 settings.json success in 2 ms√, progress: 13%
+2025-7-8 14:19:06-debug: [Build Memory track]: 填充脚本数据到 settings.json start:176.01MB, end 176.04MB, increase: 26.90KB
+2025-7-8 14:19:06-debug: 整理部分构建选项内数据到 settings.json start, progress: 13%
+2025-7-8 14:19:06-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 14:19:06-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (8ms)
+2025-7-8 14:19:06-debug: run build task 整理部分构建选项内数据到 settings.json success in 8 ms√, progress: 15%
+2025-7-8 14:19:06-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:176.06MB, end 174.83MB, increase: -1265.82KB
+2025-7-8 14:19:21-debug: refresh db internal success
+2025-7-8 14:19:21-debug: refresh db assets success
+2025-7-8 14:19:21-debug: refresh db oops-framework success
+2025-7-8 14:19:21-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 14:19:21-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 14:19:21-debug: asset-db:refresh-all-database (282ms)
+2025-7-8 14:19:21-debug: asset-db:worker-effect-data-processing (2ms)
+2025-7-8 14:19:21-debug: asset-db-hook-engine-extends-afterRefresh (4ms)
+2025-7-8 14:19:49-debug: refresh db internal success
+2025-7-8 14:19:50-debug: refresh db assets success
+2025-7-8 14:19:50-debug: refresh db oops-framework success
+2025-7-8 14:19:50-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 14:19:50-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 14:19:50-debug: asset-db:refresh-all-database (244ms)
+2025-7-8 14:19:50-debug: asset-db:worker-effect-data-processing (3ms)
+2025-7-8 14:19:50-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
+2025-7-8 14:20:06-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\game\level\level1.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-8 14:20:06-debug: asset-db:reimport-assetf3c1a152-5d73-4a05-9a74-6d2c7e6e6a92 (23ms)
+2025-7-8 14:20:06-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\game\level\level1.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-8 14:20:06-debug: asset-db:reimport-assetf3c1a152-5d73-4a05-9a74-6d2c7e6e6a92 (6ms)
+2025-7-8 14:20:07-debug: Query all assets info in project
+2025-7-8 14:20:07-debug: init custom config: keepNodeUuid: false, useCache: true
+2025-7-8 14:20:07-debug: 查询 Asset Bundle start, progress: 0%
+2025-7-8 14:20:07-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 14:20:07-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1
+2025-7-8 14:20:07-debug:   Number of all scenes: 1
+2025-7-8 14:20:07-debug: // ---- build task 查询 Asset Bundle ---- (12ms)
+2025-7-8 14:20:07-debug: [Build Memory track]: 查询 Asset Bundle start:177.53MB, end 177.83MB, increase: 299.93KB
+2025-7-8 14:20:07-debug:   Number of other assets: 502
+2025-7-8 14:20:07-debug:   Number of all scripts: 209
+2025-7-8 14:20:07-debug: run build task 查询 Asset Bundle success in 12 ms√, progress: 5%
+2025-7-8 14:20:07-debug: 查询 Asset Bundle start, progress: 5%
+2025-7-8 14:20:07-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 14:20:07-debug: // ---- build task 查询 Asset Bundle ---- (4ms)
+2025-7-8 14:20:07-debug: [Build Memory track]: 查询 Asset Bundle start:177.85MB, end 177.99MB, increase: 140.12KB
+2025-7-8 14:20:07-debug: run build task 查询 Asset Bundle success in 4 ms√, progress: 10%
+2025-7-8 14:20:07-debug: 整理部分构建选项内数据到 settings.json start, progress: 10%
+2025-7-8 14:20:07-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 14:20:07-debug: run build task 整理部分构建选项内数据到 settings.json success in 1 ms√, progress: 12%
+2025-7-8 14:20:07-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (1ms)
+2025-7-8 14:20:07-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:178.02MB, end 178.04MB, increase: 26.18KB
+2025-7-8 14:20:07-debug: 填充脚本数据到 settings.json start, progress: 12%
+2025-7-8 14:20:07-debug: // ---- build task 填充脚本数据到 settings.json ----
+2025-7-8 14:20:07-debug: // ---- build task 填充脚本数据到 settings.json ---- (1ms)
+2025-7-8 14:20:07-debug: run build task 填充脚本数据到 settings.json success in 1 ms√, progress: 13%
+2025-7-8 14:20:07-debug: 整理部分构建选项内数据到 settings.json start, progress: 13%
+2025-7-8 14:20:07-debug: [Build Memory track]: 填充脚本数据到 settings.json start:178.08MB, end 178.11MB, increase: 28.77KB
+2025-7-8 14:20:07-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 14:20:07-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (7ms)
+2025-7-8 14:20:07-debug: run build task 整理部分构建选项内数据到 settings.json success in 7 ms√, progress: 15%
+2025-7-8 14:20:07-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:178.13MB, end 178.26MB, increase: 127.89KB
+2025-7-8 14:20:30-debug: init custom config: keepNodeUuid: false, useCache: true
+2025-7-8 14:20:30-debug: Query all assets info in project
+2025-7-8 14:20:30-debug: 查询 Asset Bundle start, progress: 0%
+2025-7-8 14:20:30-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 14:20:30-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1
+2025-7-8 14:20:30-debug:   Number of all scenes: 1
+2025-7-8 14:20:30-debug:   Number of all scripts: 209
+2025-7-8 14:20:30-debug:   Number of other assets: 502
+2025-7-8 14:20:30-debug: // ---- build task 查询 Asset Bundle ---- (41ms)
+2025-7-8 14:20:30-debug: run build task 查询 Asset Bundle success in 41 ms√, progress: 5%
+2025-7-8 14:20:30-debug: [Build Memory track]: 查询 Asset Bundle start:178.91MB, end 178.88MB, increase: -31.46KB
+2025-7-8 14:20:30-debug: 查询 Asset Bundle start, progress: 5%
+2025-7-8 14:20:30-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 14:20:30-debug: // ---- build task 查询 Asset Bundle ---- (15ms)
+2025-7-8 14:20:30-debug: [Build Memory track]: 查询 Asset Bundle start:178.91MB, end 179.29MB, increase: 391.54KB
+2025-7-8 14:20:30-debug: run build task 查询 Asset Bundle success in 15 ms√, progress: 10%
+2025-7-8 14:20:30-debug: 整理部分构建选项内数据到 settings.json start, progress: 10%
+2025-7-8 14:20:30-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 14:20:30-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (3ms)
+2025-7-8 14:20:30-debug: run build task 整理部分构建选项内数据到 settings.json success in 3 ms√, progress: 12%
+2025-7-8 14:20:30-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:179.32MB, end 179.43MB, increase: 109.36KB
+2025-7-8 14:20:30-debug: 填充脚本数据到 settings.json start, progress: 12%
+2025-7-8 14:20:30-debug: // ---- build task 填充脚本数据到 settings.json ----
+2025-7-8 14:20:30-debug: run build task 填充脚本数据到 settings.json success in 3 ms√, progress: 13%
+2025-7-8 14:20:30-debug: // ---- build task 填充脚本数据到 settings.json ---- (3ms)
+2025-7-8 14:20:30-debug: [Build Memory track]: 填充脚本数据到 settings.json start:179.46MB, end 179.52MB, increase: 71.02KB
+2025-7-8 14:20:30-debug: 整理部分构建选项内数据到 settings.json start, progress: 13%
+2025-7-8 14:20:30-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 14:20:30-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (19ms)
+2025-7-8 14:20:30-debug: run build task 整理部分构建选项内数据到 settings.json success in 19 ms√, progress: 15%
+2025-7-8 14:20:30-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:179.55MB, end 179.30MB, increase: -259.07KB
+2025-7-8 14:20:30-debug: refresh db internal success
+2025-7-8 14:20:30-debug: %cImport%c: D:\WorkSpace\slxxx\assets\script\game\item\Item_bubble.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 14:20:30-debug: refresh db assets success
+2025-7-8 14:20:30-debug: refresh db oops-framework success
+2025-7-8 14:20:30-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 14:20:30-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 14:20:30-debug: asset-db:refresh-all-database (560ms)
+2025-7-8 14:20:30-debug: asset-db:worker-effect-data-processing (2ms)
+2025-7-8 14:20:30-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+2025-7-8 14:20:31-debug: Query all assets info in project
+2025-7-8 14:20:31-debug: init custom config: keepNodeUuid: false, useCache: true
+2025-7-8 14:20:31-debug: 查询 Asset Bundle start, progress: 0%
+2025-7-8 14:20:31-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 14:20:31-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1
+2025-7-8 14:20:31-debug:   Number of all scenes: 1
+2025-7-8 14:20:31-debug:   Number of all scripts: 209
+2025-7-8 14:20:31-debug:   Number of other assets: 502
+2025-7-8 14:20:32-debug: // ---- build task 查询 Asset Bundle ---- (39ms)
+2025-7-8 14:20:32-debug: run build task 查询 Asset Bundle success in 39 ms√, progress: 5%
+2025-7-8 14:20:32-debug: [Build Memory track]: 查询 Asset Bundle start:179.45MB, end 179.63MB, increase: 180.01KB
+2025-7-8 14:20:32-debug: 查询 Asset Bundle start, progress: 5%
+2025-7-8 14:20:32-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 14:20:32-debug: run build task 查询 Asset Bundle success in 5 ms√, progress: 10%
+2025-7-8 14:20:32-debug: [Build Memory track]: 查询 Asset Bundle start:179.65MB, end 179.79MB, increase: 143.28KB
+2025-7-8 14:20:32-debug: // ---- build task 查询 Asset Bundle ---- (5ms)
+2025-7-8 14:20:32-debug: 整理部分构建选项内数据到 settings.json start, progress: 10%
+2025-7-8 14:20:32-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 14:20:32-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (2ms)
+2025-7-8 14:20:32-debug: run build task 整理部分构建选项内数据到 settings.json success in 2 ms√, progress: 12%
+2025-7-8 14:20:32-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:179.82MB, end 179.85MB, increase: 32.41KB
+2025-7-8 14:20:32-debug: 填充脚本数据到 settings.json start, progress: 12%
+2025-7-8 14:20:32-debug: // ---- build task 填充脚本数据到 settings.json ----
+2025-7-8 14:20:32-debug: // ---- build task 填充脚本数据到 settings.json ---- (1ms)
+2025-7-8 14:20:32-debug: run build task 填充脚本数据到 settings.json success in 1 ms√, progress: 13%
+2025-7-8 14:20:32-debug: [Build Memory track]: 填充脚本数据到 settings.json start:179.88MB, end 179.91MB, increase: 25.32KB
+2025-7-8 14:20:32-debug: 整理部分构建选项内数据到 settings.json start, progress: 13%
+2025-7-8 14:20:32-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 14:20:32-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (10ms)
+2025-7-8 14:20:32-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:179.94MB, end 180.06MB, increase: 127.84KB
+2025-7-8 14:20:32-debug: run build task 整理部分构建选项内数据到 settings.json success in 10 ms√, progress: 15%
+2025-7-8 14:20:32-debug: Query all assets info in project
+2025-7-8 14:20:32-debug: init custom config: keepNodeUuid: false, useCache: true
+2025-7-8 14:20:32-debug: 查询 Asset Bundle start, progress: 0%
+2025-7-8 14:20:32-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 14:20:32-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1
+2025-7-8 14:20:32-debug:   Number of all scenes: 1
+2025-7-8 14:20:32-debug:   Number of all scripts: 209
+2025-7-8 14:20:32-debug:   Number of other assets: 502
+2025-7-8 14:20:32-debug: // ---- build task 查询 Asset Bundle ---- (18ms)
+2025-7-8 14:20:32-debug: run build task 查询 Asset Bundle success in 18 ms√, progress: 5%
+2025-7-8 14:20:32-debug: [Build Memory track]: 查询 Asset Bundle start:180.67MB, end 180.80MB, increase: 137.25KB
+2025-7-8 14:20:32-debug: 查询 Asset Bundle start, progress: 5%
+2025-7-8 14:20:32-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-8 14:20:32-debug: // ---- build task 查询 Asset Bundle ---- (8ms)
+2025-7-8 14:20:32-debug: run build task 查询 Asset Bundle success in 8 ms√, progress: 10%
+2025-7-8 14:20:32-debug: [Build Memory track]: 查询 Asset Bundle start:180.83MB, end 179.59MB, increase: -1265.61KB
+2025-7-8 14:20:32-debug: 整理部分构建选项内数据到 settings.json start, progress: 10%
+2025-7-8 14:20:32-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 14:20:32-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (3ms)
+2025-7-8 14:20:32-debug: run build task 整理部分构建选项内数据到 settings.json success in 3 ms√, progress: 12%
+2025-7-8 14:20:32-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:179.62MB, end 179.65MB, increase: 26.51KB
+2025-7-8 14:20:32-debug: 填充脚本数据到 settings.json start, progress: 12%
+2025-7-8 14:20:32-debug: // ---- build task 填充脚本数据到 settings.json ----
+2025-7-8 14:20:32-debug: // ---- build task 填充脚本数据到 settings.json ---- (1ms)
+2025-7-8 14:20:32-debug: run build task 填充脚本数据到 settings.json success in 1 ms√, progress: 13%
+2025-7-8 14:20:32-debug: 整理部分构建选项内数据到 settings.json start, progress: 13%
+2025-7-8 14:20:32-debug: [Build Memory track]: 填充脚本数据到 settings.json start:179.68MB, end 179.70MB, increase: 26.06KB
+2025-7-8 14:20:32-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-8 14:20:32-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (13ms)
+2025-7-8 14:20:32-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:179.73MB, end 179.86MB, increase: 132.55KB
+2025-7-8 14:20:32-debug: run build task 整理部分构建选项内数据到 settings.json success in 13 ms√, progress: 15%
+2025-7-8 14:20:56-debug: refresh db internal success
+2025-7-8 14:20:56-debug: refresh db assets success
+2025-7-8 14:20:56-debug: refresh db oops-framework success
+2025-7-8 14:20:56-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 14:20:56-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 14:20:56-debug: asset-db:refresh-all-database (238ms)
+2025-7-8 14:20:56-debug: asset-db:worker-effect-data-processing (-1ms)
+2025-7-8 14:20:56-debug: asset-db-hook-engine-extends-afterRefresh (-1ms)
+2025-7-8 14:39:16-debug: refresh db internal success
+2025-7-8 14:39:16-debug: %cImport%c: D:\WorkSpace\slxxx\assets\script\game\ui\UI_Game.tsbackground: #aaff85; color: #000;color: #000;
+2025-7-8 14:39:16-debug: refresh db assets success
+2025-7-8 14:39:16-debug: refresh db oops-framework success
+2025-7-8 14:39:16-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 14:39:16-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 14:39:16-debug: asset-db:refresh-all-database (431ms)
+2025-7-8 14:39:16-debug: asset-db:worker-effect-data-processing (5ms)
+2025-7-8 14:39:16-debug: asset-db-hook-engine-extends-afterRefresh (7ms)
+2025-7-8 15:43:23-debug: refresh db internal success
+2025-7-8 15:43:23-debug: refresh db assets success
+2025-7-8 15:43:24-debug: refresh db oops-framework success
+2025-7-8 15:43:24-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 15:43:24-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 15:43:24-debug: asset-db:refresh-all-database (1185ms)
+2025-7-8 15:43:24-debug: asset-db:worker-effect-data-processing (20ms)
+2025-7-8 15:43:24-debug: asset-db-hook-engine-extends-afterRefresh (29ms)
+2025-7-8 16:35:46-debug: refresh db internal success
+2025-7-8 16:35:46-debug: refresh db assets success
+2025-7-8 16:35:46-debug: refresh db oops-framework success
+2025-7-8 16:35:46-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 16:35:46-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 16:35:46-debug: asset-db:refresh-all-database (751ms)
+2025-7-8 16:35:46-debug: asset-db:worker-effect-data-processing (13ms)
+2025-7-8 16:35:46-debug: asset-db-hook-engine-extends-afterRefresh (22ms)
+2025-7-8 16:35:48-warn: Error: Input file contains unsupported image format
+2025-7-8 16:35:48-warn: resizeThumbnail failed for db://internal/default_ui/default_sprite.png@f9941
+2025-7-8 16:37:42-debug: refresh db internal success
+2025-7-8 16:37:42-debug: refresh db assets success
+2025-7-8 16:37:42-debug: refresh db oops-framework success
+2025-7-8 16:37:42-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-8 16:37:42-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-8 16:37:42-debug: asset-db:worker-effect-data-processing (2ms)
+2025-7-8 16:37:42-debug: asset-db:refresh-all-database (374ms)
+2025-7-8 16:37:42-debug: asset-db-hook-engine-extends-afterRefresh (2ms)

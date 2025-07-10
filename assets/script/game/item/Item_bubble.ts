@@ -1,16 +1,17 @@
 import { tween } from 'cc';
-import { _decorator, Component, Node } from 'cc';
+import { _decorator, Component, Node, Color } from 'cc';
 import { ElimLocColor } from '../../common/GameConfig';
 import { v3 } from 'cc';
 import EventName from '../../common/EventName';
 import { oops } from '../../../../extensions/oops-plugin-framework/assets/core/Oops';
+import Logic_Game from '../logic/Logic_game';
 const { ccclass, property, inspector } = _decorator;
 
 @ccclass
 export default class Item_bubble extends Component {
 
     //气泡
-    @property(Node) 
+    @property(Node)
     public NodeMask: Node = new Node();
     //精灵根节点
     @property(Node) NodeSpRoot: Node = new Node();
@@ -32,6 +33,8 @@ export default class Item_bubble extends Component {
 
     protected onLoad(): void {
         this.node.on(Node.EventType.TOUCH_END, this._onClickBubble, this);
+        let bTop = Logic_Game.getCurLayerIndex() == this.layer
+        this.NodeMask.color = bTop ? Color.GREEN : Color.RED;
         // this.color = Math.floor(Math.random() * ElimLocColor.Max);
     }
 
@@ -41,8 +44,9 @@ export default class Item_bubble extends Component {
 
     //点击泡泡事件
     private _onClickBubble() {
+        if (Logic_Game.getCurLayerIndex() != this.layer) return;
         tween(this.NodeMask)
-        .to(0.2, { opacity: 0, scale: v3(1.5,1.5,1.5) })
+            .to(0.2, { opacity: 0, scale: v3(1.5, 1.5, 1.5) })
             .call(() => {
                 oops.message.dispatchEvent(EventName.GAME_BUBBLE_BOOM, this);
             })
@@ -50,11 +54,11 @@ export default class Item_bubble extends Component {
     }
 
     //获取泡泡根节点
-    public getBubbleRoot():Node {
+    public getBubbleRoot(): Node {
         return this.NodeSpRoot;
     }
 
-    public remove(){
+    public remove() {
         this.node.removeFromParent();
     }
 

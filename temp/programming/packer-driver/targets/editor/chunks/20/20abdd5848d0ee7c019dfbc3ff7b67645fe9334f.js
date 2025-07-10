@@ -1,0 +1,96 @@
+System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _context) {
+  "use strict";
+
+  var _reporterNs, _cclegacy, LayerType, _crd, UIID, UIConfigData;
+
+  function _reportPossibleCrUseOfLayerType(extras) {
+    _reporterNs.report("LayerType", "db://oops-framework/core/gui/layer/LayerEnum", _context.meta, extras);
+  }
+
+  function _reportPossibleCrUseOfUIConfig(extras) {
+    _reporterNs.report("UIConfig", "db://oops-framework/core/gui/layer/UIConfig", _context.meta, extras);
+  }
+
+  return {
+    setters: [function (_unresolved_) {
+      _reporterNs = _unresolved_;
+    }, function (_cc) {
+      _cclegacy = _cc.cclegacy;
+    }, function (_unresolved_2) {
+      LayerType = _unresolved_2.LayerType;
+    }],
+    execute: function () {
+      _crd = true;
+
+      _cclegacy._RF.push({}, "ffa5c27PYVCvoC7Y7YOyl/8", "GameUIConfig", undefined);
+      /*
+       * @Date: 2021-08-12 09:33:37
+       * @LastEditors: dgflash
+       * @LastEditTime: 2022-11-11 17:41:53
+       */
+
+
+      /** 界面唯一标识（方便服务器通过编号数据触发界面打开） */
+      _export("UIID", UIID = /*#__PURE__*/function (UIID) {
+        UIID[UIID["Loading"] = 1] = "Loading";
+        UIID[UIID["Alert"] = 2] = "Alert";
+        UIID[UIID["Confirm"] = 3] = "Confirm";
+        UIID[UIID["Demo"] = 4] = "Demo";
+        UIID[UIID["Demo_Role_Info"] = 5] = "Demo_Role_Info";
+        UIID[UIID["UI_Game"] = 6] = "UI_Game";
+        return UIID;
+      }({}));
+      /** 打开界面方式的配置数据 */
+
+
+      _export("UIConfigData", UIConfigData = {
+        [UIID.Loading]: {
+          layer: (_crd && LayerType === void 0 ? (_reportPossibleCrUseOfLayerType({
+            error: Error()
+          }), LayerType) : LayerType).UI,
+          prefab: "loading/prefab/loading",
+          bundle: "resources"
+        },
+        [UIID.Alert]: {
+          layer: (_crd && LayerType === void 0 ? (_reportPossibleCrUseOfLayerType({
+            error: Error()
+          }), LayerType) : LayerType).Dialog,
+          prefab: "common/prefab/alert",
+          mask: true
+        },
+        [UIID.Confirm]: {
+          layer: (_crd && LayerType === void 0 ? (_reportPossibleCrUseOfLayerType({
+            error: Error()
+          }), LayerType) : LayerType).Dialog,
+          prefab: "common/prefab/confirm",
+          mask: true
+        },
+        [UIID.Demo]: {
+          layer: (_crd && LayerType === void 0 ? (_reportPossibleCrUseOfLayerType({
+            error: Error()
+          }), LayerType) : LayerType).UI,
+          prefab: "gui/prefab/demo"
+        },
+        [UIID.Demo_Role_Info]: {
+          layer: (_crd && LayerType === void 0 ? (_reportPossibleCrUseOfLayerType({
+            error: Error()
+          }), LayerType) : LayerType).UI,
+          prefab: "gui/prefab/role_info"
+        },
+        [UIID.UI_Game]: {
+          layer: (_crd && LayerType === void 0 ? (_reportPossibleCrUseOfLayerType({
+            error: Error()
+          }), LayerType) : LayerType).UI,
+          prefab: "prefabs/UI_Game",
+          mask: true,
+          bundle: 'game'
+        }
+      });
+
+      _cclegacy._RF.pop();
+
+      _crd = false;
+    }
+  };
+});
+//# sourceMappingURL=20abdd5848d0ee7c019dfbc3ff7b67645fe9334f.js.map

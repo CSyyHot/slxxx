@@ -26,20 +26,17 @@ export default class Item_Sprite extends GameComponent {
         let enumValue = Object.values(ElimLocColor);
         this.color = enumValue[Math.floor(Math.random() * enumValue.length)];
         this.setSprite(this.sp_Img,`img/sprites/${this.color}/spriteFrame`,'game')
-        console.log(' == >2')
     }
 
     start(){
         // let res = this.getRes(`img/sprites/${this.color}`,SpriteFrame,'game');
   
         // this.sp_Img.spriteFrame = res;
-        console.log(' == >3')
     }
 
     public init(value : ElimLocColor){
         this.color = value;
         this.setSprite(this.sp_Img,`img/sprites/${this.color}/spriteFrame`,'game')
-        console.log(' == >1')
     }
 
 

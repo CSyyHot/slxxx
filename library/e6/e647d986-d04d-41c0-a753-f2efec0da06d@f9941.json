@@ -1,0 +1,90 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "小方",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 286,
+      "height": 286
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 286,
+      "height": 286
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "vertices": {
+      "rawPosition": [
+        -143,
+        -143,
+        0,
+        143,
+        -143,
+        0,
+        -143,
+        143,
+        0,
+        143,
+        143,
+        0
+      ],
+      "indexes": [
+        0,
+        1,
+        2,
+        2,
+        1,
+        3
+      ],
+      "uv": [
+        0,
+        286,
+        286,
+        286,
+        0,
+        0,
+        286,
+        0
+      ],
+      "nuv": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "minPos": {
+        "x": -143,
+        "y": -143,
+        "z": 0
+      },
+      "maxPos": {
+        "x": 143,
+        "y": 143,
+        "z": 0
+      }
+    },
+    "texture": "e647d986-d04d-41c0-a753-f2efec0da06d@6c48a",
+    "packable": true,
+    "pixelsToUnit": 100,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "meshType": 0
+  }
+}

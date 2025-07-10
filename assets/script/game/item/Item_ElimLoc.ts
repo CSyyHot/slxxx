@@ -93,40 +93,5 @@ export default class Item_ElimLoc extends GameComponent {
     }
 
     private setNodeColor(color: ElimLocColor): void {
-        // switch (color) {
-        //     case ElimLocColor.Red:
-        //         this.node.color = Color.RED;
-        //         break;
-        //     case ElimLocColor.Blue:
-        //         this.node.color = Color.BLUE;
-        //         break;
-        //     case ElimLocColor.Green:
-        //         this.node.color = Color.GREEN;
-        //         break;
-        //     case ElimLocColor.Yellow:
-        //         this.node.color = Color.YELLOW;
-        //         break;
-        //     case ElimLocColor.Purple:
-        //         this.node.color = Color.MAGENTA;
-        //         break;
-        //     case ElimLocColor.Orange:
-        //         this.node.color = Color.YELLOW;
-        //         break;
-        //     case ElimLocColor.Cyan:
-        //         this.node.color = Color.CYAN;
-        //         break;
-        //     case ElimLocColor.White:
-        //         this.node.color = Color.WHITE;
-        //         break;
-        //     case ElimLocColor.Black:
-        //         this.node.color = Color.BLACK;
-        //         break;
-        //     case ElimLocColor.Gray:
-        //         this.node.color = Color.GRAY;
-        //         break;
-        //     default:
-        //         this.node.color = Color.WHITE;
-        //         break;
-        // }
     }
 }

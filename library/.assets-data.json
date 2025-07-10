@@ -441,32 +441,52 @@
   },
   "ba0b085f-f8d5-40b0-9964-2fd25728d707": {
     "url": "db://assets/main.scene",
-    "value": {},
+    "value": {
+      "depends": [
+        "ba0b085f-f8d5-40b0-9964-2fd25728d707",
+        "f7cacafc-a860-4b44-97e3-713c6f11b70f"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "043ba4a7-241a-47dd-9ab8-51c46c141c99",
+        "0eec0b38-aab6-45ee-89cf-95806b0fecbe"
+      ]
+    },
     "versionCode": 1
   },
   "0f8f84c7-5a96-49fe-a127-f66d9c90c822": {
     "url": "db://assets/resources/config.json",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "b389ba94-1b8c-4e51-84c4-0ae55a3d5c99": {
     "url": "db://assets/resources/audios/Gravel.mp3",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "acbe03ba-4e92-43cf-a521-c5337c12e38b": {
     "url": "db://assets/resources/project.manifest",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "4eada1a4-cb98-4e24-ba67-fa8126531d52": {
     "url": "db://assets/resources/version.manifest",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "d0d4d969-8db9-4024-86e4-527d8b354ead": {
     "url": "db://assets/resources/audios/nocturne.mp3",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "6cdeb7f3-6a17-40e2-9570-7bf47e030563": {
@@ -476,77 +496,143 @@
   },
   "0430e564-9665-435e-9895-7b8e19fcb0b9": {
     "url": "db://assets/resources/common/anim/button_scale_end.anim",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "99c3c7ad-3086-4333-81e6-19b82da0c89d": {
     "url": "db://assets/resources/common/anim/button_scale_start.anim",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "4cecde51-d46d-4b20-b02e-e58f063ec56f": {
     "url": "db://assets/resources/common/anim/notify.anim",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "51127053-183b-41dc-b9d5-de54f6774526": {
     "url": "db://assets/resources/common/prefab/alert.prefab",
-    "value": {},
+    "value": {
+      "depends": [
+        "56a0bfc3-686d-4e85-bb26-5f5a6855ae06@f9941",
+        "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+        "544e49d6-3f05-4fa8-9a9e-091f98fc2ce8@f9941",
+        "951249e0-9f16-456d-8b85-a6ca954da16b@f9941",
+        "f9cfbca9-9f35-4dda-8925-64e34e6e9802@f9941"
+      ],
+      "dependScripts": [
+        "110c8bc4-7793-443c-bfcd-f66786427697",
+        "653bff15-3c2e-459f-8f73-14916a5d5831"
+      ]
+    },
     "versionCode": 1
   },
   "b2c7551a-2cd9-4ef0-beef-fdce5988ff03": {
     "url": "db://assets/resources/common/prefab/confirm.prefab",
-    "value": {},
+    "value": {
+      "depends": [
+        "56a0bfc3-686d-4e85-bb26-5f5a6855ae06@f9941",
+        "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+        "544e49d6-3f05-4fa8-9a9e-091f98fc2ce8@f9941",
+        "951249e0-9f16-456d-8b85-a6ca954da16b@f9941",
+        "f9cfbca9-9f35-4dda-8925-64e34e6e9802@f9941"
+      ],
+      "dependScripts": [
+        "110c8bc4-7793-443c-bfcd-f66786427697",
+        "653bff15-3c2e-459f-8f73-14916a5d5831"
+      ]
+    },
     "versionCode": 1
   },
   "142393a8-2641-4775-a79c-cbfe1bd9e5ca": {
     "url": "db://assets/resources/common/prefab/mask.prefab",
-    "value": {},
+    "value": {
+      "depends": [
+        "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941"
+      ],
+      "dependScripts": []
+    },
     "versionCode": 1
   },
   "80f1f6cc-e3c7-4c99-8b81-1083aa66330a": {
     "url": "db://assets/resources/common/prefab/notify.prefab",
-    "value": {},
+    "value": {
+      "depends": [
+        "ef58b575-d5bd-4b6b-ac05-6364e90ff8fc@f9941",
+        "4cecde51-d46d-4b20-b02e-e58f063ec56f"
+      ],
+      "dependScripts": [
+        "110c8bc4-7793-443c-bfcd-f66786427697",
+        "01391329-e97d-469f-9e78-ae4cdabcde0a"
+      ]
+    },
     "versionCode": 1
   },
   "9498d064-7cb5-4005-b470-3af693c28cc7": {
     "url": "db://assets/resources/common/prefab/wait.prefab",
-    "value": {},
+    "value": {
+      "depends": [
+        "57520716-48c8-4a19-8acf-41c9f8777fb0@f9941",
+        "06942a20-0474-4385-9a85-293366d2473e@f9941"
+      ],
+      "dependScripts": [
+        "9514333f-f363-4238-b286-cf0d78265992"
+      ]
+    },
     "versionCode": 1
   },
   "9fa4ce44-23c1-4a20-9b6c-29623ff951af": {
     "url": "db://assets/resources/common/texture/auto-atlas.pac",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "f9cfbca9-9f35-4dda-8925-64e34e6e9802": {
     "url": "db://assets/resources/common/texture/bg_window.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "56a0bfc3-686d-4e85-bb26-5f5a6855ae06": {
     "url": "db://assets/resources/common/texture/btn_ok.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "06942a20-0474-4385-9a85-293366d2473e": {
     "url": "db://assets/resources/common/texture/loading.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "ef58b575-d5bd-4b6b-ac05-6364e90ff8fc": {
     "url": "db://assets/resources/common/texture/toast.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "b92e9be8-b6df-4e15-8b4b-16326a243229": {
     "url": "db://assets/resources/config/game/Language.json",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "632275d6-db6d-4335-9d55-31da137fb8f6": {
     "url": "db://assets/resources/config/game/NetCode.json",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "f9cfbca9-9f35-4dda-8925-64e34e6e9802@6c48a": {
@@ -587,7 +673,9 @@
   },
   "f563a1f3-e357-40cf-9fdb-28ad8b1b1d1d": {
     "url": "db://assets/resources/config/game/PromptWindow.json",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "f9cfbca9-9f35-4dda-8925-64e34e6e9802@f9941": {
@@ -601,7 +689,9 @@
   },
   "ff18f0c9-550b-4e48-aca8-d37fe1d2b510": {
     "url": "db://assets/resources/config/game/RoleJob.json",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "56a0bfc3-686d-4e85-bb26-5f5a6855ae06@f9941": {
@@ -624,12 +714,16 @@
   },
   "11a2f047-e929-4f50-8df1-d31311013e88": {
     "url": "db://assets/resources/config/game/RoleLevelUp.json",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "34c4dead-1166-4a46-ab10-efba80c0e2ed": {
     "url": "db://assets/resources/content/role/model1.atlas",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "ef58b575-d5bd-4b6b-ac05-6364e90ff8fc@f9941": {
@@ -643,47 +737,122 @@
   },
   "04254b30-9771-4e13-b7cc-888a0f812a1d": {
     "url": "db://assets/resources/content/role/model1.json",
-    "value": {},
+    "value": {
+      "depends": [
+        "f1358af2-8b3d-4816-ae38-bc2a2d38105f@6c48a"
+      ]
+    },
     "versionCode": 1
   },
   "f1358af2-8b3d-4816-ae38-bc2a2d38105f": {
     "url": "db://assets/resources/content/role/model1.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "6b14b71e-74ef-4af5-9375-546472b45751": {
     "url": "db://assets/resources/game/battle/role.prefab",
-    "value": {},
+    "value": {
+      "depends": [
+        "6ee5f40e-b1b2-47a9-b428-4147a1bd955a"
+      ],
+      "dependScripts": [
+        "a1be2022-0f27-472d-97e6-d445ac3d0df8",
+        "60726b1a-adbb-480c-97cb-2c4fbbe7228b"
+      ]
+    },
     "versionCode": 1
   },
   "5b6511a4-181b-4c81-9f9c-51e4c21b4d64": {
     "url": "db://assets/resources/gui/prefab/demo.prefab",
-    "value": {},
+    "value": {
+      "depends": [
+        "a65eaaec-d315-4134-a79e-23bb817d1939@f9941",
+        "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+        "544e49d6-3f05-4fa8-9a9e-091f98fc2ce8@f9941",
+        "951249e0-9f16-456d-8b85-a6ca954da16b@f9941",
+        "3f3e5a01-8a46-4aec-affb-e23d403fc166@f9941",
+        "4b10079c-763d-40a9-b288-199e0a08bbef@f9941",
+        "225a80ed-d82f-416a-900d-438675d18170@f9941",
+        "d3de4991-3456-4787-8186-1b548039579c@f9941",
+        "6c1b17dd-cee8-411b-a947-91300be76807@f9941",
+        "0caa8593-eab0-4c16-9262-edb4f671bada@f9941",
+        "85df24a3-5dd8-4e14-a427-060b2e841f53@f9941",
+        "dda672ed-158b-414d-96e3-07e5cd5aca1e@f9941",
+        "d034d979-447a-4772-9c6f-670cf9ad8e8d@f9941",
+        "0e3767b1-41b1-4dd6-ba8e-9afac0027ca5@f9941",
+        "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941"
+      ],
+      "dependScripts": [
+        "11b9693f-4486-45e7-b2e8-7a1c7297a1ec",
+        "5778618c-37a4-4f6d-a013-f5bf51997d7c",
+        "f7b4317b-d018-4f96-bcf8-20f8591a6b0b",
+        "fff0f2f0-54d8-4d7b-9f55-8ab59308f149",
+        "110c8bc4-7793-443c-bfcd-f66786427697",
+        "da96e9fb-598a-4f4d-a3c8-90ed65fcdbb1",
+        "8d645c8e-6d7d-45bc-97e4-dac6e2d2bc69",
+        "46770dbb-ecc5-4250-99ad-b71fcaaadfda"
+      ]
+    },
     "versionCode": 1
   },
   "5d143d96-858f-4478-8bb4-f8279e87b509": {
     "url": "db://assets/resources/gui/prefab/role_info.prefab",
-    "value": {},
+    "value": {
+      "depends": [
+        "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+        "f9cfbca9-9f35-4dda-8925-64e34e6e9802@f9941"
+      ],
+      "dependScripts": [
+        "110c8bc4-7793-443c-bfcd-f66786427697",
+        "545c0e57-b06f-460c-98ac-a441962af62f",
+        "1be3686b-18ee-4ecf-a11a-a60eb2816d37",
+        "0f226e11-e1dd-4932-957f-38382114c904"
+      ]
+    },
     "versionCode": 1
   },
   "3ca889da-d664-4591-a123-063073c6609b": {
     "url": "db://assets/resources/gui/prefab/role_info_base.prefab",
-    "value": {},
+    "value": {
+      "depends": [],
+      "dependScripts": [
+        "110c8bc4-7793-443c-bfcd-f66786427697",
+        "545c0e57-b06f-460c-98ac-a441962af62f"
+      ]
+    },
     "versionCode": 1
   },
   "2c0f4643-d84a-49b9-9069-8efe9434304c": {
     "url": "db://assets/resources/language/json/en.json",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "f39d9bde-aff1-4255-846f-cbc4169d5d45": {
     "url": "db://assets/resources/language/json/zh.json",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "b3142304-c27f-4492-b94f-551d154a2bf4": {
     "url": "db://assets/resources/loading/prefab/loading.prefab",
-    "value": {},
+    "value": {
+      "depends": [
+        "0021cb5a-e4f0-4709-b0b6-5e21875720b7@f9941",
+        "1ac049d7-c899-492a-89a7-4e8d85ce4cb1@f9941",
+        "a2001856-24f5-4ac7-9309-1207a3210cd8@f9941"
+      ],
+      "dependScripts": [
+        "545c0e57-b06f-460c-98ac-a441962af62f",
+        "2a50ea88-ec96-4d57-94a1-d32fd077d0ba",
+        "92429ca4-4e7c-450a-b706-c96e7c2568e3",
+        "f64de890-2c08-4b87-91c6-a94a9a23da00"
+      ]
+    },
     "versionCode": 1
   },
   "f1358af2-8b3d-4816-ae38-bc2a2d38105f@6c48a": {
@@ -697,32 +866,44 @@
   },
   "6ee5f40e-b1b2-47a9-b428-4147a1bd955a": {
     "url": "db://assets/resources/game/battle/animator/role.json",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "98a3dad2-3c6c-48ba-a625-1f065ef308cd": {
     "url": "db://assets/resources/game/battle/animator/role_edit.json",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "3d5b607a-face-426b-8200-acf8384108db": {
     "url": "db://assets/resources/language/texture/en/image.jpg",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "a65eaaec-d315-4134-a79e-23bb817d1939": {
     "url": "db://assets/resources/language/texture/zh/image.jpg",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "0021cb5a-e4f0-4709-b0b6-5e21875720b7": {
     "url": "db://assets/resources/loading/loading/texture/bg.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "1ac049d7-c899-492a-89a7-4e8d85ce4cb1": {
     "url": "db://assets/resources/loading/loading/texture/icon_loading_bar.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "f1358af2-8b3d-4816-ae38-bc2a2d38105f@f9941": {
@@ -736,7 +917,9 @@
   },
   "a2001856-24f5-4ac7-9309-1207a3210cd8": {
     "url": "db://assets/resources/loading/loading/texture/panel_loading_bottom_frame.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "3d5b607a-face-426b-8200-acf8384108db@6c48a": {
@@ -841,7 +1024,13 @@
   },
   "8d21798c-ac22-478f-8f1d-b28b91248187": {
     "url": "db://assets/res/home/prefabs/UI_Hall.prefab",
-    "value": {},
+    "value": {
+      "depends": [
+        "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432",
+        "9f11a167-af87-4292-808c-493cc774b486"
+      ],
+      "dependScripts": []
+    },
     "versionCode": 1
   },
   "baa0eb59-697f-45e1-9aba-cbb0c3179d1e": {
@@ -861,7 +1050,9 @@
   },
   "c8f16bc5-0d37-4141-8281-6e84625a0c79": {
     "url": "db://assets/res/home/res/hall/bg.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "7312c129-4195-4923-8acd-ea2e5349472f": {
@@ -936,112 +1127,156 @@
   },
   "cc6091db-de4f-4b2f-9d5c-b93e54afa396": {
     "url": "db://assets/res/game/img/bg/玩法界面.jpg",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "d7f2440f-8432-4240-863a-65b8c57b61a3": {
     "url": "db://assets/res/game/img/bg/背景.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "2c3fd8e1-0e86-46dd-9031-13becc03a25a": {
     "url": "db://assets/res/game/img/board/三角 .png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "ef93b588-7b7d-4092-8da0-0dcbcb79d90c": {
     "url": "db://assets/res/game/img/board/五边形.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "6fe50622-a304-487b-bf56-b91b71c1c5ac": {
     "url": "db://assets/res/game/img/board/六边形.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "e8e4f18c-a2a2-44fd-941b-c1f1b8d1038e": {
     "url": "db://assets/res/game/img/board/十字.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "7c995ac2-5c2f-411f-a83f-886b32907143": {
     "url": "db://assets/res/game/img/board/叶形.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "fd70ef7e-d8df-43bb-b203-8cbab497d37e": {
     "url": "db://assets/res/game/img/board/圆三角.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "5f91aba1-d62d-4c7a-86dd-6cb316a5b8c2": {
     "url": "db://assets/res/game/img/board/大圆.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "df56ce9f-8db8-4cba-b209-e61eb73ad6af": {
     "url": "db://assets/res/game/img/board/大方.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "9f46bf23-3216-4fa8-a8f6-d2c904505771": {
     "url": "db://assets/res/game/img/board/小六边形 .png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "c8124c19-de6e-43d3-b0fa-8ca11e59d768": {
     "url": "db://assets/res/game/img/board/小圆.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "e647d986-d04d-41c0-a753-f2efec0da06d": {
     "url": "db://assets/res/game/img/board/小方.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "a0bc00f7-3370-43c2-9857-95be3ec299ad": {
     "url": "db://assets/res/game/img/board/小矩形.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "855329fb-4a4a-4d2d-a0e1-7e8b35af2dec": {
     "url": "db://assets/res/game/img/board/短条.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "64d76972-982e-4932-908d-725bd48394c9": {
     "url": "db://assets/res/game/img/board/等边三角.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "97e6190f-3252-4c27-b22d-34421dc145f2": {
     "url": "db://assets/res/game/img/board/长条.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "21bac4e0-e392-4076-80e8-74592fd549be": {
     "url": "db://assets/res/game/img/board/骨头.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "674fe510-87a8-4254-b119-8d109a52c330": {
     "url": "db://assets/res/game/img/gameview/downleave.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "e10b3a34-0806-440f-9e9b-d840d9379e04": {
     "url": "db://assets/res/game/img/gameview/upleave.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "78918019-2889-4697-ba51-e41a45272b87": {
     "url": "db://assets/res/game/img/gameview/中间树枝.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "ebe0e99b-9be5-4399-891e-e88d1e73c1b7": {
     "url": "db://assets/res/game/img/gameview/小树枝.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "be65254b-9d3a-42e9-b72f-1b0fe5db3e64": {
@@ -1176,27 +1411,37 @@
   },
   "225a80ed-d82f-416a-900d-438675d18170": {
     "url": "db://assets/resources/game/product/oops-guide.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "d3de4991-3456-4787-8186-1b548039579c": {
     "url": "db://assets/resources/game/product/oops-hot-update.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "6c1b17dd-cee8-411b-a947-91300be76807": {
     "url": "db://assets/resources/game/product/oops-moba.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "4b10079c-763d-40a9-b288-199e0a08bbef": {
     "url": "db://assets/resources/game/product/oops-net.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "0e3767b1-41b1-4dd6-ba8e-9afac0027ca5": {
     "url": "db://assets/resources/game/product/oops-rpg-player2d.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "0e3767b1-41b1-4dd6-ba8e-9afac0027ca5@6c48a": {
@@ -1264,12 +1509,16 @@
   },
   "d034d979-447a-4772-9c6f-670cf9ad8e8d": {
     "url": "db://assets/resources/game/product/oops-rpg-player3d.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "dda672ed-158b-414d-96e3-07e5cd5aca1e": {
     "url": "db://assets/resources/game/product/oops-tiledmap.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "6c1b17dd-cee8-411b-a947-91300be76807@f9941": {
@@ -1283,7 +1532,9 @@
   },
   "85df24a3-5dd8-4e14-a427-060b2e841f53": {
     "url": "db://assets/resources/game/product/oops-turn-battle.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "0e3767b1-41b1-4dd6-ba8e-9afac0027ca5@f9941": {
@@ -1297,7 +1548,9 @@
   },
   "3f3e5a01-8a46-4aec-affb-e23d403fc166": {
     "url": "db://assets/resources/game/product/oops-tutorial.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "d3de4991-3456-4787-8186-1b548039579c@f9941": {
@@ -1311,7 +1564,9 @@
   },
   "0caa8593-eab0-4c16-9262-edb4f671bada": {
     "url": "db://assets/resources/game/product/oops-war-chess.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "dda672ed-158b-414d-96e3-07e5cd5aca1e@6c48a": {
@@ -1883,7 +2138,14 @@
   },
   "6e960038-9228-44ab-a8bc-27dce6f05867": {
     "url": "db://assets/res/game/item/Item_ElimLoc.prefab",
-    "value": {},
+    "value": {
+      "depends": [
+        "ebe0e99b-9be5-4399-891e-e88d1e73c1b7@f9941"
+      ],
+      "dependScripts": [
+        "043ba4a7-241a-47dd-9ab8-51c46c141c99"
+      ]
+    },
     "versionCode": 1
   },
   "be65254b-9d3a-42e9-b72f-1b0fe5db3e64@f9941": {
@@ -1969,32 +2231,86 @@
   },
   "07fcd790-0e57-428e-8e81-2c0e43ee5e02": {
     "url": "db://assets/res/game/item/Item_Sprite.prefab",
-    "value": {},
+    "value": {
+      "depends": [
+        "c6a29d6c-15d3-45c3-970e-5e88f8245ee0@f9941"
+      ],
+      "dependScripts": [
+        "5b919527-f728-46b9-b749-393dbf5913a7"
+      ]
+    },
     "versionCode": 1
   },
   "676638cb-c994-4357-8225-3fd047e75c9d": {
     "url": "db://assets/res/game/item/Item_Bubble.prefab",
-    "value": {},
+    "value": {
+      "depends": [
+        "df56ce9f-8db8-4cba-b209-e61eb73ad6af@f9941",
+        "07fcd790-0e57-428e-8e81-2c0e43ee5e02"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "62262119-952c-4d0b-8a9f-c9048b3de399"
+      ]
+    },
     "versionCode": 1
   },
   "f3c1a152-5d73-4a05-9a74-6d2c7e6e6a92": {
     "url": "db://assets/res/game/level/level1.prefab",
-    "value": {},
+    "value": {
+      "depends": [
+        "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941",
+        "676638cb-c994-4357-8225-3fd047e75c9d",
+        "d60292a8-42a5-4061-8ba1-792f519bc1a5"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "f5f1d92b-f4fe-4cb6-aeb3-65f9c37195a4"
+      ]
+    },
     "versionCode": 1
   },
   "f7cacafc-a860-4b44-97e3-713c6f11b70f": {
     "url": "db://assets/res/game/prefabs/UI_Game.prefab",
-    "value": {},
+    "value": {
+      "depends": [
+        "d7f2440f-8432-4240-863a-65b8c57b61a3@f9941",
+        "cc6091db-de4f-4b2f-9d5c-b93e54afa396@f9941",
+        "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941",
+        "6e960038-9228-44ab-a8bc-27dce6f05867",
+        "e10b3a34-0806-440f-9e9b-d840d9379e04@f9941",
+        "674fe510-87a8-4254-b119-8d109a52c330@f9941",
+        "78918019-2889-4697-ba51-e41a45272b87@f9941",
+        "07fcd790-0e57-428e-8e81-2c0e43ee5e02"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "043ba4a7-241a-47dd-9ab8-51c46c141c99",
+        "b81eead2-4f0b-44d5-80c9-68c99150e925"
+      ]
+    },
     "versionCode": 1
   },
   "d60292a8-42a5-4061-8ba1-792f519bc1a5": {
     "url": "db://assets/res/game/item/Item_Bubble2.prefab",
-    "value": {},
+    "value": {
+      "depends": [
+        "c8124c19-de6e-43d3-b0fa-8ca11e59d768@f9941",
+        "07fcd790-0e57-428e-8e81-2c0e43ee5e02",
+        "86a9be25-5a70-4e5e-857d-7888cdc32d92@f9941"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "62262119-952c-4d0b-8a9f-c9048b3de399"
+      ]
+    },
     "versionCode": 1
   },
   "6a673a45-e7ba-4f8e-8ac0-c91148fd4483": {
     "url": "db://assets/res/game/img/sprites/绿色.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "6a673a45-e7ba-4f8e-8ac0-c91148fd4483@6c48a": {
@@ -2008,7 +2324,9 @@
   },
   "c6a29d6c-15d3-45c3-970e-5e88f8245ee0": {
     "url": "db://assets/res/game/img/sprites/橙色.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "c6a29d6c-15d3-45c3-970e-5e88f8245ee0@6c48a": {
@@ -2022,7 +2340,9 @@
   },
   "ee0fcb67-7665-404e-a8eb-a89839ac05c0": {
     "url": "db://assets/res/game/img/sprites/蓝色.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "ee0fcb67-7665-404e-a8eb-a89839ac05c0@6c48a": {
@@ -2036,7 +2356,9 @@
   },
   "ccde2d1c-eba7-4710-8568-42b67859b501": {
     "url": "db://assets/res/game/img/sprites/紫色.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "ccde2d1c-eba7-4710-8568-42b67859b501@6c48a": {
@@ -2050,7 +2372,9 @@
   },
   "86a9be25-5a70-4e5e-857d-7888cdc32d92": {
     "url": "db://assets/res/game/img/sprites/红色.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "86a9be25-5a70-4e5e-857d-7888cdc32d92@6c48a": {
@@ -2064,7 +2388,9 @@
   },
   "13d831de-ebc0-4b05-a371-acd1b284077f": {
     "url": "db://assets/res/game/img/sprites/粉色.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "13d831de-ebc0-4b05-a371-acd1b284077f@6c48a": {
@@ -2078,17 +2404,23 @@
   },
   "4f7d130b-ed9b-435d-853a-d89b86fb1dce": {
     "url": "db://assets/res/game/img/sprites/褐色.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "e285c77b-9cc9-444e-bc8a-474b4791fb26": {
     "url": "db://assets/res/game/img/sprites/蓝紫.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "087776d6-a9dc-4552-9a17-d92932abd1a4": {
     "url": "db://assets/res/game/img/sprites/金色.png",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "4f7d130b-ed9b-435d-853a-d89b86fb1dce@6c48a": {
@@ -2197,6 +2529,11 @@
         "087776d6-a9dc-4552-9a17-d92932abd1a4@6c48a"
       ]
     },
+    "versionCode": 1
+  },
+  "68f3ce2c-4719-4f09-8d1d-731a1d382e5c": {
+    "url": "db://assets/script/common/SingletonMgr.ts",
+    "value": {},
     "versionCode": 1
   }
 }

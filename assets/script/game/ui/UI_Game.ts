@@ -10,6 +10,8 @@ import { oops } from "../../../../extensions/oops-plugin-framework/assets/core/O
 import { PoolType } from "../../common/PoolType";
 import { GameComponent } from "../../../../extensions/oops-plugin-framework/assets/module/common/GameComponent";
 import { instantiate } from "cc";
+import Logic_Game from "../logic/Logic_game";
+import LevelBase from "./LevelBase";
 
 const { ccclass, property, inspector } = _decorator;
 
@@ -40,6 +42,8 @@ export default class UI_Game extends GameComponent {
         this.createPrefabNodeAsync(`level/level${1}`, 'game').then((node) => {
             this.levelNode.addChild(node);
         });
+        //初始化数据
+        Logic_Game.setCurLayerIndex(0);
     }
 
     protected onHandler(event: string, arg: any) {
@@ -54,7 +58,9 @@ export default class UI_Game extends GameComponent {
         let roots = this.elimNode.getComponentsInChildren(Item_ElimLoc);
         let bubbleRoot = bubble.getBubbleRoot();
         let sprites = bubbleRoot.getComponentsInChildren(Item_Sprite);
-        let call:Function = () => { bubble.remove()}
+        let call:Function = () => { 
+            bubble.remove()
+        }
         for (let i = 0; i < sprites.length; i++) {
             let sp = sprites[i];
             let el = roots.find(elim => elim.checkCanMove(sp));
@@ -99,8 +105,16 @@ export default class UI_Game extends GameComponent {
                 callback && callback();
             }
         }).start();
+    }
 
-
+    private afterMove() {
+        let layer = Logic_Game.getCurLayerIndex();
+        let cmp = this.levelNode.getComponentInChildren(LevelBase);
+        let bIndexAdd = false;
+        if(cmp){
+            bIndexAdd = cmp.checkCurrentLayerIndex(layer);
+        };
+        
     }
 
 }

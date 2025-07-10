@@ -1,322 +1,58 @@
-7-7-2025 20:13:05 - log: Load engine in /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine
-7-7-2025 20:13:06 - log: Profile changed: engine (modules.includeModules: 2d,animation,audio,base,custom-pipeline,dragon-bones,gfx-webgl,intersection-2d,particle-2d,profiler,spine,tween,ui,video)
-7-7-2025 20:13:06 - log: Register native engine in /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/native
-7-7-2025 20:13:06 - log: Request namespace: device-list
-7-7-2025 20:13:12 - error: The plug-in main process failed to load. Error: Cannot find module 'axios'
+2025-7-8 11:17:59 - log: Load engine in C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine
+2025-7-8 11:17:59 - log: Profile changed: engine (modules.includeModules: 2d,animation,audio,base,custom-pipeline,dragon-bones,gfx-webgl,intersection-2d,particle-2d,profiler,spine,tween,ui,video)
+2025-7-8 11:17:59 - log: Register native engine in C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\native
+2025-7-8 11:17:59 - log: Request namespace: device-list
+2025-7-8 11:18:04 - error: The plug-in main process failed to load. Error: Cannot find module 'axios'
 Require stack:
-- /Users/coco/Documents/creator/oops-framework/extensions/oops-plugin-framework/dist/common/version.js
-- /Users/coco/Documents/creator/oops-framework/extensions/oops-plugin-framework/dist/main.js
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/package/dist/browser/package.ccc
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/package/dist/browser/index.js
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/package/index.js
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/dist/startup/protected/browser/index.ccc
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/dist/startup/protected/index.ccc
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/dist/startup/index.ccc
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/dist/init.ccc
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/index.js
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/launch/dist/index.js
+- D:\WorkSpace\slxxx\extensions\oops-plugin-framework\dist\common\version.js
+- D:\WorkSpace\slxxx\extensions\oops-plugin-framework\dist\main.js
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\package\dist\browser\package.ccc
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\package\dist\browser\index.js
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\package\index.js
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\creator\dist\startup\protected\browser\index.ccc
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\creator\dist\startup\protected\index.ccc
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\creator\dist\startup\index.ccc
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\creator\dist\init.ccc
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\creator\index.js
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\launch\dist\index.js
 - 
     at Module._resolveFilename (node:internal/modules/cjs/loader:1152:15)
-    at Function.s._resolveFilename (node:electron/js2c/browser_init:2:121381)
-    at Function._resolveFilename (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/cc/preload.ts:109:46)
+    at s._resolveFilename (node:electron/js2c/browser_init:2:121381)
+    at Function.Module._resolveFilename (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\creator\index.js:8:24)
+    at Function._resolveFilename (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\cc\preload.ts:109:46)
     at Module._load (node:internal/modules/cjs/loader:993:27)
     at Function.c._load (node:electron/js2c/node_init:2:17025)
-    at Function._load (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/cc/preload.ts:127:35)
+    at Function._load (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\cc\preload.ts:127:35)
     at Module.require (node:internal/modules/cjs/loader:1240:19)
     at require (node:internal/modules/helpers:179:18)
-    at Object.<anonymous> (/Users/coco/Documents/creator/oops-framework/extensions/oops-plugin-framework/dist/common/version.js:5:15)
-    at Module._compile (node:internal/modules/cjs/loader:1373:14)
-    at Object.extFunction (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/dist/require.js:1:2078)
-    at Module.load (node:internal/modules/cjs/loader:1215:32)
-    at Module._load (node:internal/modules/cjs/loader:1031:12)
-    at Function.c._load (node:electron/js2c/node_init:2:17025)
-    at Function._load (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/cc/preload.ts:127:35)
-    at Module.require (node:internal/modules/cjs/loader:1240:19)
-7-7-2025 20:13:17 - log: [Scene] meshopt wasm decoder initialized
-7-7-2025 20:13:17 - log: [Scene] [box2d]:box2d wasm lib loaded.
-7-7-2025 20:13:17 - log: [Scene] [bullet]:bullet wasm lib loaded.
-7-7-2025 20:13:17 - log: [Scene] [PHYSICS]: using builtin.
-7-7-2025 20:13:17 - log: [Scene] Cocos Creator v3.8.5
-7-7-2025 20:13:17 - log: [Scene] Using custom pipeline: Builtin
-7-7-2025 20:13:18 - log: [Scene] [PHYSICS2D]: switch from box2d-wasm to builtin.
-7-7-2025 21:32:04 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 21:38:37 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 21:39:36 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 21:41:55 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 21:49:40 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 21:50:28 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 21:50:43 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 21:50:59 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 21:56:17 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 21:56:52 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 21:58:33 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 21:58:53 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 22:00:09 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 22:00:25 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 22:02:54 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 22:04:46 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 22:05:40 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 22:06:39 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 22:06:58 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 22:07:20 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 22:07:32 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 22:08:42 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 22:10:56 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 22:40:56 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 22:53:16 - log: Use preview template {link(/Users/coco/Documents/creator/oops-framework/preview-template/index.ejs)}
-7-7-2025 23:10:27 - warn: [Scene] Missing class: 043baSnJBpH3Zq4UcRsFByZError: [Scene] Missing class: 043baSnJBpH3Zq4UcRsFByZ
-    at console.warn (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@sentry/src/instrument/console.ts:40:20)
-    at Object.classFinder (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/builtin/engine/dist/editor-extends/missing-reporter/missing-class-reporter.ccc:7:982)
-    at _Deserializer.classFinder [as _classFinder] (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:163942:34)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52666:30)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at _Deserializer._deserializeArray (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52648:40)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52626:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52799:36)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-    at _Deserializer._deserializeInto (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52712:18)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52684:18)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at _Deserializer._deserializeArray (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52648:40)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52626:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52799:36)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-    at _Deserializer._deserializeInto (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52712:18)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52684:18)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at _Deserializer._deserializeArray (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52648:40)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52626:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52799:36)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-    at _Deserializer._deserializeInto (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52712:18)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52684:18)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at _Deserializer._deserializeArray (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52648:40)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52626:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52799:36)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-    at _Deserializer._deserializeInto (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52712:18)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52684:18)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at _Deserializer._deserializeArray (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52648:40)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52626:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52799:36)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-7-7-2025 23:10:27 - warn: [Scene] Missing class: b81eerSTwtE1YDJaMmRUOklError: [Scene] Missing class: b81eerSTwtE1YDJaMmRUOkl
-    at console.warn (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@sentry/src/instrument/console.ts:40:20)
-    at Object.classFinder (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/builtin/engine/dist/editor-extends/missing-reporter/missing-class-reporter.ccc:7:982)
-    at _Deserializer.classFinder [as _classFinder] (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:163942:34)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52666:30)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at _Deserializer._deserializeArray (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52648:40)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52626:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52799:36)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-    at _Deserializer._deserializeInto (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52712:18)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52684:18)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at _Deserializer._deserializeArray (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52648:40)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52626:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52799:36)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-    at _Deserializer._deserializeInto (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52712:18)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52684:18)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at _Deserializer._deserializeArray (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52648:40)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52626:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52799:36)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-    at _Deserializer._deserializeInto (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52712:18)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52684:18)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-    at _Deserializer._deserializeInto (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52712:18)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52684:18)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer.deserialize (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52592:42)
-    at deserializeDynamic (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52442:30)
-    at deserialize (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:53292:13)
-    at deserializeAsset (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:163955:15)
-    at parseImport (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:166168:22)
-    at Parser.parse (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:166250:11)
-    at parse (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:165698:20)
-    at Pipeline._flow (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:166533:11)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:166543:22)
-7-7-2025 23:10:28 - error: [Scene] Script "043baSnJBpH3Zq4UcRsFByZ" attached to "Item_ElimLoc" is missing or invalid. Detailed information:
-Node path: "should_hide_in_hierarchy/UI_Game/Canvas/node_elornCommon/Item_ElimLoc"
-Script file: "/Users/coco/Documents/creator/oops-framework/assets/script/game/item/Item_ElimLoc.ts"
-Script deleted time: "2025/7/7 23:10:27"
-Script UUID: "043ba4a7-241a-47dd-9ab8-51c46c141c99"
-Class ID: "043baSnJBpH3Zq4UcRsFByZ"
-Error: [Scene] Script "043baSnJBpH3Zq4UcRsFByZ" attached to "Item_ElimLoc" is missing or invalid. Detailed information:
-Node path: "should_hide_in_hierarchy/UI_Game/Canvas/node_elornCommon/Item_ElimLoc"
-Script file: "/Users/coco/Documents/creator/oops-framework/assets/script/game/item/Item_ElimLoc.ts"
-Script deleted time: "2025/7/7 23:10:27"
-Script UUID: "043ba4a7-241a-47dd-9ab8-51c46c141c99"
-Class ID: "043baSnJBpH3Zq4UcRsFByZ"
-
-    at console.error (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@sentry/src/instrument/console.ts:40:20)
-    at report (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/builtin/engine/dist/editor-extends/missing-reporter/missing-class-reporter.ccc:7:25)
-    at reportByWalker (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/builtin/engine/dist/editor-extends/missing-reporter/missing-class-reporter.ccc:7:127)
-7-7-2025 23:10:28 - error: [Scene] Script "b81eerSTwtE1YDJaMmRUOkl" attached to "UI_Game" is missing or invalid. Detailed information:
-Node path: "should_hide_in_hierarchy/UI_Game"
-Script file: "/Users/coco/Documents/creator/oops-framework/assets/script/game/ui/UI_Game.ts"
-Script deleted time: "2025/7/7 23:10:27"
-Script UUID: "b81eead2-4f0b-44d5-80c9-68c99150e925"
-Class ID: "b81eerSTwtE1YDJaMmRUOkl"
-Error: [Scene] Script "b81eerSTwtE1YDJaMmRUOkl" attached to "UI_Game" is missing or invalid. Detailed information:
-Node path: "should_hide_in_hierarchy/UI_Game"
-Script file: "/Users/coco/Documents/creator/oops-framework/assets/script/game/ui/UI_Game.ts"
-Script deleted time: "2025/7/7 23:10:27"
-Script UUID: "b81eead2-4f0b-44d5-80c9-68c99150e925"
-Class ID: "b81eerSTwtE1YDJaMmRUOkl"
-
-    at console.error (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@sentry/src/instrument/console.ts:40:20)
-    at report (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/builtin/engine/dist/editor-extends/missing-reporter/missing-class-reporter.ccc:7:25)
-    at reportByWalker (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/builtin/engine/dist/editor-extends/missing-reporter/missing-class-reporter.ccc:7:127)
-7-7-2025 23:10:28 - warn: [Scene] Missing class: 043baSnJBpH3Zq4UcRsFByZError: [Scene] Missing class: 043baSnJBpH3Zq4UcRsFByZ
-    at console.warn (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@sentry/src/instrument/console.ts:40:20)
-    at Object.classFinder (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/builtin/engine/dist/editor-extends/missing-reporter/missing-class-reporter.ccc:7:982)
-    at _Deserializer.classFinder [as _classFinder] (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:163942:34)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52666:30)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at _Deserializer._deserializeArray (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52648:40)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52626:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52799:36)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-    at _Deserializer._deserializeInto (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52712:18)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52684:18)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at _Deserializer._deserializeArray (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52648:40)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52626:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52799:36)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-    at _Deserializer._deserializeInto (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52712:18)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52684:18)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at _Deserializer._deserializeArray (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52648:40)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52626:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52799:36)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-    at _Deserializer._deserializeInto (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52712:18)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52684:18)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at _Deserializer._deserializeArray (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52648:40)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52626:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52799:36)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-    at _Deserializer._deserializeInto (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52712:18)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52684:18)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at _Deserializer._deserializeArray (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52648:40)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52626:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52799:36)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-7-7-2025 23:10:28 - warn: [Scene] Missing class: b81eerSTwtE1YDJaMmRUOklError: [Scene] Missing class: b81eerSTwtE1YDJaMmRUOkl
-    at console.warn (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@sentry/src/instrument/console.ts:40:20)
-    at Object.classFinder (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/builtin/engine/dist/editor-extends/missing-reporter/missing-class-reporter.ccc:7:982)
-    at _Deserializer.classFinder [as _classFinder] (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:163942:34)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52666:30)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at _Deserializer._deserializeArray (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52648:40)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52626:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52799:36)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-    at _Deserializer._deserializeInto (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52712:18)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52684:18)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at _Deserializer._deserializeArray (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52648:40)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52626:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52799:36)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-    at _Deserializer._deserializeInto (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52712:18)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52684:18)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at _Deserializer._deserializeArray (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52648:40)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52626:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52799:36)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-    at _Deserializer._deserializeInto (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52712:18)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52684:18)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer._deserializeAndAssignField (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52787:38)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52388:15)
-    at _Deserializer._deserializeFireClass (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52770:11)
-    at _Deserializer._deserializeInto (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52712:18)
-    at _Deserializer._deserializeTypeTaggedObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52684:18)
-    at _Deserializer._deserializeObject (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52620:29)
-    at _Deserializer.deserialize (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52592:42)
-    at deserializeDynamic (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:52442:30)
-    at deserialize (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:53292:13)
-    at deserializeAsset (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:163955:15)
-    at parseImport (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:166168:22)
-    at Parser.parse (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:166250:11)
-    at parse (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:165698:20)
-    at Pipeline._flow (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:166533:11)
-    at eval (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/bin/.cache/dev/editor/bundled/index.js:166543:22)
-7-7-2025 23:10:28 - error: [Scene] Script "043baSnJBpH3Zq4UcRsFByZ" attached to "Item_ElimLoc" is missing or invalid. Detailed information:
-Node path: "should_hide_in_hierarchy/UI_Game/Canvas/node_elornCommon/Item_ElimLoc"
-Script file: "/Users/coco/Documents/creator/oops-framework/assets/script/game/item/Item_ElimLoc.ts"
-Script deleted time: "2025/7/7 23:10:27"
-Script UUID: "043ba4a7-241a-47dd-9ab8-51c46c141c99"
-Class ID: "043baSnJBpH3Zq4UcRsFByZ"
-Error: [Scene] Script "043baSnJBpH3Zq4UcRsFByZ" attached to "Item_ElimLoc" is missing or invalid. Detailed information:
-Node path: "should_hide_in_hierarchy/UI_Game/Canvas/node_elornCommon/Item_ElimLoc"
-Script file: "/Users/coco/Documents/creator/oops-framework/assets/script/game/item/Item_ElimLoc.ts"
-Script deleted time: "2025/7/7 23:10:27"
-Script UUID: "043ba4a7-241a-47dd-9ab8-51c46c141c99"
-Class ID: "043baSnJBpH3Zq4UcRsFByZ"
-
-    at console.error (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@sentry/src/instrument/console.ts:40:20)
-    at report (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/builtin/engine/dist/editor-extends/missing-reporter/missing-class-reporter.ccc:7:25)
-    at reportByWalker (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/builtin/engine/dist/editor-extends/missing-reporter/missing-class-reporter.ccc:7:127)
-7-7-2025 23:10:28 - error: [Scene] Script "b81eerSTwtE1YDJaMmRUOkl" attached to "UI_Game" is missing or invalid. Detailed information:
-Node path: "should_hide_in_hierarchy/UI_Game"
-Script file: "/Users/coco/Documents/creator/oops-framework/assets/script/game/ui/UI_Game.ts"
-Script deleted time: "2025/7/7 23:10:27"
-Script UUID: "b81eead2-4f0b-44d5-80c9-68c99150e925"
-Class ID: "b81eerSTwtE1YDJaMmRUOkl"
-Error: [Scene] Script "b81eerSTwtE1YDJaMmRUOkl" attached to "UI_Game" is missing or invalid. Detailed information:
-Node path: "should_hide_in_hierarchy/UI_Game"
-Script file: "/Users/coco/Documents/creator/oops-framework/assets/script/game/ui/UI_Game.ts"
-Script deleted time: "2025/7/7 23:10:27"
-Script UUID: "b81eead2-4f0b-44d5-80c9-68c99150e925"
-Class ID: "b81eerSTwtE1YDJaMmRUOkl"
-
-    at console.error (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@sentry/src/instrument/console.ts:40:20)
-    at report (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/builtin/engine/dist/editor-extends/missing-reporter/missing-class-reporter.ccc:7:25)
-    at reportByWalker (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/builtin/engine/dist/editor-extends/missing-reporter/missing-class-reporter.ccc:7:127)
+    at Object.<anonymous> (D:\WorkSpace\slxxx\extensions\oops-plugin-framework\dist\common\version.js:5:15)
+2025-7-8 11:18:40 - log: [Scene] meshopt wasm decoder initialized
+2025-7-8 11:18:40 - log: [Scene] [box2d]:box2d wasm lib loaded.
+2025-7-8 11:18:40 - log: [Scene] [bullet]:bullet wasm lib loaded.
+2025-7-8 11:18:41 - log: [Scene] [PHYSICS]: using builtin.
+2025-7-8 11:18:41 - log: [Scene] Cocos Creator v3.8.5
+2025-7-8 11:18:41 - log: [Scene] Using custom pipeline: Builtin
+2025-7-8 11:18:42 - log: [Scene] [PHYSICS2D]: switch from box2d-wasm to builtin.
+2025-7-8 11:18:58 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-8 11:22:44 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-8 13:40:05 - warn: [Assets] 为更好地打开脚本，请在 {preferences} -> {program} -> {scriptEditor} 里配置打开脚本的应用程序Warn: [Assets] 为更好地打开脚本，请在 {preferences} -> {program} -> {scriptEditor} 里配置打开脚本的应用程序
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at NewConsole.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1510)
+    at findVsCode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\engine-extensions\extensions\engine-extends\dist\handler\utils.ccc:1:3546)
+    at Object.openCode [as open] (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\engine-extensions\extensions\engine-extends\dist\handler\utils.ccc:1:3282)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\ipc.ccc:1:530)
+2025-7-8 13:40:06 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-8 13:49:50 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-8 13:56:44 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-8 14:19:06 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-8 14:19:06 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-8 14:20:07 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-8 14:20:30 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-8 14:20:31 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-8 14:20:31 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-8 16:35:48 - warn: [Assets] Input file contains unsupported image formatError: Input file contains unsupported image format
+2025-7-8 16:35:48 - warn: [Assets] resizeThumbnail failed for db://internal/default_ui/default_sprite.png@f9941Warn: [Assets] resizeThumbnail failed for db://internal/default_ui/default_sprite.png@f9941
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at NewConsole.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1510)
+    at AssetHandlerManager.generateThumbnail (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\manager\asset-handler-manager.ccc:1:10412)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\ipc.ccc:1:530)

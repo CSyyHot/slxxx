@@ -1,10 +1,35 @@
 import { _decorator } from "cc";
+import { SingletonMgr } from "../../common/SingletonMgr";
 // import { SingletonMgr } from "../../framework/SingletonManager";
 
 const { ccclass, property, inspector } = _decorator;
 
 @ccclass
-export default class Logic_Game extends Comment {
+export default class Logic_Game extends SingletonMgr<Logic_Game> {
+    private logic_key:string = "Logic_Game"
+    private static _layerIndex:number = 0;
+    private static _level:number = 0;
+    private constructor(){
+        super();
+    }
+
+    //获取当前执行到那一层了
+    public static getCurLayerIndex():number{
+        return this._layerIndex;
+    }
+
+    public static setCurLayerIndex(index:number){
+        this._layerIndex = index;
+    }
+
+    //获取当前走到哪一关了
+    public static getCurLevel():number{
+        return this._level;
+    }
+
+    public static setCurLevel(level:number){
+        this._level = level;
+    }
 
     
 }

@@ -1,7 +1,14 @@
 {
-  "path": {},
+  "path": {
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\content\\role\\model1.json": [
+      "D:\\WorkSpace\\slxxx\\assets\\resources\\content\\role\\model1.atlas"
+    ]
+  },
   "uuid": {
     "/Users/coco/Documents/creator/oops-framework/assets/resources/content/role/model1.json": [
+      "f1358af2-8b3d-4816-ae38-bc2a2d38105f@6c48a"
+    ],
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\content\\role\\model1.json": [
       "f1358af2-8b3d-4816-ae38-bc2a2d38105f@6c48a"
     ]
   }
