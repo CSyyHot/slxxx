@@ -190,7 +190,7 @@
       "uuid": "6221a002-fd78-4dbd-aaad-f291cc9d8672"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall": {
-      "time": 1751940275501.6267,
+      "time": 1752573958059.6892,
       "uuid": "aca0a106-e4a4-46da-8c7f-5223e044b6c7"
     },
     "D:\\WorkSpace\\slxxx\\assets\\resources\\game\\battle\\animator": {
@@ -206,7 +206,7 @@
       "uuid": "c03f86e4-9b94-4703-a944-93c83c0c07fd"
     },
     "D:\\WorkSpace\\slxxx\\assets\\resources\\loading\\loading\\texture": {
-      "time": 1752544851428.5122,
+      "time": 1752573084324.9968,
       "uuid": "9df30361-6dbb-444f-8809-df0b7fd3f29e"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\account\\bll": {
@@ -872,11 +872,11 @@
       "uuid": "f3c1a152-5d73-4a05-9a74-6d2c7e6e6a92"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\prefabs\\UI_Game.prefab": {
-      "time": 1751944959114.9695,
+      "time": 1752573495556.3572,
       "uuid": "f7cacafc-a860-4b44-97e3-713c6f11b70f"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\home\\prefabs\\UI_Hall.prefab": {
-      "time": 1751940275498.2876,
+      "time": 1752574432941.1812,
       "uuid": "8d21798c-ac22-478f-8f1d-b28b91248187"
     },
     "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\anim\\button_scale_end.anim": {
@@ -1028,7 +1028,7 @@
       "uuid": "f39d9bde-aff1-4255-846f-cbc4169d5d45"
     },
     "D:\\WorkSpace\\slxxx\\assets\\resources\\loading\\prefab\\loading.prefab": {
-      "time": 1752545334695.4392,
+      "time": 1752573391371.3347,
       "uuid": "b3142304-c27f-4492-b94f-551d154a2bf4"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\bg\\玩法界面.jpg": {
@@ -1154,10 +1154,6 @@
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\sprites\\金色.png": {
       "time": 1751940275491.0393,
       "uuid": "087776d6-a9dc-4552-9a17-d92932abd1a4"
-    },
-    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\bg.png": {
-      "time": 1751940275501.6267,
-      "uuid": "c8f16bc5-0d37-4141-8281-6e84625a0c79"
     },
     "D:\\WorkSpace\\slxxx\\assets\\resources\\game\\battle\\animator\\role.json": {
       "time": 1751940275533.1436,
@@ -1426,9 +1422,6 @@
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\sprites\\蓝色.png.meta": {
       "time": 1751940275491.0393
     },
-    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\bg.png.meta": {
-      "time": 1751940275501.6267
-    },
     "D:\\WorkSpace\\slxxx\\assets\\resources\\game\\battle\\animator\\role.json.meta": {
       "time": 1751940275534.1455
     },
@@ -1512,6 +1505,244 @@
     "D:\\WorkSpace\\slxxx\\assets\\resources\\loading\\loading\\texture\\barbg.png": {
       "time": 1752544606948.2346,
       "uuid": "3d3ee03a-bff1-4a4c-8542-bbc343bf823e"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\loading\\loading\\texture\\bar.png.meta": {
+      "time": 1752573084345.7568
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\loading\\loading\\texture\\bar.png": {
+      "time": 1752548585333.3706,
+      "uuid": "dd59fa4d-a317-4056-a059-cd0018c54b29"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\主界面背景.png.meta": {
+      "time": 1752573809676.1934
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\更多玩法.png.meta": {
+      "time": 1752573809706.178
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\分享.png.meta": {
+      "time": 1752573809736.6982
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\关闭按钮.png.meta": {
+      "time": 1752573809728.6897
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\好友排行榜背景.png.meta": {
+      "time": 1752573809766.2192
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\广告跳过券x3.png.meta": {
+      "time": 1752573809733.697
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\排行榜第二.png.meta": {
+      "time": 1752573809741.7
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\开始游戏.png.meta": {
+      "time": 1752573809774.2217
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\排行榜.png.meta": {
+      "time": 1752573809772.223
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\排行榜第三.png.meta": {
+      "time": 1752573809770.2231
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\排行榜第一.png.meta": {
+      "time": 1752573809783.2185
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\排行榜小框.png.meta": {
+      "time": 1752573809805.2996
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\排行榜三以后.png.meta": {
+      "time": 1752573809802.4062
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\前往收藏 按钮.png.meta": {
+      "time": 1752573809816.299
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\设置 圆点.png.meta": {
+      "time": 1752573809808.302
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\设置.png.meta": {
+      "time": 1752573809820.3015
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\设置条开启.png.meta": {
+      "time": 1752573809836.9546
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\设置 字.png.meta": {
+      "time": 1752573809839.9575
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\设置条关闭.png.meta": {
+      "time": 1752573809843.9558
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\设置图标.png.meta": {
+      "time": 1752573809854.2617
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\收藏示意图.png.meta": {
+      "time": 1752573809860.259
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\收藏有奖 字.png.meta": {
+      "time": 1752573809867.265
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\收集精灵.png.meta": {
+      "time": 1752573809871.2593
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\收藏有礼.png.meta": {
+      "time": 1752573809874.262
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\炫耀一下按钮.png.meta": {
+      "time": 1752573809891.262
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\邀请好友按钮.png.meta": {
+      "time": 1752573809895.8633
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\刷新按钮.png.meta": {
+      "time": 1752573809899.8638
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\邀请奖励小框.png.meta": {
+      "time": 1752573809902.3262
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\邀请有礼 字.png.meta": {
+      "time": 1752573809912.6538
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\小界面背景板.png.meta": {
+      "time": 1752573809932.6543
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\再邀请   个新人可获得奖励.png.meta": {
+      "time": 1752573809920.6538
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\游戏圈.png.meta": {
+      "time": 1752573809924.6577
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\主界面背景.png": {
+      "time": 1752573746342.134,
+      "uuid": "5265b7e8-d91e-4e82-86ec-79a570bc7b3e"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\更多玩法.png": {
+      "time": 1752573747848.4048,
+      "uuid": "6313fa18-19bc-43dc-8823-f99663602e41"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\关闭按钮.png": {
+      "time": 1752573746384.0107,
+      "uuid": "1d790f5d-14d4-46f2-83cd-5e33655d7b1f"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\广告跳过券x3.png": {
+      "time": 1752573747098.2644,
+      "uuid": "cee92033-35d8-4c6c-be9a-7b2257004d45"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\分享.png": {
+      "time": 1752573746501.9604,
+      "uuid": "8a7b1fbc-70b8-4533-92bc-7a347c7c4d8c"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\排行榜第二.png": {
+      "time": 1752573747484.54,
+      "uuid": "9f78503b-dbf9-4ca2-a038-542b495d5a45"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\好友排行榜背景.png": {
+      "time": 1752573746890.7063,
+      "uuid": "95134a45-4d77-48b1-9ce6-4d0bed31d4fe"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\排行榜第三.png": {
+      "time": 1752573747435.462,
+      "uuid": "7623c2ab-4025-48cc-a03c-4103291b1dd6"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\排行榜.png": {
+      "time": 1752573747251.0764,
+      "uuid": "411828d7-e849-428a-a8b4-831701d50818"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\开始游戏.png": {
+      "time": 1752573747190.2664,
+      "uuid": "8ce6a251-6b90-48fb-8111-7cdcc2430090"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\排行榜第一.png": {
+      "time": 1752573747380.7659,
+      "uuid": "34240244-49c9-4647-aa81-c4e89d75e54f"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\排行榜三以后.png": {
+      "time": 1752573747296.917,
+      "uuid": "540a159b-872b-4e5c-9300-eb59871868d1"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\排行榜小框.png": {
+      "time": 1752573747330.452,
+      "uuid": "d8e4a331-c680-465a-9704-bafbf37ae810"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\设置 圆点.png": {
+      "time": 1752573748004.157,
+      "uuid": "d2284872-cbec-4219-920f-0bd4772144a2"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\前往收藏 按钮.png": {
+      "time": 1752573746610.5461,
+      "uuid": "58025878-336c-4805-aa98-b17c24478513"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\设置.png": {
+      "time": 1752573748111.3242,
+      "uuid": "bd0f072f-a0ce-4128-9b23-74c9b9616a57"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\设置条开启.png": {
+      "time": 1752573748248.8748,
+      "uuid": "a7ce4b9e-1ce5-401a-8b52-91b69431cbc9"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\设置 字.png": {
+      "time": 1752573748051.4614,
+      "uuid": "be07fa78-dec8-42f5-8f81-d341297d24c2"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\设置条关闭.png": {
+      "time": 1752573748206.099,
+      "uuid": "1019d6ee-fa68-48db-bd0e-42d693afc1b4"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\设置图标.png": {
+      "time": 1752573748152.6042,
+      "uuid": "a9b15668-f2b6-437a-a92d-4ccaf6376eab"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\收藏示意图.png": {
+      "time": 1752573747702.2688,
+      "uuid": "1ae2ecfc-184c-4948-bf34-9fb751440f23"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\收藏有奖 字.png": {
+      "time": 1752573747540.8982,
+      "uuid": "1bfecaca-b20f-436b-85a2-268f4b571fe3"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\收集精灵.png": {
+      "time": 1752573747782.5916,
+      "uuid": "fbeca3b7-60bf-4937-afc3-788f0a5114c3"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\收藏有礼.png": {
+      "time": 1752573747609.019,
+      "uuid": "55d691b6-7d76-4dbd-9def-0963d24c3156"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\炫耀一下按钮.png": {
+      "time": 1752573747971.5176,
+      "uuid": "cb30f393-54ad-465d-85f0-3d9905b0972b"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\邀请好友按钮.png": {
+      "time": 1752573748364.569,
+      "uuid": "6c97c3c3-2e29-4f9f-8f06-525507b84fd0"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\刷新按钮.png": {
+      "time": 1752573746544.466,
+      "uuid": "4f585bab-c2b1-4cc5-a1d1-d74d607f4f35"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\邀请奖励小框.png": {
+      "time": 1752573748288.4343,
+      "uuid": "67d283b9-6bde-4674-96d2-57d9cca28c63"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\邀请有礼 字.png": {
+      "time": 1752573748419.4824,
+      "uuid": "724d2c83-672a-46af-946b-0315614093c4"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\再邀请   个新人可获得奖励.png": {
+      "time": 1752573746437.2285,
+      "uuid": "56b5fd9e-3fca-4d6d-9a39-176cb9bc11bd"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\游戏圈.png": {
+      "time": 1752573747909.3782,
+      "uuid": "061aaec6-48cd-4b79-ac6d-48ec54f4ed90"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\小界面背景板.png": {
+      "time": 1752573747049.2722,
+      "uuid": "3278879e-1c2b-40b1-a4de-1fb2a1cf897d"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\主界面.jpg.meta": {
+      "time": 1752573958119.735
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\主界面.jpg": {
+      "time": 1752573521627.734,
+      "uuid": "8dd73b34-1eb8-4902-b2a1-79f5775ec837"
     }
   },
   "missing": {
@@ -2596,9 +2827,9 @@
       "removeTime": 1751901027360
     },
     "c8f16bc5-0d37-4141-8281-6e84625a0c79": {
-      "path": "/Users/coco/Documents/creator/oops-framework/assets/res/home/res/hall/bg.png",
-      "time": 1750246886430.8027,
-      "removeTime": 1751901027362
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\bg.png",
+      "time": 1751940275501.6267,
+      "removeTime": 1752573791660
     },
     "6ee5f40e-b1b2-47a9-b428-4147a1bd955a": {
       "path": "/Users/coco/Documents/creator/oops-framework/assets/resources/game/battle/animator/role.json",

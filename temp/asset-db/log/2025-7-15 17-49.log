@@ -1,0 +1,700 @@
+2025-7-15 17:49:06-debug: start **** info
+2025-7-15 17:49:06-log: Cannot access game frame or container.
+2025-7-15 17:49:07-debug: asset-db:require-engine-code (644ms)
+2025-7-15 17:49:07-log: meshopt wasm decoder initialized
+2025-7-15 17:49:07-log: [box2d]:box2d wasm lib loaded.
+2025-7-15 17:49:07-log: [bullet]:bullet wasm lib loaded.
+2025-7-15 17:49:07-log: Cocos Creator v3.8.5
+2025-7-15 17:49:07-log: Using legacy pipeline
+2025-7-15 17:49:07-debug: [Assets Memory track]: asset-db:worker-init: initEngine start:30.90MB, end 79.42MB, increase: 48.52MB
+2025-7-15 17:49:08-debug: [Assets Memory track]: asset-db-plugin-register: builder start:83.43MB, end 174.85MB, increase: 91.42MB
+2025-7-15 17:49:08-debug: [Assets Memory track]: asset-db-plugin-register: engine-extends start:175.10MB, end 178.27MB, increase: 3.17MB
+2025-7-15 17:49:07-log: Forward render pipeline initialized.
+2025-7-15 17:49:08-debug: [Assets Memory track]: asset-db-plugin-register: project start:80.14MB, end 178.34MB, increase: 98.20MB
+2025-7-15 17:49:07-debug: [Assets Memory track]: asset-db-plugin-register: programming start:80.29MB, end 83.39MB, increase: 3.10MB
+2025-7-15 17:49:08-debug: [Assets Memory track]: asset-db:worker-init: initPlugin start:79.45MB, end 178.37MB, increase: 98.93MB
+2025-7-15 17:49:08-debug: run package(xiaomi-quick-game) handler(enable) start
+2025-7-15 17:49:08-debug: run package(xiaomi-quick-game) handler(enable) success!
+2025-7-15 17:49:08-debug: run package(cocos-service) handler(enable) success!
+2025-7-15 17:49:08-debug: run package(im-plugin) handler(enable) start
+2025-7-15 17:49:08-debug: run package(cocos-service) handler(enable) start
+2025-7-15 17:49:08-debug: run package(oops-framework) handler(enable) start
+2025-7-15 17:49:08-debug: run package(oops-framework) handler(enable) success!
+2025-7-15 17:49:08-debug: run package(oops-plugin-hot-update) handler(enable) start
+2025-7-15 17:49:08-debug: run package(oops-plugin-hot-update) handler(enable) success!
+2025-7-15 17:49:08-debug: run package(im-plugin) handler(enable) success!
+2025-7-15 17:49:08-debug: run package(placeholder) handler(enable) success!
+2025-7-15 17:49:08-debug: run package(placeholder) handler(enable) start
+2025-7-15 17:49:08-debug: asset-db:worker-init: initPlugin (1582ms)
+2025-7-15 17:49:08-debug: Run asset db hook programming:beforePreStart ...
+2025-7-15 17:49:08-debug: [Assets Memory track]: asset-db:worker-init start:30.90MB, end 174.15MB, increase: 143.25MB
+2025-7-15 17:49:08-debug: Run asset db hook programming:beforePreStart success!
+2025-7-15 17:49:08-debug: Run asset db hook engine-extends:beforePreStart success!
+2025-7-15 17:49:08-debug: Run asset db hook engine-extends:beforePreStart ...
+2025-7-15 17:49:09-debug: asset-db:worker-init (2631ms)
+2025-7-15 17:49:09-debug: asset-db-hook-programming-beforePreStart (255ms)
+2025-7-15 17:49:09-debug: asset-db-hook-engine-extends-beforePreStart (254ms)
+2025-7-15 17:49:09-debug: Preimport db internal success
+2025-7-15 17:49:09-debug: Preimport db assets success
+2025-7-15 17:49:09-debug: Preimport db oops-framework success
+2025-7-15 17:49:09-debug: Run asset db hook programming:afterPreStart ...
+2025-7-15 17:49:09-debug: starting packer-driver...
+2025-7-15 17:49:11-debug: initialize scripting environment...
+2025-7-15 17:49:11-debug: [[Executor]] prepare before lock
+2025-7-15 17:49:12-debug: Set detail map pack:///resolution-detail-map.json: {}
+2025-7-15 17:49:12-debug: [[Executor]] prepare after unlock
+2025-7-15 17:49:12-debug: Run asset db hook programming:afterPreStart success!
+2025-7-15 17:49:12-debug: Run asset db hook engine-extends:afterPreStart ...
+2025-7-15 17:49:12-debug: Run asset db hook engine-extends:afterPreStart success!
+2025-7-15 17:49:12-debug: [Assets Memory track]: asset-db:worker-init: preStart start:174.16MB, end 178.51MB, increase: 4.34MB
+2025-7-15 17:49:12-debug: Start up the 'internal' database...
+2025-7-15 17:49:12-debug: asset-db-hook-programming-afterPreStart (3024ms)
+2025-7-15 17:49:12-debug: asset-db:worker-effect-data-processing (411ms)
+2025-7-15 17:49:12-debug: asset-db-hook-engine-extends-afterPreStart (413ms)
+2025-7-15 17:49:12-debug: [Assets Memory track]: asset-db:worker-startup-database[internal] start:174.26MB, end 193.71MB, increase: 19.45MB
+2025-7-15 17:49:12-debug: Start up the 'assets' database...
+2025-7-15 17:49:12-debug: asset-db:worker-startup-database[internal] (3669ms)
+2025-7-15 17:49:12-debug: [Assets Memory track]: asset-db:worker-startup-database[assets] start:179.82MB, end 191.52MB, increase: 11.70MB
+2025-7-15 17:49:12-debug: Start up the 'oops-framework' database...
+2025-7-15 17:49:12-debug: asset-db:worker-startup-database[assets] (3363ms)
+2025-7-15 17:49:12-debug: [Assets Memory track]: asset-db:worker-startup-database[oops-framework] start:176.55MB, end 191.95MB, increase: 15.39MB
+2025-7-15 17:49:12-debug: lazy register asset handler directory
+2025-7-15 17:49:12-debug: lazy register asset handler text
+2025-7-15 17:49:12-debug: lazy register asset handler json
+2025-7-15 17:49:12-debug: lazy register asset handler dragonbones
+2025-7-15 17:49:12-debug: lazy register asset handler spine-data
+2025-7-15 17:49:12-debug: lazy register asset handler dragonbones-atlas
+2025-7-15 17:49:12-debug: lazy register asset handler terrain
+2025-7-15 17:49:12-debug: lazy register asset handler javascript
+2025-7-15 17:49:12-debug: lazy register asset handler typescript
+2025-7-15 17:49:12-debug: [Assets Memory track]: asset-db:worker-init: startup start:178.53MB, end 191.96MB, increase: 13.44MB
+2025-7-15 17:49:12-debug: lazy register asset handler *
+2025-7-15 17:49:12-debug: lazy register asset handler scene
+2025-7-15 17:49:12-debug: lazy register asset handler prefab
+2025-7-15 17:49:12-debug: lazy register asset handler sprite-frame
+2025-7-15 17:49:12-debug: lazy register asset handler buffer
+2025-7-15 17:49:12-debug: lazy register asset handler tiled-map
+2025-7-15 17:49:12-debug: lazy register asset handler alpha-image
+2025-7-15 17:49:12-debug: lazy register asset handler sign-image
+2025-7-15 17:49:12-debug: lazy register asset handler texture
+2025-7-15 17:49:12-debug: lazy register asset handler image
+2025-7-15 17:49:12-debug: lazy register asset handler render-texture
+2025-7-15 17:49:12-debug: lazy register asset handler texture-cube
+2025-7-15 17:49:12-debug: lazy register asset handler texture-cube-face
+2025-7-15 17:49:12-debug: lazy register asset handler gltf
+2025-7-15 17:49:12-debug: lazy register asset handler erp-texture-cube
+2025-7-15 17:49:12-debug: lazy register asset handler gltf-mesh
+2025-7-15 17:49:12-debug: lazy register asset handler gltf-skeleton
+2025-7-15 17:49:12-debug: lazy register asset handler gltf-animation
+2025-7-15 17:49:12-debug: lazy register asset handler gltf-material
+2025-7-15 17:49:12-debug: lazy register asset handler rt-sprite-frame
+2025-7-15 17:49:12-debug: lazy register asset handler gltf-embeded-image
+2025-7-15 17:49:12-debug: lazy register asset handler fbx
+2025-7-15 17:49:12-debug: lazy register asset handler material
+2025-7-15 17:49:12-debug: lazy register asset handler effect
+2025-7-15 17:49:12-debug: lazy register asset handler gltf-scene
+2025-7-15 17:49:12-debug: lazy register asset handler effect-header
+2025-7-15 17:49:12-debug: lazy register asset handler physics-material
+2025-7-15 17:49:12-debug: lazy register asset handler audio-clip
+2025-7-15 17:49:12-debug: lazy register asset handler animation-clip
+2025-7-15 17:49:12-debug: lazy register asset handler animation-graph
+2025-7-15 17:49:12-debug: lazy register asset handler animation-mask
+2025-7-15 17:49:12-debug: lazy register asset handler ttf-font
+2025-7-15 17:49:12-debug: lazy register asset handler bitmap-font
+2025-7-15 17:49:12-debug: lazy register asset handler animation-graph-variant
+2025-7-15 17:49:12-debug: lazy register asset handler sprite-atlas
+2025-7-15 17:49:12-debug: lazy register asset handler particle
+2025-7-15 17:49:12-debug: lazy register asset handler auto-atlas
+2025-7-15 17:49:12-debug: lazy register asset handler label-atlas
+2025-7-15 17:49:12-debug: lazy register asset handler render-pipeline
+2025-7-15 17:49:12-debug: lazy register asset handler instantiation-material
+2025-7-15 17:49:12-debug: lazy register asset handler instantiation-mesh
+2025-7-15 17:49:12-debug: lazy register asset handler render-stage
+2025-7-15 17:49:12-debug: lazy register asset handler render-flow
+2025-7-15 17:49:12-debug: lazy register asset handler instantiation-animation
+2025-7-15 17:49:12-debug: lazy register asset handler instantiation-skeleton
+2025-7-15 17:49:12-debug: lazy register asset handler video-clip
+2025-7-15 17:49:12-debug: asset-db:worker-startup-database[oops-framework] (3352ms)
+2025-7-15 17:49:12-debug: asset-db:start-database (3766ms)
+2025-7-15 17:49:12-debug: asset-db:ready (9024ms)
+2025-7-15 17:49:12-debug: init worker message success
+2025-7-15 17:49:12-debug: programming:execute-script (3ms)
+2025-7-15 17:49:13-log: [oops-plugin-hot-update] 热更新插件加载
+2025-7-15 17:49:13-debug: [Build Memory track]: builder:worker-init start:195.83MB, end 207.28MB, increase: 11.45MB
+2025-7-15 17:49:13-debug: builder:worker-init (651ms)
+2025-7-15 17:49:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\resources\loading\loading\texture\bar.png...
+2025-7-15 17:49:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\loading\texture\bar.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:49:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\loading\texture\bar.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:49:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\loading\texture\bar.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 17:49:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 17:49:29-debug: refresh asset D:\WorkSpace\slxxx\assets\resources\loading\loading\texture success
+2025-7-15 17:49:29-debug: refresh db internal success
+2025-7-15 17:49:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\loading\texturebackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:49:29-debug: refresh db assets success
+2025-7-15 17:49:29-debug: refresh db oops-framework success
+2025-7-15 17:49:29-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 17:49:29-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 17:49:29-debug: asset-db:refresh-all-database (243ms)
+2025-7-15 17:49:29-debug: asset-db:worker-effect-data-processing (1ms)
+2025-7-15 17:49:29-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
+2025-7-15 17:49:57-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\prefab\loading.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:49:57-debug: asset-db:reimport-assetb3142304-c27f-4492-b94f-551d154a2bf4 (5ms)
+2025-7-15 17:50:24-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\prefab\loading.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:50:24-debug: asset-db:reimport-assetb3142304-c27f-4492-b94f-551d154a2bf4 (6ms)
+2025-7-15 17:50:26-debug: %cReImport%c: D:\WorkSpace\slxxx\assets\resources\loading\loading\texture\bar.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 17:50:26-debug: asset-db:reimport-assetdd59fa4d-a317-4056-a059-cd0018c54b29@f9941 (6ms)
+2025-7-15 17:51:23-debug: refresh db internal success
+2025-7-15 17:51:23-debug: refresh db assets success
+2025-7-15 17:51:23-debug: refresh db oops-framework success
+2025-7-15 17:51:23-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 17:51:23-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 17:51:23-debug: asset-db:worker-effect-data-processing (1ms)
+2025-7-15 17:51:23-debug: asset-db:refresh-all-database (333ms)
+2025-7-15 17:51:23-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
+2025-7-15 17:51:24-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\loading\texture\bar.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:51:24-debug: %cReImport%c: D:\WorkSpace\slxxx\assets\resources\loading\loading\texture\bar.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:51:24-debug: %cReImport%c: D:\WorkSpace\slxxx\assets\resources\loading\loading\texture\bar.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 17:51:24-debug: start refresh asset from D:\WorkSpace\slxxx\assets\resources\loading\loading\texture\bar.png...
+2025-7-15 17:51:24-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\resources\loading\loading\texture\bar.png (21ms)
+2025-7-15 17:51:24-debug: refresh asset D:\WorkSpace\slxxx\assets\resources\loading\loading\texture success
+2025-7-15 17:51:24-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\loading\texturebackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:51:24-debug: refresh db internal success
+2025-7-15 17:51:24-debug: refresh db assets success
+2025-7-15 17:51:24-debug: refresh db oops-framework success
+2025-7-15 17:51:24-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 17:51:24-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 17:51:24-debug: asset-db:refresh-all-database (326ms)
+2025-7-15 17:51:24-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
+2025-7-15 17:52:32-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\prefab\loading.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:52:32-debug: asset-db:reimport-assetb3142304-c27f-4492-b94f-551d154a2bf4 (4ms)
+2025-7-15 17:52:32-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\prefab\loading.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:52:32-debug: asset-db:reimport-assetb3142304-c27f-4492-b94f-551d154a2bf4 (5ms)
+2025-7-15 17:52:32-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\prefab\loading.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:52:32-debug: asset-db:reimport-assetb3142304-c27f-4492-b94f-551d154a2bf4 (5ms)
+2025-7-15 17:52:33-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\prefab\loading.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:52:33-debug: asset-db:reimport-assetb3142304-c27f-4492-b94f-551d154a2bf4 (5ms)
+2025-7-15 17:52:33-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\prefab\loading.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:52:33-debug: asset-db:reimport-assetb3142304-c27f-4492-b94f-551d154a2bf4 (8ms)
+2025-7-15 17:52:37-debug: Query all assets info in project
+2025-7-15 17:52:37-debug: init custom config: keepNodeUuid: false, useCache: true
+2025-7-15 17:52:37-debug: 查询 Asset Bundle start, progress: 0%
+2025-7-15 17:52:37-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-15 17:52:37-debug:   Number of other assets: 526
+2025-7-15 17:52:37-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1
+2025-7-15 17:52:37-debug:   Number of all scripts: 209
+2025-7-15 17:52:37-debug:   Number of all scenes: 1
+2025-7-15 17:52:37-debug: run build task 查询 Asset Bundle success in 19 ms√, progress: 5%
+2025-7-15 17:52:37-debug: [Build Memory track]: 查询 Asset Bundle start:172.99MB, end 173.62MB, increase: 647.12KB
+2025-7-15 17:52:37-debug: 查询 Asset Bundle start, progress: 5%
+2025-7-15 17:52:37-debug: // ---- build task 查询 Asset Bundle ---- (19ms)
+2025-7-15 17:52:37-debug: // ---- build task 查询 Asset Bundle ----
+2025-7-15 17:52:37-debug: // ---- build task 查询 Asset Bundle ---- (4ms)
+2025-7-15 17:52:37-debug: [Build Memory track]: 查询 Asset Bundle start:173.66MB, end 173.82MB, increase: 166.48KB
+2025-7-15 17:52:37-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-15 17:52:37-debug: 整理部分构建选项内数据到 settings.json start, progress: 10%
+2025-7-15 17:52:37-debug: run build task 查询 Asset Bundle success in 4 ms√, progress: 10%
+2025-7-15 17:52:37-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (2ms)
+2025-7-15 17:52:37-debug: run build task 整理部分构建选项内数据到 settings.json success in 2 ms√, progress: 12%
+2025-7-15 17:52:37-debug: 填充脚本数据到 settings.json start, progress: 12%
+2025-7-15 17:52:37-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:173.86MB, end 173.17MB, increase: -703.85KB
+2025-7-15 17:52:37-debug: // ---- build task 填充脚本数据到 settings.json ----
+2025-7-15 17:52:37-debug: // ---- build task 填充脚本数据到 settings.json ---- (2ms)
+2025-7-15 17:52:37-debug: run build task 填充脚本数据到 settings.json success in 2 ms√, progress: 13%
+2025-7-15 17:52:37-debug: [Build Memory track]: 填充脚本数据到 settings.json start:173.21MB, end 173.24MB, increase: 32.04KB
+2025-7-15 17:52:37-debug: 整理部分构建选项内数据到 settings.json start, progress: 13%
+2025-7-15 17:52:37-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-7-15 17:52:37-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (5ms)
+2025-7-15 17:52:37-debug: run build task 整理部分构建选项内数据到 settings.json success in 5 ms√, progress: 15%
+2025-7-15 17:52:37-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:173.28MB, end 173.42MB, increase: 149.19KB
+2025-7-15 17:53:12-debug: refresh db internal success
+2025-7-15 17:53:12-debug: refresh db assets success
+2025-7-15 17:53:12-debug: refresh db oops-framework success
+2025-7-15 17:53:12-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 17:53:12-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 17:53:12-debug: asset-db:refresh-all-database (334ms)
+2025-7-15 17:53:12-debug: asset-db:worker-effect-data-processing (1ms)
+2025-7-15 17:53:12-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+2025-7-15 17:53:36-debug: refresh db internal success
+2025-7-15 17:53:36-debug: refresh db assets success
+2025-7-15 17:53:36-debug: refresh db oops-framework success
+2025-7-15 17:53:36-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 17:53:36-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 17:53:36-debug: asset-db:refresh-all-database (214ms)
+2025-7-15 17:53:36-debug: asset-db:worker-effect-data-processing (13ms)
+2025-7-15 17:53:36-debug: asset-db-hook-engine-extends-afterRefresh (13ms)
+2025-7-15 17:54:02-debug: refresh db internal success
+2025-7-15 17:54:03-debug: refresh db assets success
+2025-7-15 17:54:03-debug: refresh db oops-framework success
+2025-7-15 17:54:03-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 17:54:03-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 17:54:03-debug: asset-db:worker-effect-data-processing (31ms)
+2025-7-15 17:54:03-debug: asset-db:refresh-all-database (389ms)
+2025-7-15 17:54:03-debug: asset-db-hook-engine-extends-afterRefresh (31ms)
+2025-7-15 17:54:32-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\prefab\loading.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:54:32-debug: asset-db:reimport-assetb3142304-c27f-4492-b94f-551d154a2bf4 (4ms)
+2025-7-15 17:54:35-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\prefab\loading.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:54:35-debug: asset-db:reimport-assetb3142304-c27f-4492-b94f-551d154a2bf4 (6ms)
+2025-7-15 17:54:46-debug: refresh db internal success
+2025-7-15 17:54:46-debug: refresh db assets success
+2025-7-15 17:54:46-debug: refresh db oops-framework success
+2025-7-15 17:54:46-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 17:54:46-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 17:54:46-debug: asset-db:refresh-all-database (321ms)
+2025-7-15 17:54:46-debug: asset-db:worker-effect-data-processing (2ms)
+2025-7-15 17:54:46-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+2025-7-15 17:54:55-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\prefab\loading.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:54:55-debug: asset-db:reimport-assetb3142304-c27f-4492-b94f-551d154a2bf4 (5ms)
+2025-7-15 17:54:57-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\prefab\loading.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:54:57-debug: asset-db:reimport-assetb3142304-c27f-4492-b94f-551d154a2bf4 (4ms)
+2025-7-15 17:55:56-debug: refresh db internal success
+2025-7-15 17:55:56-debug: refresh db assets success
+2025-7-15 17:55:56-debug: refresh db oops-framework success
+2025-7-15 17:55:56-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 17:55:56-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 17:55:56-debug: asset-db:refresh-all-database (214ms)
+2025-7-15 17:55:56-debug: asset-db:worker-effect-data-processing (2ms)
+2025-7-15 17:55:56-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+2025-7-15 17:56:08-debug: refresh db internal success
+2025-7-15 17:56:08-debug: refresh db assets success
+2025-7-15 17:56:08-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 17:56:08-debug: refresh db oops-framework success
+2025-7-15 17:56:08-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 17:56:08-debug: asset-db:refresh-all-database (214ms)
+2025-7-15 17:56:08-debug: asset-db:worker-effect-data-processing (1ms)
+2025-7-15 17:56:08-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
+2025-7-15 17:56:18-debug: refresh db internal success
+2025-7-15 17:56:18-debug: refresh db assets success
+2025-7-15 17:56:18-debug: refresh db oops-framework success
+2025-7-15 17:56:18-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 17:56:18-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 17:56:18-debug: asset-db-hook-engine-extends-afterRefresh (4ms)
+2025-7-15 17:56:18-debug: asset-db:worker-effect-data-processing (4ms)
+2025-7-15 17:56:18-debug: asset-db:refresh-all-database (203ms)
+2025-7-15 17:56:31-debug: %cImport%c: D:\WorkSpace\slxxx\assets\resources\loading\prefab\loading.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:56:31-debug: asset-db:reimport-assetb3142304-c27f-4492-b94f-551d154a2bf4 (6ms)
+2025-7-15 17:57:42-debug: refresh db internal success
+2025-7-15 17:57:43-debug: refresh db assets success
+2025-7-15 17:57:43-debug: refresh db oops-framework success
+2025-7-15 17:57:43-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 17:57:43-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 17:57:43-debug: asset-db:refresh-all-database (360ms)
+2025-7-15 17:57:43-debug: asset-db:worker-effect-data-processing (5ms)
+2025-7-15 17:57:43-debug: asset-db-hook-engine-extends-afterRefresh (5ms)
+2025-7-15 17:58:15-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\game\prefabs\UI_Game.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:58:15-debug: asset-db:reimport-assetf7cacafc-a860-4b44-97e3-713c6f11b70f (6ms)
+2025-7-15 17:58:15-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\game\prefabs\UI_Game.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 17:58:15-debug: asset-db:reimport-assetf7cacafc-a860-4b44-97e3-713c6f11b70f (5ms)
+2025-7-15 17:59:00-debug: refresh db internal success
+2025-7-15 17:59:00-debug: refresh db assets success
+2025-7-15 17:59:00-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 17:59:00-debug: refresh db oops-framework success
+2025-7-15 17:59:00-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 17:59:00-debug: asset-db:worker-effect-data-processing (1ms)
+2025-7-15 17:59:00-debug: asset-db:refresh-all-database (276ms)
+2025-7-15 17:59:00-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
+2025-7-15 17:59:04-debug: refresh db internal success
+2025-7-15 17:59:04-debug: refresh db assets success
+2025-7-15 17:59:04-debug: refresh db oops-framework success
+2025-7-15 17:59:04-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 17:59:04-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 17:59:04-debug: asset-db:refresh-all-database (283ms)
+2025-7-15 17:59:04-debug: asset-db:worker-effect-data-processing (1ms)
+2025-7-15 17:59:04-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+2025-7-15 18:03:02-debug: refresh db internal success
+2025-7-15 18:03:02-debug: refresh db assets success
+2025-7-15 18:03:02-debug: refresh db oops-framework success
+2025-7-15 18:03:02-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 18:03:02-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 18:03:02-debug: asset-db:refresh-all-database (185ms)
+2025-7-15 18:03:02-debug: asset-db:worker-effect-data-processing (1ms)
+2025-7-15 18:03:02-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+2025-7-15 18:03:10-debug: programming:execute-script (1ms)
+2025-7-15 18:03:11-debug: start remove asset D:\WorkSpace\slxxx\assets\res\home\res\hall\bg.png...
+2025-7-15 18:03:11-debug: %cDestroy%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\bg.pngbackground: #ffb8b8; color: #000;color: #000;
+2025-7-15 18:03:11-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\bg.png...
+2025-7-15 18:03:11-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:11-debug: remove asset D:\WorkSpace\slxxx\assets\res\home\res\hall\bg.png success
+2025-7-15 18:03:11-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hallbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:11-debug: refresh db internal success
+2025-7-15 18:03:11-debug: refresh db assets success
+2025-7-15 18:03:11-debug: refresh db oops-framework success
+2025-7-15 18:03:11-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 18:03:11-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 18:03:11-debug: asset-db:refresh-all-database (248ms)
+2025-7-15 18:03:11-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\主界面背景.png...
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\主界面背景.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\更多玩法.png...
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\更多玩法.png (6ms)
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\分享.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\关闭按钮.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\广告跳过券x3.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\好友排行榜背景.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\开始游戏.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜第三.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜第二.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜三以后.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\前往收藏 按钮.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\设置 圆点.png...
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\分享.png (1ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜第三.png (1ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜第一.png (1ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜小框.png (1ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜三以后.png (1ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\前往收藏 按钮.png (1ms)
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜小框.png...
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\设置 圆点.png (1ms)
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜第一.png...
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\设置.png (1ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\设置条开启.png (1ms)
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\设置条开启.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\设置.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\设置 字.png...
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\设置 字.png (1ms)
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\收藏有奖 字.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\设置图标.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\设置条关闭.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\收集精灵.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\收藏有礼.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\炫耀一下按钮.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\收藏示意图.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\邀请好友按钮.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\刷新按钮.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\邀请奖励小框.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\邀请有礼 字.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\小界面背景板.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\再邀请   个新人可获得奖励.png...
+2025-7-15 18:03:29-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\游戏圈.png...
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\设置图标.png (31ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\设置条关闭.png (32ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\收藏有奖 字.png (31ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\收藏示意图.png (31ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\收藏有礼.png (31ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\收集精灵.png (31ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\炫耀一下按钮.png (31ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\邀请奖励小框.png (18ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\邀请好友按钮.png (31ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\邀请有礼 字.png (18ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\小界面背景板.png (18ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\再邀请   个新人可获得奖励.png (18ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\刷新按钮.png (18ms)
+2025-7-15 18:03:29-debug: asset-db:reimport-assetD:\WorkSpace\slxxx\assets\res\home\res\hall\游戏圈.png (18ms)
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\主界面背景.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\主界面背景.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\更多玩法.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\更多玩法.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\更多玩法.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: refresh db internal success
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\分享.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\关闭按钮.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\好友排行榜背景.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\广告跳过券x3.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜第二.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\关闭按钮.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\广告跳过券x3.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\关闭按钮.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\广告跳过券x3.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\分享.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜第二.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\分享.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\开始游戏.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜第二.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜第三.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜第一.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\好友排行榜背景.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\好友排行榜背景.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\开始游戏.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜第三.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\开始游戏.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜第三.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜第一.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜第一.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜小框.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\前往收藏 按钮.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置 圆点.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜三以后.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜三以后.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜小框.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置 圆点.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜三以后.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\排行榜小框.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置 圆点.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\前往收藏 按钮.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置条开启.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\前往收藏 按钮.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置 字.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置条关闭.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置图标.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\收藏示意图.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置条开启.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置 字.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置条关闭.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置条开启.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置 字.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置条关闭.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\收藏有奖 字.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\收集精灵.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置图标.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\收藏有礼.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\设置图标.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\收藏示意图.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\收藏示意图.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\收藏有奖 字.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\炫耀一下按钮.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\收藏有奖 字.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\收集精灵.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\邀请好友按钮.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\收集精灵.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\收藏有礼.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\收藏有礼.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\刷新按钮.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\邀请奖励小框.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\邀请有礼 字.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\炫耀一下按钮.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\炫耀一下按钮.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\邀请好友按钮.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\邀请好友按钮.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\刷新按钮.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\邀请奖励小框.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\小界面背景板.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\刷新按钮.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\邀请奖励小框.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\再邀请   个新人可获得奖励.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\邀请有礼 字.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\游戏圈.pngbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\邀请有礼 字.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\再邀请   个新人可获得奖励.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\再邀请   个新人可获得奖励.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\游戏圈.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\游戏圈.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\小界面背景板.png@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\小界面背景板.png@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-log: 资源数据库已锁定，资源操作(bound autoRefreshAssetLazy)将会延迟响应，请稍侯
+2025-7-15 18:03:29-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:03:30-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hallbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:30-debug: refresh db assets success
+2025-7-15 18:03:30-debug: refresh db oops-framework success
+2025-7-15 18:03:30-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 18:03:30-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 18:03:30-debug: asset-db:refresh-all-database (654ms)
+2025-7-15 18:03:30-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+2025-7-15 18:03:30-debug: asset-db:worker-effect-data-processing (2ms)
+2025-7-15 18:03:41-debug: refresh db internal success
+2025-7-15 18:03:41-debug: refresh db assets success
+2025-7-15 18:03:42-debug: refresh db oops-framework success
+2025-7-15 18:03:42-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 18:03:42-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 18:03:42-debug: asset-db:worker-effect-data-processing (1ms)
+2025-7-15 18:03:42-debug: asset-db:refresh-all-database (225ms)
+2025-7-15 18:03:42-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
+2025-7-15 18:03:44-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:44-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (5ms)
+2025-7-15 18:03:59-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:03:59-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (5ms)
+2025-7-15 18:03:59-debug: refresh db internal success
+2025-7-15 18:03:59-debug: refresh db assets success
+2025-7-15 18:03:59-debug: refresh db oops-framework success
+2025-7-15 18:03:59-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 18:03:59-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 18:03:59-debug: asset-db:refresh-all-database (245ms)
+2025-7-15 18:03:59-debug: asset-db:worker-effect-data-processing (2ms)
+2025-7-15 18:03:59-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
+2025-7-15 18:04:24-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:04:24-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:04:24-debug: refresh db internal success
+2025-7-15 18:04:24-debug: refresh db assets success
+2025-7-15 18:04:24-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 18:04:24-debug: refresh db oops-framework success
+2025-7-15 18:04:24-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 18:04:24-debug: asset-db:refresh-all-database (255ms)
+2025-7-15 18:04:24-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
+2025-7-15 18:04:51-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:04:51-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:04:52-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:04:52-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:05:34-debug: refresh db internal success
+2025-7-15 18:05:34-debug: refresh db assets success
+2025-7-15 18:05:34-debug: refresh db oops-framework success
+2025-7-15 18:05:34-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 18:05:34-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 18:05:34-debug: asset-db:refresh-all-database (248ms)
+2025-7-15 18:05:34-debug: asset-db:worker-effect-data-processing (1ms)
+2025-7-15 18:05:34-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
+2025-7-15 18:05:58-debug: start refresh asset from D:\WorkSpace\slxxx\assets\res\home\res\hall\主界面.jpg...
+2025-7-15 18:05:58-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\主界面.jpgbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:05:58-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\主界面.jpg@6c48abackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:05:58-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hall\主界面.jpg@f9941background: #aaff85; color: #000;color: #000;
+2025-7-15 18:05:58-debug: refresh asset D:\WorkSpace\slxxx\assets\res\home\res\hall success
+2025-7-15 18:05:58-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\res\hallbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:05:58-debug: refresh db internal success
+2025-7-15 18:05:58-debug: refresh db assets success
+2025-7-15 18:05:58-debug: refresh db oops-framework success
+2025-7-15 18:05:58-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 18:05:58-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 18:05:58-debug: asset-db:refresh-all-database (244ms)
+2025-7-15 18:05:58-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
+2025-7-15 18:07:02-debug: refresh db internal success
+2025-7-15 18:07:02-debug: refresh db assets success
+2025-7-15 18:07:02-debug: refresh db oops-framework success
+2025-7-15 18:07:02-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 18:07:02-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 18:07:02-debug: asset-db:refresh-all-database (383ms)
+2025-7-15 18:07:02-debug: asset-db:worker-effect-data-processing (1ms)
+2025-7-15 18:07:02-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+2025-7-15 18:08:27-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:08:27-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (5ms)
+2025-7-15 18:09:00-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:09:00-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:09:00-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:09:00-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:09:21-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:09:21-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (6ms)
+2025-7-15 18:09:21-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:09:21-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:09:38-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:09:38-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (5ms)
+2025-7-15 18:09:39-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:09:39-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (6ms)
+2025-7-15 18:09:48-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:09:48-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:09:48-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:09:48-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (6ms)
+2025-7-15 18:10:07-debug: refresh db internal success
+2025-7-15 18:10:07-debug: refresh db assets success
+2025-7-15 18:10:07-debug: refresh db oops-framework success
+2025-7-15 18:10:07-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 18:10:07-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 18:10:07-debug: asset-db:refresh-all-database (383ms)
+2025-7-15 18:10:07-debug: asset-db:worker-effect-data-processing (2ms)
+2025-7-15 18:10:07-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
+2025-7-15 18:10:57-debug: refresh db internal success
+2025-7-15 18:10:57-debug: refresh db assets success
+2025-7-15 18:10:57-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 18:10:57-debug: refresh db oops-framework success
+2025-7-15 18:10:57-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 18:10:57-debug: asset-db:refresh-all-database (188ms)
+2025-7-15 18:10:57-debug: asset-db:worker-effect-data-processing (2ms)
+2025-7-15 18:10:57-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
+2025-7-15 18:11:54-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:11:54-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (5ms)
+2025-7-15 18:11:58-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:11:58-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:12:02-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:12:02-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (6ms)
+2025-7-15 18:12:02-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:12:02-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (3ms)
+2025-7-15 18:12:14-debug: refresh db internal success
+2025-7-15 18:12:14-debug: refresh db assets success
+2025-7-15 18:12:14-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 18:12:14-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 18:12:14-debug: refresh db oops-framework success
+2025-7-15 18:12:14-debug: asset-db:refresh-all-database (207ms)
+2025-7-15 18:12:41-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:12:41-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:13:07-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:13:07-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:13:07-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:13:07-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:13:07-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:13:07-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:13:10-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:13:10-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:13:10-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:13:10-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (3ms)
+2025-7-15 18:13:21-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:13:21-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:13:21-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:13:21-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:13:22-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:13:22-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:13:22-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:13:22-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (5ms)
+2025-7-15 18:13:25-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:13:25-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:13:25-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:13:25-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (5ms)
+2025-7-15 18:13:47-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:13:47-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:13:52-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:13:52-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (5ms)
+2025-7-15 18:13:52-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:13:52-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (4ms)
+2025-7-15 18:13:52-debug: %cImport%c: D:\WorkSpace\slxxx\assets\res\home\prefabs\UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
+2025-7-15 18:13:52-debug: asset-db:reimport-asset8d21798c-ac22-478f-8f1d-b28b91248187 (7ms)
+2025-7-15 18:15:18-debug: refresh db internal success
+2025-7-15 18:15:18-debug: refresh db assets success
+2025-7-15 18:15:18-debug: refresh db oops-framework success
+2025-7-15 18:15:18-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-7-15 18:15:18-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-7-15 18:15:18-debug: asset-db:worker-effect-data-processing (1ms)
+2025-7-15 18:15:18-debug: asset-db:refresh-all-database (394ms)
+2025-7-15 18:15:18-debug: asset-db-hook-engine-extends-afterRefresh (1ms)

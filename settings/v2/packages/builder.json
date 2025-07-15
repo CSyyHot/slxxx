@@ -228,5 +228,15 @@
         }
       }
     }
+  },
+  "splash-setting": {
+    "logo": {
+      "type": "custom",
+      "image": "project://settings/tittle.png"
+    },
+    "background": {
+      "type": "custom",
+      "image": "project://settings/bg.png"
+    }
   }
 }

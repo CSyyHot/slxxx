@@ -844,7 +844,9 @@
       "depends": [
         "3c3258c1-4469-4e53-83db-bcc8da54c65d@f9941",
         "12489764-8c0e-4de6-9b05-2cd3698e1279@f9941",
-        "a3daa1e0-6355-4a5d-86ca-f1471f9943c7@f9941",
+        "57dbf903-e859-49a6-b728-e93f75bb2293@f9941",
+        "fa1841c7-1a83-4db2-930d-d6c18d813742@f9941",
+        "dd59fa4d-a317-4056-a059-cd0018c54b29@f9941",
         "3d3ee03a-bff1-4a4c-8542-bbc343bf823e@f9941"
       ],
       "dependScripts": [
@@ -1025,8 +1027,15 @@
     "url": "db://assets/res/home/prefabs/UI_Hall.prefab",
     "value": {
       "depends": [
-        "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432",
-        "9f11a167-af87-4292-808c-493cc774b486"
+        "5265b7e8-d91e-4e82-86ec-79a570bc7b3e@f9941",
+        "061aaec6-48cd-4b79-ac6d-48ec54f4ed90@f9941",
+        "55d691b6-7d76-4dbd-9def-0963d24c3156@f9941",
+        "8a7b1fbc-70b8-4533-92bc-7a347c7c4d8c@f9941",
+        "411828d7-e849-428a-a8b4-831701d50818@f9941",
+        "fbeca3b7-60bf-4937-afc3-788f0a5114c3@f9941",
+        "6313fa18-19bc-43dc-8823-f99663602e41@f9941",
+        "8ce6a251-6b90-48fb-8111-7cdcc2430090@f9941",
+        "bd0f072f-a0ce-4128-9b23-74c9b9616a57@f9941"
       ],
       "dependScripts": []
     },
@@ -1049,9 +1058,7 @@
   },
   "c8f16bc5-0d37-4141-8281-6e84625a0c79": {
     "url": "db://assets/res/home/res/hall/bg.png",
-    "value": {
-      "depends": []
-    },
+    "value": {},
     "versionCode": 1
   },
   "7312c129-4195-4923-8acd-ea2e5349472f": {
@@ -2731,6 +2738,856 @@
     "value": {
       "depends": [
         "12489764-8c0e-4de6-9b05-2cd3698e1279@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "dd59fa4d-a317-4056-a059-cd0018c54b29": {
+    "url": "db://assets/resources/loading/loading/texture/bar.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "dd59fa4d-a317-4056-a059-cd0018c54b29@6c48a": {
+    "url": "db://assets/resources/loading/loading/texture/bar.png@6c48a",
+    "value": {
+      "depends": [
+        "dd59fa4d-a317-4056-a059-cd0018c54b29"
+      ]
+    },
+    "versionCode": 1
+  },
+  "dd59fa4d-a317-4056-a059-cd0018c54b29@f9941": {
+    "url": "db://assets/resources/loading/loading/texture/bar.png@f9941",
+    "value": {
+      "depends": [
+        "dd59fa4d-a317-4056-a059-cd0018c54b29@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5265b7e8-d91e-4e82-86ec-79a570bc7b3e": {
+    "url": "db://assets/res/home/res/hall/主界面背景.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "5265b7e8-d91e-4e82-86ec-79a570bc7b3e@6c48a": {
+    "url": "db://assets/res/home/res/hall/主界面背景.png@6c48a",
+    "value": {
+      "depends": [
+        "5265b7e8-d91e-4e82-86ec-79a570bc7b3e"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5265b7e8-d91e-4e82-86ec-79a570bc7b3e@f9941": {
+    "url": "db://assets/res/home/res/hall/主界面背景.png@f9941",
+    "value": {
+      "depends": [
+        "5265b7e8-d91e-4e82-86ec-79a570bc7b3e@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6313fa18-19bc-43dc-8823-f99663602e41": {
+    "url": "db://assets/res/home/res/hall/更多玩法.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "6313fa18-19bc-43dc-8823-f99663602e41@6c48a": {
+    "url": "db://assets/res/home/res/hall/更多玩法.png@6c48a",
+    "value": {
+      "depends": [
+        "6313fa18-19bc-43dc-8823-f99663602e41"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8a7b1fbc-70b8-4533-92bc-7a347c7c4d8c": {
+    "url": "db://assets/res/home/res/hall/分享.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1d790f5d-14d4-46f2-83cd-5e33655d7b1f": {
+    "url": "db://assets/res/home/res/hall/关闭按钮.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "95134a45-4d77-48b1-9ce6-4d0bed31d4fe": {
+    "url": "db://assets/res/home/res/hall/好友排行榜背景.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "cee92033-35d8-4c6c-be9a-7b2257004d45": {
+    "url": "db://assets/res/home/res/hall/广告跳过券x3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "6313fa18-19bc-43dc-8823-f99663602e41@f9941": {
+    "url": "db://assets/res/home/res/hall/更多玩法.png@f9941",
+    "value": {
+      "depends": [
+        "6313fa18-19bc-43dc-8823-f99663602e41@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9f78503b-dbf9-4ca2-a038-542b495d5a45": {
+    "url": "db://assets/res/home/res/hall/排行榜第二.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1d790f5d-14d4-46f2-83cd-5e33655d7b1f@6c48a": {
+    "url": "db://assets/res/home/res/hall/关闭按钮.png@6c48a",
+    "value": {
+      "depends": [
+        "1d790f5d-14d4-46f2-83cd-5e33655d7b1f"
+      ]
+    },
+    "versionCode": 1
+  },
+  "cee92033-35d8-4c6c-be9a-7b2257004d45@6c48a": {
+    "url": "db://assets/res/home/res/hall/广告跳过券x3.png@6c48a",
+    "value": {
+      "depends": [
+        "cee92033-35d8-4c6c-be9a-7b2257004d45"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8a7b1fbc-70b8-4533-92bc-7a347c7c4d8c@6c48a": {
+    "url": "db://assets/res/home/res/hall/分享.png@6c48a",
+    "value": {
+      "depends": [
+        "8a7b1fbc-70b8-4533-92bc-7a347c7c4d8c"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1d790f5d-14d4-46f2-83cd-5e33655d7b1f@f9941": {
+    "url": "db://assets/res/home/res/hall/关闭按钮.png@f9941",
+    "value": {
+      "depends": [
+        "1d790f5d-14d4-46f2-83cd-5e33655d7b1f@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8ce6a251-6b90-48fb-8111-7cdcc2430090": {
+    "url": "db://assets/res/home/res/hall/开始游戏.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9f78503b-dbf9-4ca2-a038-542b495d5a45@6c48a": {
+    "url": "db://assets/res/home/res/hall/排行榜第二.png@6c48a",
+    "value": {
+      "depends": [
+        "9f78503b-dbf9-4ca2-a038-542b495d5a45"
+      ]
+    },
+    "versionCode": 1
+  },
+  "cee92033-35d8-4c6c-be9a-7b2257004d45@f9941": {
+    "url": "db://assets/res/home/res/hall/广告跳过券x3.png@f9941",
+    "value": {
+      "depends": [
+        "cee92033-35d8-4c6c-be9a-7b2257004d45@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "411828d7-e849-428a-a8b4-831701d50818": {
+    "url": "db://assets/res/home/res/hall/排行榜.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "8a7b1fbc-70b8-4533-92bc-7a347c7c4d8c@f9941": {
+    "url": "db://assets/res/home/res/hall/分享.png@f9941",
+    "value": {
+      "depends": [
+        "8a7b1fbc-70b8-4533-92bc-7a347c7c4d8c@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7623c2ab-4025-48cc-a03c-4103291b1dd6": {
+    "url": "db://assets/res/home/res/hall/排行榜第三.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9f78503b-dbf9-4ca2-a038-542b495d5a45@f9941": {
+    "url": "db://assets/res/home/res/hall/排行榜第二.png@f9941",
+    "value": {
+      "depends": [
+        "9f78503b-dbf9-4ca2-a038-542b495d5a45@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "34240244-49c9-4647-aa81-c4e89d75e54f": {
+    "url": "db://assets/res/home/res/hall/排行榜第一.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "95134a45-4d77-48b1-9ce6-4d0bed31d4fe@6c48a": {
+    "url": "db://assets/res/home/res/hall/好友排行榜背景.png@6c48a",
+    "value": {
+      "depends": [
+        "95134a45-4d77-48b1-9ce6-4d0bed31d4fe"
+      ]
+    },
+    "versionCode": 1
+  },
+  "411828d7-e849-428a-a8b4-831701d50818@6c48a": {
+    "url": "db://assets/res/home/res/hall/排行榜.png@6c48a",
+    "value": {
+      "depends": [
+        "411828d7-e849-428a-a8b4-831701d50818"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8ce6a251-6b90-48fb-8111-7cdcc2430090@6c48a": {
+    "url": "db://assets/res/home/res/hall/开始游戏.png@6c48a",
+    "value": {
+      "depends": [
+        "8ce6a251-6b90-48fb-8111-7cdcc2430090"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7623c2ab-4025-48cc-a03c-4103291b1dd6@6c48a": {
+    "url": "db://assets/res/home/res/hall/排行榜第三.png@6c48a",
+    "value": {
+      "depends": [
+        "7623c2ab-4025-48cc-a03c-4103291b1dd6"
+      ]
+    },
+    "versionCode": 1
+  },
+  "34240244-49c9-4647-aa81-c4e89d75e54f@6c48a": {
+    "url": "db://assets/res/home/res/hall/排行榜第一.png@6c48a",
+    "value": {
+      "depends": [
+        "34240244-49c9-4647-aa81-c4e89d75e54f"
+      ]
+    },
+    "versionCode": 1
+  },
+  "95134a45-4d77-48b1-9ce6-4d0bed31d4fe@f9941": {
+    "url": "db://assets/res/home/res/hall/好友排行榜背景.png@f9941",
+    "value": {
+      "depends": [
+        "95134a45-4d77-48b1-9ce6-4d0bed31d4fe@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d8e4a331-c680-465a-9704-bafbf37ae810": {
+    "url": "db://assets/res/home/res/hall/排行榜小框.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "7623c2ab-4025-48cc-a03c-4103291b1dd6@f9941": {
+    "url": "db://assets/res/home/res/hall/排行榜第三.png@f9941",
+    "value": {
+      "depends": [
+        "7623c2ab-4025-48cc-a03c-4103291b1dd6@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "411828d7-e849-428a-a8b4-831701d50818@f9941": {
+    "url": "db://assets/res/home/res/hall/排行榜.png@f9941",
+    "value": {
+      "depends": [
+        "411828d7-e849-428a-a8b4-831701d50818@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8ce6a251-6b90-48fb-8111-7cdcc2430090@f9941": {
+    "url": "db://assets/res/home/res/hall/开始游戏.png@f9941",
+    "value": {
+      "depends": [
+        "8ce6a251-6b90-48fb-8111-7cdcc2430090@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "540a159b-872b-4e5c-9300-eb59871868d1": {
+    "url": "db://assets/res/home/res/hall/排行榜三以后.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "58025878-336c-4805-aa98-b17c24478513": {
+    "url": "db://assets/res/home/res/hall/前往收藏 按钮.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d2284872-cbec-4219-920f-0bd4772144a2": {
+    "url": "db://assets/res/home/res/hall/设置 圆点.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "34240244-49c9-4647-aa81-c4e89d75e54f@f9941": {
+    "url": "db://assets/res/home/res/hall/排行榜第一.png@f9941",
+    "value": {
+      "depends": [
+        "34240244-49c9-4647-aa81-c4e89d75e54f@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bd0f072f-a0ce-4128-9b23-74c9b9616a57": {
+    "url": "db://assets/res/home/res/hall/设置.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "540a159b-872b-4e5c-9300-eb59871868d1@6c48a": {
+    "url": "db://assets/res/home/res/hall/排行榜三以后.png@6c48a",
+    "value": {
+      "depends": [
+        "540a159b-872b-4e5c-9300-eb59871868d1"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d8e4a331-c680-465a-9704-bafbf37ae810@6c48a": {
+    "url": "db://assets/res/home/res/hall/排行榜小框.png@6c48a",
+    "value": {
+      "depends": [
+        "d8e4a331-c680-465a-9704-bafbf37ae810"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d2284872-cbec-4219-920f-0bd4772144a2@6c48a": {
+    "url": "db://assets/res/home/res/hall/设置 圆点.png@6c48a",
+    "value": {
+      "depends": [
+        "d2284872-cbec-4219-920f-0bd4772144a2"
+      ]
+    },
+    "versionCode": 1
+  },
+  "540a159b-872b-4e5c-9300-eb59871868d1@f9941": {
+    "url": "db://assets/res/home/res/hall/排行榜三以后.png@f9941",
+    "value": {
+      "depends": [
+        "540a159b-872b-4e5c-9300-eb59871868d1@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a7ce4b9e-1ce5-401a-8b52-91b69431cbc9": {
+    "url": "db://assets/res/home/res/hall/设置条开启.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "58025878-336c-4805-aa98-b17c24478513@6c48a": {
+    "url": "db://assets/res/home/res/hall/前往收藏 按钮.png@6c48a",
+    "value": {
+      "depends": [
+        "58025878-336c-4805-aa98-b17c24478513"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d8e4a331-c680-465a-9704-bafbf37ae810@f9941": {
+    "url": "db://assets/res/home/res/hall/排行榜小框.png@f9941",
+    "value": {
+      "depends": [
+        "d8e4a331-c680-465a-9704-bafbf37ae810@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "be07fa78-dec8-42f5-8f81-d341297d24c2": {
+    "url": "db://assets/res/home/res/hall/设置 字.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d2284872-cbec-4219-920f-0bd4772144a2@f9941": {
+    "url": "db://assets/res/home/res/hall/设置 圆点.png@f9941",
+    "value": {
+      "depends": [
+        "d2284872-cbec-4219-920f-0bd4772144a2@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1019d6ee-fa68-48db-bd0e-42d693afc1b4": {
+    "url": "db://assets/res/home/res/hall/设置条关闭.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "bd0f072f-a0ce-4128-9b23-74c9b9616a57@6c48a": {
+    "url": "db://assets/res/home/res/hall/设置.png@6c48a",
+    "value": {
+      "depends": [
+        "bd0f072f-a0ce-4128-9b23-74c9b9616a57"
+      ]
+    },
+    "versionCode": 1
+  },
+  "58025878-336c-4805-aa98-b17c24478513@f9941": {
+    "url": "db://assets/res/home/res/hall/前往收藏 按钮.png@f9941",
+    "value": {
+      "depends": [
+        "58025878-336c-4805-aa98-b17c24478513@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a9b15668-f2b6-437a-a92d-4ccaf6376eab": {
+    "url": "db://assets/res/home/res/hall/设置图标.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "bd0f072f-a0ce-4128-9b23-74c9b9616a57@f9941": {
+    "url": "db://assets/res/home/res/hall/设置.png@f9941",
+    "value": {
+      "depends": [
+        "bd0f072f-a0ce-4128-9b23-74c9b9616a57@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1ae2ecfc-184c-4948-bf34-9fb751440f23": {
+    "url": "db://assets/res/home/res/hall/收藏示意图.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a7ce4b9e-1ce5-401a-8b52-91b69431cbc9@6c48a": {
+    "url": "db://assets/res/home/res/hall/设置条开启.png@6c48a",
+    "value": {
+      "depends": [
+        "a7ce4b9e-1ce5-401a-8b52-91b69431cbc9"
+      ]
+    },
+    "versionCode": 1
+  },
+  "be07fa78-dec8-42f5-8f81-d341297d24c2@6c48a": {
+    "url": "db://assets/res/home/res/hall/设置 字.png@6c48a",
+    "value": {
+      "depends": [
+        "be07fa78-dec8-42f5-8f81-d341297d24c2"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1019d6ee-fa68-48db-bd0e-42d693afc1b4@6c48a": {
+    "url": "db://assets/res/home/res/hall/设置条关闭.png@6c48a",
+    "value": {
+      "depends": [
+        "1019d6ee-fa68-48db-bd0e-42d693afc1b4"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a7ce4b9e-1ce5-401a-8b52-91b69431cbc9@f9941": {
+    "url": "db://assets/res/home/res/hall/设置条开启.png@f9941",
+    "value": {
+      "depends": [
+        "a7ce4b9e-1ce5-401a-8b52-91b69431cbc9@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1bfecaca-b20f-436b-85a2-268f4b571fe3": {
+    "url": "db://assets/res/home/res/hall/收藏有奖 字.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "be07fa78-dec8-42f5-8f81-d341297d24c2@f9941": {
+    "url": "db://assets/res/home/res/hall/设置 字.png@f9941",
+    "value": {
+      "depends": [
+        "be07fa78-dec8-42f5-8f81-d341297d24c2@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fbeca3b7-60bf-4937-afc3-788f0a5114c3": {
+    "url": "db://assets/res/home/res/hall/收集精灵.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1019d6ee-fa68-48db-bd0e-42d693afc1b4@f9941": {
+    "url": "db://assets/res/home/res/hall/设置条关闭.png@f9941",
+    "value": {
+      "depends": [
+        "1019d6ee-fa68-48db-bd0e-42d693afc1b4@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "55d691b6-7d76-4dbd-9def-0963d24c3156": {
+    "url": "db://assets/res/home/res/hall/收藏有礼.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a9b15668-f2b6-437a-a92d-4ccaf6376eab@6c48a": {
+    "url": "db://assets/res/home/res/hall/设置图标.png@6c48a",
+    "value": {
+      "depends": [
+        "a9b15668-f2b6-437a-a92d-4ccaf6376eab"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1ae2ecfc-184c-4948-bf34-9fb751440f23@6c48a": {
+    "url": "db://assets/res/home/res/hall/收藏示意图.png@6c48a",
+    "value": {
+      "depends": [
+        "1ae2ecfc-184c-4948-bf34-9fb751440f23"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a9b15668-f2b6-437a-a92d-4ccaf6376eab@f9941": {
+    "url": "db://assets/res/home/res/hall/设置图标.png@f9941",
+    "value": {
+      "depends": [
+        "a9b15668-f2b6-437a-a92d-4ccaf6376eab@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "cb30f393-54ad-465d-85f0-3d9905b0972b": {
+    "url": "db://assets/res/home/res/hall/炫耀一下按钮.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1bfecaca-b20f-436b-85a2-268f4b571fe3@6c48a": {
+    "url": "db://assets/res/home/res/hall/收藏有奖 字.png@6c48a",
+    "value": {
+      "depends": [
+        "1bfecaca-b20f-436b-85a2-268f4b571fe3"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1ae2ecfc-184c-4948-bf34-9fb751440f23@f9941": {
+    "url": "db://assets/res/home/res/hall/收藏示意图.png@f9941",
+    "value": {
+      "depends": [
+        "1ae2ecfc-184c-4948-bf34-9fb751440f23@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6c97c3c3-2e29-4f9f-8f06-525507b84fd0": {
+    "url": "db://assets/res/home/res/hall/邀请好友按钮.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "fbeca3b7-60bf-4937-afc3-788f0a5114c3@6c48a": {
+    "url": "db://assets/res/home/res/hall/收集精灵.png@6c48a",
+    "value": {
+      "depends": [
+        "fbeca3b7-60bf-4937-afc3-788f0a5114c3"
+      ]
+    },
+    "versionCode": 1
+  },
+  "55d691b6-7d76-4dbd-9def-0963d24c3156@6c48a": {
+    "url": "db://assets/res/home/res/hall/收藏有礼.png@6c48a",
+    "value": {
+      "depends": [
+        "55d691b6-7d76-4dbd-9def-0963d24c3156"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1bfecaca-b20f-436b-85a2-268f4b571fe3@f9941": {
+    "url": "db://assets/res/home/res/hall/收藏有奖 字.png@f9941",
+    "value": {
+      "depends": [
+        "1bfecaca-b20f-436b-85a2-268f4b571fe3@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4f585bab-c2b1-4cc5-a1d1-d74d607f4f35": {
+    "url": "db://assets/res/home/res/hall/刷新按钮.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "fbeca3b7-60bf-4937-afc3-788f0a5114c3@f9941": {
+    "url": "db://assets/res/home/res/hall/收集精灵.png@f9941",
+    "value": {
+      "depends": [
+        "fbeca3b7-60bf-4937-afc3-788f0a5114c3@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "67d283b9-6bde-4674-96d2-57d9cca28c63": {
+    "url": "db://assets/res/home/res/hall/邀请奖励小框.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "55d691b6-7d76-4dbd-9def-0963d24c3156@f9941": {
+    "url": "db://assets/res/home/res/hall/收藏有礼.png@f9941",
+    "value": {
+      "depends": [
+        "55d691b6-7d76-4dbd-9def-0963d24c3156@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "724d2c83-672a-46af-946b-0315614093c4": {
+    "url": "db://assets/res/home/res/hall/邀请有礼 字.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "cb30f393-54ad-465d-85f0-3d9905b0972b@6c48a": {
+    "url": "db://assets/res/home/res/hall/炫耀一下按钮.png@6c48a",
+    "value": {
+      "depends": [
+        "cb30f393-54ad-465d-85f0-3d9905b0972b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6c97c3c3-2e29-4f9f-8f06-525507b84fd0@6c48a": {
+    "url": "db://assets/res/home/res/hall/邀请好友按钮.png@6c48a",
+    "value": {
+      "depends": [
+        "6c97c3c3-2e29-4f9f-8f06-525507b84fd0"
+      ]
+    },
+    "versionCode": 1
+  },
+  "cb30f393-54ad-465d-85f0-3d9905b0972b@f9941": {
+    "url": "db://assets/res/home/res/hall/炫耀一下按钮.png@f9941",
+    "value": {
+      "depends": [
+        "cb30f393-54ad-465d-85f0-3d9905b0972b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3278879e-1c2b-40b1-a4de-1fb2a1cf897d": {
+    "url": "db://assets/res/home/res/hall/小界面背景板.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4f585bab-c2b1-4cc5-a1d1-d74d607f4f35@6c48a": {
+    "url": "db://assets/res/home/res/hall/刷新按钮.png@6c48a",
+    "value": {
+      "depends": [
+        "4f585bab-c2b1-4cc5-a1d1-d74d607f4f35"
+      ]
+    },
+    "versionCode": 1
+  },
+  "67d283b9-6bde-4674-96d2-57d9cca28c63@6c48a": {
+    "url": "db://assets/res/home/res/hall/邀请奖励小框.png@6c48a",
+    "value": {
+      "depends": [
+        "67d283b9-6bde-4674-96d2-57d9cca28c63"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6c97c3c3-2e29-4f9f-8f06-525507b84fd0@f9941": {
+    "url": "db://assets/res/home/res/hall/邀请好友按钮.png@f9941",
+    "value": {
+      "depends": [
+        "6c97c3c3-2e29-4f9f-8f06-525507b84fd0@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "56b5fd9e-3fca-4d6d-9a39-176cb9bc11bd": {
+    "url": "db://assets/res/home/res/hall/再邀请   个新人可获得奖励.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4f585bab-c2b1-4cc5-a1d1-d74d607f4f35@f9941": {
+    "url": "db://assets/res/home/res/hall/刷新按钮.png@f9941",
+    "value": {
+      "depends": [
+        "4f585bab-c2b1-4cc5-a1d1-d74d607f4f35@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "061aaec6-48cd-4b79-ac6d-48ec54f4ed90": {
+    "url": "db://assets/res/home/res/hall/游戏圈.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "67d283b9-6bde-4674-96d2-57d9cca28c63@f9941": {
+    "url": "db://assets/res/home/res/hall/邀请奖励小框.png@f9941",
+    "value": {
+      "depends": [
+        "67d283b9-6bde-4674-96d2-57d9cca28c63@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "724d2c83-672a-46af-946b-0315614093c4@6c48a": {
+    "url": "db://assets/res/home/res/hall/邀请有礼 字.png@6c48a",
+    "value": {
+      "depends": [
+        "724d2c83-672a-46af-946b-0315614093c4"
+      ]
+    },
+    "versionCode": 1
+  },
+  "724d2c83-672a-46af-946b-0315614093c4@f9941": {
+    "url": "db://assets/res/home/res/hall/邀请有礼 字.png@f9941",
+    "value": {
+      "depends": [
+        "724d2c83-672a-46af-946b-0315614093c4@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "56b5fd9e-3fca-4d6d-9a39-176cb9bc11bd@6c48a": {
+    "url": "db://assets/res/home/res/hall/再邀请   个新人可获得奖励.png@6c48a",
+    "value": {
+      "depends": [
+        "56b5fd9e-3fca-4d6d-9a39-176cb9bc11bd"
+      ]
+    },
+    "versionCode": 1
+  },
+  "061aaec6-48cd-4b79-ac6d-48ec54f4ed90@6c48a": {
+    "url": "db://assets/res/home/res/hall/游戏圈.png@6c48a",
+    "value": {
+      "depends": [
+        "061aaec6-48cd-4b79-ac6d-48ec54f4ed90"
+      ]
+    },
+    "versionCode": 1
+  },
+  "56b5fd9e-3fca-4d6d-9a39-176cb9bc11bd@f9941": {
+    "url": "db://assets/res/home/res/hall/再邀请   个新人可获得奖励.png@f9941",
+    "value": {
+      "depends": [
+        "56b5fd9e-3fca-4d6d-9a39-176cb9bc11bd@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3278879e-1c2b-40b1-a4de-1fb2a1cf897d@6c48a": {
+    "url": "db://assets/res/home/res/hall/小界面背景板.png@6c48a",
+    "value": {
+      "depends": [
+        "3278879e-1c2b-40b1-a4de-1fb2a1cf897d"
+      ]
+    },
+    "versionCode": 1
+  },
+  "061aaec6-48cd-4b79-ac6d-48ec54f4ed90@f9941": {
+    "url": "db://assets/res/home/res/hall/游戏圈.png@f9941",
+    "value": {
+      "depends": [
+        "061aaec6-48cd-4b79-ac6d-48ec54f4ed90@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3278879e-1c2b-40b1-a4de-1fb2a1cf897d@f9941": {
+    "url": "db://assets/res/home/res/hall/小界面背景板.png@f9941",
+    "value": {
+      "depends": [
+        "3278879e-1c2b-40b1-a4de-1fb2a1cf897d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8dd73b34-1eb8-4902-b2a1-79f5775ec837": {
+    "url": "db://assets/res/home/res/hall/主界面.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "8dd73b34-1eb8-4902-b2a1-79f5775ec837@6c48a": {
+    "url": "db://assets/res/home/res/hall/主界面.jpg@6c48a",
+    "value": {
+      "depends": [
+        "8dd73b34-1eb8-4902-b2a1-79f5775ec837"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8dd73b34-1eb8-4902-b2a1-79f5775ec837@f9941": {
+    "url": "db://assets/res/home/res/hall/主界面.jpg@f9941",
+    "value": {
+      "depends": [
+        "8dd73b34-1eb8-4902-b2a1-79f5775ec837@6c48a"
       ]
     },
     "versionCode": 1
