@@ -842,9 +842,10 @@
     "url": "db://assets/resources/loading/prefab/loading.prefab",
     "value": {
       "depends": [
-        "0021cb5a-e4f0-4709-b0b6-5e21875720b7@f9941",
-        "1ac049d7-c899-492a-89a7-4e8d85ce4cb1@f9941",
-        "a2001856-24f5-4ac7-9309-1207a3210cd8@f9941"
+        "3c3258c1-4469-4e53-83db-bcc8da54c65d@f9941",
+        "12489764-8c0e-4de6-9b05-2cd3698e1279@f9941",
+        "a3daa1e0-6355-4a5d-86ca-f1471f9943c7@f9941",
+        "3d3ee03a-bff1-4a4c-8542-bbc343bf823e@f9941"
       ],
       "dependScripts": [
         "545c0e57-b06f-460c-98ac-a441962af62f",
@@ -894,9 +895,7 @@
   },
   "0021cb5a-e4f0-4709-b0b6-5e21875720b7": {
     "url": "db://assets/resources/loading/loading/texture/bg.png",
-    "value": {
-      "depends": []
-    },
+    "value": {},
     "versionCode": 1
   },
   "1ac049d7-c899-492a-89a7-4e8d85ce4cb1": {
@@ -2534,6 +2533,206 @@
   "68f3ce2c-4719-4f09-8d1d-731a1d382e5c": {
     "url": "db://assets/script/common/SingletonMgr.ts",
     "value": {},
+    "versionCode": 1
+  },
+  "3c3258c1-4469-4e53-83db-bcc8da54c65d": {
+    "url": "db://assets/resources/loading/loading/texture/bg.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "3c3258c1-4469-4e53-83db-bcc8da54c65d@6c48a": {
+    "url": "db://assets/resources/loading/loading/texture/bg.png@6c48a",
+    "value": {
+      "depends": [
+        "3c3258c1-4469-4e53-83db-bcc8da54c65d"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3c3258c1-4469-4e53-83db-bcc8da54c65d@f9941": {
+    "url": "db://assets/resources/loading/loading/texture/bg.png@f9941",
+    "value": {
+      "depends": [
+        "3c3258c1-4469-4e53-83db-bcc8da54c65d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a307ad99-14d9-4003-8aa5-15bbc1c91144": {
+    "url": "db://assets/resources/loading/loading/texture/bar0.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a307ad99-14d9-4003-8aa5-15bbc1c91144@6c48a": {
+    "url": "db://assets/resources/loading/loading/texture/bar0.png@6c48a",
+    "value": {
+      "depends": [
+        "a307ad99-14d9-4003-8aa5-15bbc1c91144"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a3daa1e0-6355-4a5d-86ca-f1471f9943c7": {
+    "url": "db://assets/resources/loading/loading/texture/bar1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a3daa1e0-6355-4a5d-86ca-f1471f9943c7@6c48a": {
+    "url": "db://assets/resources/loading/loading/texture/bar1.png@6c48a",
+    "value": {
+      "depends": [
+        "a3daa1e0-6355-4a5d-86ca-f1471f9943c7"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3d3ee03a-bff1-4a4c-8542-bbc343bf823e": {
+    "url": "db://assets/resources/loading/loading/texture/barbg.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "3d3ee03a-bff1-4a4c-8542-bbc343bf823e@6c48a": {
+    "url": "db://assets/resources/loading/loading/texture/barbg.png@6c48a",
+    "value": {
+      "depends": [
+        "3d3ee03a-bff1-4a4c-8542-bbc343bf823e"
+      ]
+    },
+    "versionCode": 1
+  },
+  "13f3891e-abb2-4ae8-bd9c-e2e3ea853ded": {
+    "url": "db://assets/resources/loading/loading/texture/barin.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "13f3891e-abb2-4ae8-bd9c-e2e3ea853ded@6c48a": {
+    "url": "db://assets/resources/loading/loading/texture/barin.png@6c48a",
+    "value": {
+      "depends": [
+        "13f3891e-abb2-4ae8-bd9c-e2e3ea853ded"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fa1841c7-1a83-4db2-930d-d6c18d813742": {
+    "url": "db://assets/resources/loading/loading/texture/fj.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "fa1841c7-1a83-4db2-930d-d6c18d813742@6c48a": {
+    "url": "db://assets/resources/loading/loading/texture/fj.png@6c48a",
+    "value": {
+      "depends": [
+        "fa1841c7-1a83-4db2-930d-d6c18d813742"
+      ]
+    },
+    "versionCode": 1
+  },
+  "57dbf903-e859-49a6-b728-e93f75bb2293": {
+    "url": "db://assets/resources/loading/loading/texture/zg.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "12489764-8c0e-4de6-9b05-2cd3698e1279": {
+    "url": "db://assets/resources/loading/loading/texture/tittle.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "57dbf903-e859-49a6-b728-e93f75bb2293@6c48a": {
+    "url": "db://assets/resources/loading/loading/texture/zg.png@6c48a",
+    "value": {
+      "depends": [
+        "57dbf903-e859-49a6-b728-e93f75bb2293"
+      ]
+    },
+    "versionCode": 1
+  },
+  "12489764-8c0e-4de6-9b05-2cd3698e1279@6c48a": {
+    "url": "db://assets/resources/loading/loading/texture/tittle.png@6c48a",
+    "value": {
+      "depends": [
+        "12489764-8c0e-4de6-9b05-2cd3698e1279"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fa1841c7-1a83-4db2-930d-d6c18d813742@f9941": {
+    "url": "db://assets/resources/loading/loading/texture/fj.png@f9941",
+    "value": {
+      "depends": [
+        "fa1841c7-1a83-4db2-930d-d6c18d813742@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a307ad99-14d9-4003-8aa5-15bbc1c91144@f9941": {
+    "url": "db://assets/resources/loading/loading/texture/bar0.png@f9941",
+    "value": {
+      "depends": [
+        "a307ad99-14d9-4003-8aa5-15bbc1c91144@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a3daa1e0-6355-4a5d-86ca-f1471f9943c7@f9941": {
+    "url": "db://assets/resources/loading/loading/texture/bar1.png@f9941",
+    "value": {
+      "depends": [
+        "a3daa1e0-6355-4a5d-86ca-f1471f9943c7@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "13f3891e-abb2-4ae8-bd9c-e2e3ea853ded@f9941": {
+    "url": "db://assets/resources/loading/loading/texture/barin.png@f9941",
+    "value": {
+      "depends": [
+        "13f3891e-abb2-4ae8-bd9c-e2e3ea853ded@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3d3ee03a-bff1-4a4c-8542-bbc343bf823e@f9941": {
+    "url": "db://assets/resources/loading/loading/texture/barbg.png@f9941",
+    "value": {
+      "depends": [
+        "3d3ee03a-bff1-4a4c-8542-bbc343bf823e@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "57dbf903-e859-49a6-b728-e93f75bb2293@f9941": {
+    "url": "db://assets/resources/loading/loading/texture/zg.png@f9941",
+    "value": {
+      "depends": [
+        "57dbf903-e859-49a6-b728-e93f75bb2293@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "12489764-8c0e-4de6-9b05-2cd3698e1279@f9941": {
+    "url": "db://assets/resources/loading/loading/texture/tittle.png@f9941",
+    "value": {
+      "depends": [
+        "12489764-8c0e-4de6-9b05-2cd3698e1279@6c48a"
+      ]
+    },
     "versionCode": 1
   }
 }

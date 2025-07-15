@@ -221,5 +221,62 @@
     "texture": {
       "mipfilter": "none"
     }
+  },
+  "0021cb5a-e4f0-4709-b0b6-5e21875720b7@6c48a": {
+    "texture": {
+      "mipfilter": "none"
+    }
+  },
+  "1ac049d7-c899-492a-89a7-4e8d85ce4cb1@6c48a": {
+    "texture": {
+      "mipfilter": "none"
+    }
+  },
+  "a2001856-24f5-4ac7-9309-1207a3210cd8@6c48a": {
+    "texture": {
+      "mipfilter": "none"
+    }
+  },
+  "3c3258c1-4469-4e53-83db-bcc8da54c65d@6c48a": {
+    "texture": {
+      "mipfilter": "none",
+      "wrapMode": "Clamp"
+    }
+  },
+  "57dbf903-e859-49a6-b728-e93f75bb2293@6c48a": {
+    "texture": {
+      "mipfilter": "none"
+    }
+  },
+  "fa1841c7-1a83-4db2-930d-d6c18d813742@6c48a": {
+    "texture": {
+      "mipfilter": "none",
+      "wrapMode": "Clamp"
+    }
+  },
+  "a307ad99-14d9-4003-8aa5-15bbc1c91144@6c48a": {
+    "texture": {
+      "mipfilter": "none"
+    }
+  },
+  "a3daa1e0-6355-4a5d-86ca-f1471f9943c7@6c48a": {
+    "texture": {
+      "mipfilter": "none"
+    }
+  },
+  "3d3ee03a-bff1-4a4c-8542-bbc343bf823e@6c48a": {
+    "texture": {
+      "mipfilter": "none"
+    }
+  },
+  "13f3891e-abb2-4ae8-bd9c-e2e3ea853ded@6c48a": {
+    "texture": {
+      "mipfilter": "none"
+    }
+  },
+  "12489764-8c0e-4de6-9b05-2cd3698e1279@6c48a": {
+    "texture": {
+      "mipfilter": "none"
+    }
   }
 }

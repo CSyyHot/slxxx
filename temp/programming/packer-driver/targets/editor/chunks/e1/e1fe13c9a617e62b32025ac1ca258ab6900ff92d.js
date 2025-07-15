@@ -98,14 +98,30 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
         onLoad() {
           this.node.on(Node.EventType.TOUCH_END, this._onClickBubble, this);
-          let bTop = (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+
+          this._refreshLayer(); // this.color = Math.floor(Math.random() * ElimLocColor.Max);
+
+
+          (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
             error: Error()
-          }), Logic_Game) : Logic_Game).getCurLayerIndex() == this.layer;
-          this.NodeMask.color = bTop ? Color.GREEN : Color.RED; // this.color = Math.floor(Math.random() * ElimLocColor.Max);
+          }), oops) : oops).message.on((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
+            error: Error()
+          }), EventName) : EventName).GAME_LAYER_UP, this.onHandler, this);
         }
 
         onDestroy() {
           this.node.off(Node.EventType.TOUCH_END, this._onClickBubble, this);
+        }
+
+        onHandler(event, arg) {
+          switch (event) {
+            case (_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
+              error: Error()
+            }), EventName) : EventName).GAME_LAYER_UP:
+              this._refreshLayer();
+
+              break;
+          }
         } //点击泡泡事件
 
 
@@ -132,6 +148,13 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
         remove() {
           this.node.removeFromParent();
+        }
+
+        _refreshLayer() {
+          let bTop = (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game).getCurLayerIndex() == this.layer;
+          this.NodeMask.color = bTop ? Color.GREEN : Color.RED;
         } // update (dt) {}
 
 

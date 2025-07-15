@@ -33,14 +33,25 @@ export default class Item_bubble extends Component {
 
     protected onLoad(): void {
         this.node.on(Node.EventType.TOUCH_END, this._onClickBubble, this);
-        let bTop = Logic_Game.getCurLayerIndex() == this.layer
-        this.NodeMask.color = bTop ? Color.GREEN : Color.RED;
+        this._refreshLayer();
         // this.color = Math.floor(Math.random() * ElimLocColor.Max);
+
+        oops.message.on(EventName.GAME_LAYER_UP, this.onHandler, this);
     }
 
     protected onDestroy(): void {
         this.node.off(Node.EventType.TOUCH_END, this._onClickBubble, this);
     }
+
+
+    protected onHandler(event: string, arg: any) {
+        switch (event) {
+            case EventName.GAME_LAYER_UP:
+                this._refreshLayer();
+                break;
+        }
+    }
+
 
     //点击泡泡事件
     private _onClickBubble() {
@@ -60,6 +71,11 @@ export default class Item_bubble extends Component {
 
     public remove() {
         this.node.removeFromParent();
+    }
+
+    private _refreshLayer(){
+        let bTop = Logic_Game.getCurLayerIndex() == this.layer
+        this.NodeMask.color = bTop ? Color.GREEN : Color.RED;
     }
 
     // update (dt) {}

@@ -5,7 +5,7 @@ export enum ElimLocColor {
     Purple = '紫色',
     Red = '红色',
     Green = '绿色',
-    BluePurple = '蓝紫色',
+    BluePurple = '蓝紫',
     Blue = '蓝色',
     //褐色
     Brown = '褐色',

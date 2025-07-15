@@ -1,7 +1,7 @@
-System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2"], function (_export, _context) {
+System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, ElimLocColor, Enum, Node, Vec3, GameComponent, _dec, _dec2, _dec3, _class, _class2, _descriptor, _descriptor2, _descriptor3, _crd, ccclass, property, inspector, ElimLocType, Item_ElimLoc;
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, ElimLocColor, Enum, Node, Vec3, GameComponent, tween, oops, _dec, _dec2, _dec3, _class, _class2, _descriptor, _descriptor2, _descriptor3, _crd, ccclass, property, inspector, ElimLocType, Item_ElimLoc;
 
   function _initializerDefineProperty(target, property, descriptor, context) { if (!descriptor) return; Object.defineProperty(target, property, { enumerable: descriptor.enumerable, configurable: descriptor.configurable, writable: descriptor.writable, value: descriptor.initializer ? descriptor.initializer.call(context) : void 0 }); }
 
@@ -21,6 +21,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2"], fu
     _reporterNs.report("Item_Sprite", "./Item_Sprite", _context.meta, extras);
   }
 
+  function _reportPossibleCrUseOfoops(extras) {
+    _reporterNs.report("oops", "db://oops-framework/core/Oops", _context.meta, extras);
+  }
+
   return {
     setters: [function (_unresolved_) {
       _reporterNs = _unresolved_;
@@ -32,10 +36,13 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2"], fu
       Enum = _cc.Enum;
       Node = _cc.Node;
       Vec3 = _cc.Vec3;
+      tween = _cc.tween;
     }, function (_unresolved_2) {
       ElimLocColor = _unresolved_2.ElimLocColor;
     }, function (_unresolved_3) {
       GameComponent = _unresolved_3.GameComponent;
+    }, function (_unresolved_4) {
+      oops = _unresolved_4.oops;
     }],
     execute: function () {
       _crd = true;
@@ -55,6 +62,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2"], fu
       __checkObsolete__(['Vec3']);
 
       __checkObsolete__(['v3']);
+
+      __checkObsolete__(['tween']);
 
       ({
         ccclass,
@@ -90,6 +99,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2"], fu
 
           //收集点
           _initializerDefineProperty(this, "locationNode", _descriptor3, this);
+
+          this.colisiontime = 0.3;
         }
 
         get color() {
@@ -114,6 +125,12 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2"], fu
         pushToRoot(i_sp, location) {
           this.root.addChild(i_sp.node);
           i_sp.node.setPosition(location);
+
+          if (this.root.children.length >= 2) {
+            this._playCollision();
+
+            this.m_colorList = [];
+          }
         }
 
         pushCorlor(color) {
@@ -146,41 +163,33 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2"], fu
           return location;
         }
 
-        setNodeColor(color) {// switch (color) {
-          //     case ElimLocColor.Red:
-          //         this.node.color = Color.RED;
-          //         break;
-          //     case ElimLocColor.Blue:
-          //         this.node.color = Color.BLUE;
-          //         break;
-          //     case ElimLocColor.Green:
-          //         this.node.color = Color.GREEN;
-          //         break;
-          //     case ElimLocColor.Yellow:
-          //         this.node.color = Color.YELLOW;
-          //         break;
-          //     case ElimLocColor.Purple:
-          //         this.node.color = Color.MAGENTA;
-          //         break;
-          //     case ElimLocColor.Orange:
-          //         this.node.color = Color.YELLOW;
-          //         break;
-          //     case ElimLocColor.Cyan:
-          //         this.node.color = Color.CYAN;
-          //         break;
-          //     case ElimLocColor.White:
-          //         this.node.color = Color.WHITE;
-          //         break;
-          //     case ElimLocColor.Black:
-          //         this.node.color = Color.BLACK;
-          //         break;
-          //     case ElimLocColor.Gray:
-          //         this.node.color = Color.GRAY;
-          //         break;
-          //     default:
-          //         this.node.color = Color.WHITE;
-          //         break;
-          // }
+        setNodeColor(color) {}
+
+        //播放两个精灵相撞
+        _playCollision() {
+          console.log('playCollision'); //寻找两个精灵的中心点
+          //播放动画 
+
+          let sp1 = this.root.children[0];
+          let sp2 = this.root.children[1];
+          let center1 = sp1.getPosition();
+          let center2 = sp2.getPosition();
+          let center = center1.add(center2).divide3f(2, 2, 1); //divideScalar(2);
+
+          tween(sp1).delay(1).to(this.colisiontime, {
+            position: center
+          }).start();
+          tween(sp2).delay(1).to(this.colisiontime, {
+            position: center
+          }).start();
+          this.scheduleOnce(() => {
+            (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+              error: Error()
+            }), oops) : oops).pool.put(sp1);
+            (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+              error: Error()
+            }), oops) : oops).pool.put(sp2);
+          }, 1 + this.colisiontime);
         }
 
       }, (_descriptor = _applyDecoratedDescriptor(_class2.prototype, "type", [_dec], {

@@ -1,7 +1,7 @@
-System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5", "__unresolved_6", "__unresolved_7", "__unresolved_8"], function (_export, _context) {
+System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5", "__unresolved_6", "__unresolved_7", "__unresolved_8", "__unresolved_9"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Prefab, EventName, Item_ElimLoc, Item_Sprite, Item_bubble, tween, v3, Node, oops, PoolType, GameComponent, Logic_Game, _dec, _dec2, _dec3, _dec4, _dec5, _class, _class2, _descriptor, _descriptor2, _descriptor3, _descriptor4, _descriptor5, _crd, ccclass, property, inspector, UI_Game;
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Prefab, EventName, Item_ElimLoc, Item_Sprite, Item_bubble, tween, v3, Node, oops, PoolType, GameComponent, Logic_Game, LevelBase, _dec, _dec2, _dec3, _dec4, _dec5, _class, _class2, _descriptor, _descriptor2, _descriptor3, _descriptor4, _descriptor5, _crd, ccclass, property, inspector, UI_Game;
 
   function _initializerDefineProperty(target, property, descriptor, context) { if (!descriptor) return; Object.defineProperty(target, property, { enumerable: descriptor.enumerable, configurable: descriptor.configurable, writable: descriptor.writable, value: descriptor.initializer ? descriptor.initializer.call(context) : void 0 }); }
 
@@ -41,6 +41,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
     _reporterNs.report("Logic_Game", "../logic/Logic_game", _context.meta, extras);
   }
 
+  function _reportPossibleCrUseOfLevelBase(extras) {
+    _reporterNs.report("LevelBase", "./LevelBase", _context.meta, extras);
+  }
+
   return {
     setters: [function (_unresolved_) {
       _reporterNs = _unresolved_;
@@ -69,6 +73,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       GameComponent = _unresolved_8.GameComponent;
     }, function (_unresolved_9) {
       Logic_Game = _unresolved_9.default;
+    }, function (_unresolved_10) {
+      LevelBase = _unresolved_10.default;
     }],
     execute: function () {
       _crd = true;
@@ -142,6 +148,14 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           }), Logic_Game) : Logic_Game).setCurLayerIndex(0);
         }
 
+        onDestroy() {
+          (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+            error: Error()
+          }), oops) : oops).message.off((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
+            error: Error()
+          }), EventName) : EventName).GAME_BUBBLE_BOOM, this.onHandler, this);
+        }
+
         onHandler(event, arg) {
           switch (event) {
             case (_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
@@ -163,6 +177,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
           let call = () => {
             bubble.remove();
+            this.afterMove();
           };
 
           for (let i = 0; i < sprites.length; i++) {
@@ -215,6 +230,35 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
               callback && callback();
             }
           }).start();
+        }
+
+        afterMove() {
+          let layer = (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game).getCurLayerIndex();
+          let cmp = this.levelNode.getComponentInChildren(_crd && LevelBase === void 0 ? (_reportPossibleCrUseOfLevelBase({
+            error: Error()
+          }), LevelBase) : LevelBase);
+          let bIndexAdd = false;
+
+          if (cmp) {
+            bIndexAdd = cmp.checkCurrentLayerIndex(layer);
+            let next = cmp.updateLayerIndex(layer);
+
+            if (999 === next) {//游戏结束
+            } else {
+              (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+                error: Error()
+              }), Logic_Game) : Logic_Game).setCurLayerIndex(next);
+              (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+                error: Error()
+              }), oops) : oops).message.dispatchEvent((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
+                error: Error()
+              }), EventName) : EventName).GAME_LAYER_UP, next);
+            }
+          }
+
+          ;
         }
 
       }, (_descriptor = _applyDecoratedDescriptor(_class2.prototype, "levelNode", [_dec], {

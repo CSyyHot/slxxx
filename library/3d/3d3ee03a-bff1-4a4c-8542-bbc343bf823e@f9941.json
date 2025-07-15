@@ -1,21 +1,21 @@
 {
   "__type__": "cc.SpriteFrame",
   "content": {
-    "name": "bg",
+    "name": "barbg",
     "atlas": "",
     "rect": {
       "x": 0,
       "y": 0,
-      "width": 1600,
-      "height": 720
+      "width": 424,
+      "height": 61
     },
     "offset": {
       "x": 0,
       "y": 0
     },
     "originalSize": {
-      "width": 1600,
-      "height": 720
+      "width": 424,
+      "height": 61
     },
     "rotated": false,
     "capInsets": [
@@ -26,17 +26,17 @@
     ],
     "vertices": {
       "rawPosition": [
-        -800,
-        -360,
+        -212,
+        -30.5,
         0,
-        800,
-        -360,
+        212,
+        -30.5,
         0,
-        -800,
-        360,
+        -212,
+        30.5,
         0,
-        800,
-        360,
+        212,
+        30.5,
         0
       ],
       "indexes": [
@@ -49,12 +49,12 @@
       ],
       "uv": [
         0,
-        720,
-        1600,
-        720,
+        61,
+        424,
+        61,
         0,
         0,
-        1600,
+        424,
         0
       ],
       "nuv": [
@@ -68,17 +68,17 @@
         1
       ],
       "minPos": {
-        "x": -800,
-        "y": -360,
+        "x": -212,
+        "y": -30.5,
         "z": 0
       },
       "maxPos": {
-        "x": 800,
-        "y": 360,
+        "x": 212,
+        "y": 30.5,
         "z": 0
       }
     },
-    "texture": "0021cb5a-e4f0-4709-b0b6-5e21875720b7@6c48a",
+    "texture": "3d3ee03a-bff1-4a4c-8542-bbc343bf823e@6c48a",
     "packable": true,
     "pixelsToUnit": 100,
     "pivot": {

@@ -46,6 +46,11 @@ export default class UI_Game extends GameComponent {
         Logic_Game.setCurLayerIndex(0);
     }
 
+
+    protected onDestroy(): void {
+        oops.message.off(EventName.GAME_BUBBLE_BOOM, this.onHandler, this);
+    }
+
     protected onHandler(event: string, arg: any) {
         switch (event) {
             case EventName.GAME_BUBBLE_BOOM:
@@ -58,13 +63,14 @@ export default class UI_Game extends GameComponent {
         let roots = this.elimNode.getComponentsInChildren(Item_ElimLoc);
         let bubbleRoot = bubble.getBubbleRoot();
         let sprites = bubbleRoot.getComponentsInChildren(Item_Sprite);
-        let call:Function = () => { 
+        let call: Function = () => {
             bubble.remove()
+            this.afterMove();
         }
         for (let i = 0; i < sprites.length; i++) {
             let sp = sprites[i];
             let el = roots.find(elim => elim.checkCanMove(sp));
-            let callback:Function = i == sprites.length - 1 ? call : ()=>{};
+            let callback: Function = i == sprites.length - 1 ? call : () => { };
             if (el) {
                 this.move(el, sp, callback);
             }
@@ -111,10 +117,17 @@ export default class UI_Game extends GameComponent {
         let layer = Logic_Game.getCurLayerIndex();
         let cmp = this.levelNode.getComponentInChildren(LevelBase);
         let bIndexAdd = false;
-        if(cmp){
+        if (cmp) {
             bIndexAdd = cmp.checkCurrentLayerIndex(layer);
+            let next = cmp.updateLayerIndex(layer);
+            if (999 === next) {
+                //游戏结束
+            } else {
+                Logic_Game.setCurLayerIndex(next);
+                oops.message.dispatchEvent(EventName.GAME_LAYER_UP, next);
+            }
         };
-        
+
     }
 
 }

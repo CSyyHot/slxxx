@@ -19,7 +19,7 @@ System.register(["cc"], function (_export, _context) {
         ElimLocColor["Purple"] = "\u7D2B\u8272";
         ElimLocColor["Red"] = "\u7EA2\u8272";
         ElimLocColor["Green"] = "\u7EFF\u8272";
-        ElimLocColor["BluePurple"] = "\u84DD\u7D2B\u8272";
+        ElimLocColor["BluePurple"] = "\u84DD\u7D2B";
         ElimLocColor["Blue"] = "\u84DD\u8272";
         ElimLocColor["Brown"] = "\u8910\u8272";
         ElimLocColor["Gold"] = "\u91D1\u8272";

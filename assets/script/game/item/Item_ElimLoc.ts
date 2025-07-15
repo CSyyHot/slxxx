@@ -8,6 +8,8 @@ import { Vec3 } from "cc";
 import { v3 } from "cc";
 import { GameComponent } from "../../../../extensions/oops-plugin-framework/assets/module/common/GameComponent";
 import Item_Sprite from "./Item_Sprite";
+import { tween } from "cc";
+import { oops } from "db://oops-framework/core/Oops";
 
 const { ccclass, property, inspector } = _decorator;
 
@@ -57,6 +59,10 @@ export default class Item_ElimLoc extends GameComponent {
         
         this.root.addChild(i_sp.node);
         i_sp.node.setPosition(location);
+        if(this.root.children.length >= 2){
+            this._playCollision();
+            this.m_colorList = [];
+        }
     }
 
     pushCorlor(color:ElimLocColor){
@@ -93,5 +99,24 @@ export default class Item_ElimLoc extends GameComponent {
     }
 
     private setNodeColor(color: ElimLocColor): void {
+    }
+
+    private readonly colisiontime = 0.3;
+    //播放两个精灵相撞
+    private _playCollision(): void {
+        console.log('playCollision');
+        //寻找两个精灵的中心点
+        //播放动画 
+        let sp1 = this.root.children[0];
+        let sp2 = this.root.children[1];
+        let center1 = sp1.getPosition();
+        let center2 = sp2.getPosition();
+        let center = center1.add(center2).divide3f(2,2,1); //divideScalar(2);
+        tween(sp1).delay(1).to(this.colisiontime, { position: center }).start();
+        tween(sp2).delay(1).to(this.colisiontime, { position: center }).start();
+        this.scheduleOnce(()=>{
+            oops.pool.put(sp1);
+            oops.pool.put(sp2);
+        }, 1 + this.colisiontime);
     }
 }

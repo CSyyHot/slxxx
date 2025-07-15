@@ -62,7 +62,23 @@ export default class LevelBase extends Component {
         return false;
     }
 
+    /**
+     * 更新当前层级的泡泡
+     * @param index 当前层级
+     */
     public updateLayerIndex(index: number) {
+        //判断当前层级是否还有泡泡，有则返回当前层级，没有则返回下一层级的泡泡， 再判断index + 1是不是最终层
+        if (this.checkCurrentLayerIndex(index)) {
+            return index;
+        }
+        else {
+            if (index + 1 < this.totalLayer) {
+                return index + 1;
+            }
+            else {
+                return 999;
+            }
+        }
     }
 
     /**

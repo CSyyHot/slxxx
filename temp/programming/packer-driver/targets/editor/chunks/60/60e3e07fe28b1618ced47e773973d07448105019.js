@@ -46,6 +46,16 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
           super(...args);
 
           _initializerDefineProperty(this, "node_BubbleRoot", _descriptor, this);
+
+          this._totalLayer = 0;
+        }
+
+        get totalLayer() {
+          return this._totalLayer;
+        }
+
+        set totalLayer(value) {
+          this._totalLayer = value;
         }
 
         onLoad() {
@@ -54,10 +64,12 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
 
         start() {}
 
-        init() {}
+        init() {} // 初始化气泡层
+
 
         _initlayer() {
           let children = this.node_BubbleRoot.children;
+          this.totalLayer = children.length;
 
           for (let i = 0; i < children.length; i++) {
             this._initBubble(i);
@@ -73,6 +85,40 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
             }), Item_bubble) : Item_bubble);
             cmp && (cmp.layer = layer);
           });
+        }
+        /**
+         * 检测当前层级是否还有泡泡
+         * @param index 当前层级
+         * @returns false 表示当前层级没有泡泡 true 表示当前层级有泡泡
+         */
+
+
+        checkCurrentLayerIndex(index) {
+          let layerRoot = this.node_BubbleRoot.getChildByName(`${index}`);
+
+          if (layerRoot && layerRoot.children.length > 0) {
+            return true;
+          }
+
+          return false;
+        }
+        /**
+         * 更新当前层级的泡泡
+         * @param index 当前层级
+         */
+
+
+        updateLayerIndex(index) {
+          //判断当前层级是否还有泡泡，有则返回当前层级，没有则返回下一层级的泡泡， 再判断index + 1是不是最终层
+          if (this.checkCurrentLayerIndex(index)) {
+            return index;
+          } else {
+            if (index + 1 < this.totalLayer) {
+              return index + 1;
+            } else {
+              return 999;
+            }
+          }
         }
         /**
          * @returns 返回泡泡的根节点
