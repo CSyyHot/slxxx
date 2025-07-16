@@ -182,7 +182,7 @@
       "uuid": "cda5845a-4987-47bb-983d-a19f9db01f95"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\gameview": {
-      "time": 1751940275486.0078,
+      "time": 1752646895743.691,
       "uuid": "b763db23-5254-4fc0-9850-4a850a267ad1"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\sprites": {
@@ -294,11 +294,11 @@
       "uuid": "ffbce42c-e99f-48a0-8e73-ea6b756af330"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item\\Item_bubble.ts": {
-      "time": 1752483865279.4048,
+      "time": 1752634480072.5645,
       "uuid": "62262119-952c-4d0b-8a9f-c9048b3de399"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item\\Item_ElimLoc.ts": {
-      "time": 1752543210709.7146,
+      "time": 1752634552331.7336,
       "uuid": "043ba4a7-241a-47dd-9ab8-51c46c141c99"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item\\Item_Sprite.ts": {
@@ -872,7 +872,7 @@
       "uuid": "f3c1a152-5d73-4a05-9a74-6d2c7e6e6a92"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\prefabs\\UI_Game.prefab": {
-      "time": 1752573495556.3572,
+      "time": 1752661872240.8914,
       "uuid": "f7cacafc-a860-4b44-97e3-713c6f11b70f"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\home\\prefabs\\UI_Hall.prefab": {
@@ -1743,6 +1743,27 @@
     "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\主界面.jpg": {
       "time": 1752573521627.734,
       "uuid": "8dd73b34-1eb8-4902-b2a1-79f5775ec837"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\gameview\\盖子.png.meta": {
+      "time": 1752646896139.0232
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\gameview\\玻璃瓶底层.png.meta": {
+      "time": 1752646896204.2507
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\gameview\\玻璃瓶顶层.png.meta": {
+      "time": 1752646896231.0674
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\gameview\\盖子.png": {
+      "time": 1752646887618.1882,
+      "uuid": "160d51fe-7cc5-439d-b2e6-469d10b4131c"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\gameview\\玻璃瓶底层.png": {
+      "time": 1752646887113.6511,
+      "uuid": "0d1ca28a-d8b7-4e13-8006-3e001a475501"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\gameview\\玻璃瓶顶层.png": {
+      "time": 1752646887540.471,
+      "uuid": "f3aa9fda-7b93-47de-9c7e-76a35b546861"
     }
   },
   "missing": {

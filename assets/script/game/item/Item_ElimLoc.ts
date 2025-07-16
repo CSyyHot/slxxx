@@ -60,8 +60,8 @@ export default class Item_ElimLoc extends GameComponent {
         this.root.addChild(i_sp.node);
         i_sp.node.setPosition(location);
         if(this.root.children.length >= 2){
-            this._playCollision();
             this.m_colorList = [];
+            this._playCollision();
         }
     }
 

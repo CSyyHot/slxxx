@@ -127,9 +127,9 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           i_sp.node.setPosition(location);
 
           if (this.root.children.length >= 2) {
-            this._playCollision();
-
             this.m_colorList = [];
+
+            this._playCollision();
           }
         }
 

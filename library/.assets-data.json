@@ -2282,6 +2282,10 @@
       "depends": [
         "d7f2440f-8432-4240-863a-65b8c57b61a3@f9941",
         "cc6091db-de4f-4b2f-9d5c-b93e54afa396@f9941",
+        "c8124c19-de6e-43d3-b0fa-8ca11e59d768@f9941",
+        "0d1ca28a-d8b7-4e13-8006-3e001a475501@f9941",
+        "f3aa9fda-7b93-47de-9c7e-76a35b546861@f9941",
+        "160d51fe-7cc5-439d-b2e6-469d10b4131c@f9941",
         "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941",
         "6e960038-9228-44ab-a8bc-27dce6f05867",
         "e10b3a34-0806-440f-9e9b-d840d9379e04@f9941",
@@ -3588,6 +3592,81 @@
     "value": {
       "depends": [
         "8dd73b34-1eb8-4902-b2a1-79f5775ec837@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "160d51fe-7cc5-439d-b2e6-469d10b4131c": {
+    "url": "db://assets/res/game/img/gameview/盖子.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "160d51fe-7cc5-439d-b2e6-469d10b4131c@6c48a": {
+    "url": "db://assets/res/game/img/gameview/盖子.png@6c48a",
+    "value": {
+      "depends": [
+        "160d51fe-7cc5-439d-b2e6-469d10b4131c"
+      ]
+    },
+    "versionCode": 1
+  },
+  "160d51fe-7cc5-439d-b2e6-469d10b4131c@f9941": {
+    "url": "db://assets/res/game/img/gameview/盖子.png@f9941",
+    "value": {
+      "depends": [
+        "160d51fe-7cc5-439d-b2e6-469d10b4131c@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0d1ca28a-d8b7-4e13-8006-3e001a475501": {
+    "url": "db://assets/res/game/img/gameview/玻璃瓶底层.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "f3aa9fda-7b93-47de-9c7e-76a35b546861": {
+    "url": "db://assets/res/game/img/gameview/玻璃瓶顶层.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "0d1ca28a-d8b7-4e13-8006-3e001a475501@6c48a": {
+    "url": "db://assets/res/game/img/gameview/玻璃瓶底层.png@6c48a",
+    "value": {
+      "depends": [
+        "0d1ca28a-d8b7-4e13-8006-3e001a475501"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0d1ca28a-d8b7-4e13-8006-3e001a475501@f9941": {
+    "url": "db://assets/res/game/img/gameview/玻璃瓶底层.png@f9941",
+    "value": {
+      "depends": [
+        "0d1ca28a-d8b7-4e13-8006-3e001a475501@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "f3aa9fda-7b93-47de-9c7e-76a35b546861@6c48a": {
+    "url": "db://assets/res/game/img/gameview/玻璃瓶顶层.png@6c48a",
+    "value": {
+      "depends": [
+        "f3aa9fda-7b93-47de-9c7e-76a35b546861"
+      ]
+    },
+    "versionCode": 1
+  },
+  "f3aa9fda-7b93-47de-9c7e-76a35b546861@f9941": {
+    "url": "db://assets/res/game/img/gameview/玻璃瓶顶层.png@f9941",
+    "value": {
+      "depends": [
+        "f3aa9fda-7b93-47de-9c7e-76a35b546861@6c48a"
       ]
     },
     "versionCode": 1
