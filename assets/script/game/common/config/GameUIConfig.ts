@@ -22,6 +22,8 @@ export enum UIID {
     Demo_Role_Info,
     /** 游戏界面 */
     UI_Game,
+    /** 游戏结算 */
+    UI_Result,
 }
 
 /** 打开界面方式的配置数据 */
@@ -32,4 +34,5 @@ export var UIConfigData: { [key: number]: UIConfig } = {
     [UIID.Demo]: { layer: LayerType.UI, prefab: "gui/prefab/demo" },
     [UIID.Demo_Role_Info]: { layer: LayerType.UI, prefab: "gui/prefab/role_info" },
     [UIID.UI_Game]: { layer: LayerType.UI, prefab: "prefabs/UI_Game", mask: true , bundle:'game' },
+    [UIID.UI_Result]: { layer: LayerType.PopUp, prefab: "prefabs/UI_Result", mask: true , bundle:'game' },
 }

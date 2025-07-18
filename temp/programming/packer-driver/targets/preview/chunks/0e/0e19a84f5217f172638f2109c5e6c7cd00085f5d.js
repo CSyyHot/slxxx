@@ -18,6 +18,7 @@ System.register(["cc"], function (_export, _context) {
       _export("PoolType", PoolType = /*#__PURE__*/function (PoolType) {
         PoolType["Item_ElimLoc"] = "item/Item_ElimLoc";
         PoolType["Item_Sprite"] = "item/Item_Sprite";
+        PoolType["Item_ShowBall"] = "item/Item_ShowBall";
         return PoolType;
       }({}));
 

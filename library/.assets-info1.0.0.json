@@ -10,11 +10,11 @@
       "uuid": "11349493-059b-466d-8a63-bc29a4d895cd"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script": {
-      "time": 1751940275564.349,
+      "time": 1752834280378.3147,
       "uuid": "c71845dc-9d65-4d6d-8aca-dcb8079e4aae"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game": {
-      "time": 1751940275496.289,
+      "time": 1752823358667.8289,
       "uuid": "7312c129-4195-4923-8acd-ea2e5349472f"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\home": {
@@ -62,11 +62,11 @@
       "uuid": "b8688d91-9274-40b5-a605-23ee4e5a4eec"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img": {
-      "time": 1751940275486.0078,
+      "time": 1752823779992.4438,
       "uuid": "64e339e2-d19a-4c9f-a687-cc0498b31c1c"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\item": {
-      "time": 1751940275494.4824,
+      "time": 1752817640594.9146,
       "uuid": "58eb9f28-4498-4aeb-a246-7ad8dfb4c90f"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\level": {
@@ -74,7 +74,7 @@
       "uuid": "12e83b14-90dd-4aeb-906c-8a1d5e1d74b1"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\prefabs": {
-      "time": 1751940275497.29,
+      "time": 1752823528680.5234,
       "uuid": "970e0928-cb9e-4a2e-90f2-6f5ea29ed925"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\home\\prefabs": {
@@ -90,11 +90,11 @@
       "uuid": "0b70ab49-9f2b-4cbb-b4cb-849b2e477598"
     },
     "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\prefab": {
-      "time": 1751940275518.1423,
+      "time": 1752832688433.863,
       "uuid": "853ce1af-fb40-4f30-aebb-f12234f3d7fe"
     },
     "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture": {
-      "time": 1751940275521.1426,
+      "time": 1752834103807.2424,
       "uuid": "0489d8e2-9e0b-4c7e-b5ec-647a864e9214"
     },
     "D:\\WorkSpace\\slxxx\\assets\\resources\\config\\game": {
@@ -154,7 +154,7 @@
       "uuid": "b005e8c9-418f-4529-8b5c-862aeb5977b1"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item": {
-      "time": 1751940275585.521,
+      "time": 1752817775772.5415,
       "uuid": "232fb343-cd82-4a46-b507-309c55a5333d"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\level": {
@@ -170,7 +170,7 @@
       "uuid": "ffdd5a80-e057-4f91-92af-a86e1b26cbc6"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\ui": {
-      "time": 1751940275608.6733,
+      "time": 1752824660305.8489,
       "uuid": "05901ac1-4098-4855-8cbf-1e7ac60d6287"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\bg": {
@@ -270,7 +270,7 @@
       "uuid": "0eec0b38-aab6-45ee-89cf-95806b0fecbe"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\common\\EventName.ts": {
-      "time": 1752483707985.4968,
+      "time": 1752818295301.8833,
       "uuid": "23eaed58-a981-498e-8254-30c37241d8a8"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\common\\GameConfig.ts": {
@@ -278,7 +278,7 @@
       "uuid": "f991c2c7-8d58-4e21-9b59-cfde47752362"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\common\\PoolType.ts": {
-      "time": 1751940275562.3474,
+      "time": 1752818119105.4873,
       "uuid": "632e1e09-769e-423b-8546-9daf1a666a95"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\account\\Account.ts": {
@@ -298,7 +298,7 @@
       "uuid": "62262119-952c-4d0b-8a9f-c9048b3de399"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item\\Item_ElimLoc.ts": {
-      "time": 1752634552331.7336,
+      "time": 1752832411315.2197,
       "uuid": "043ba4a7-241a-47dd-9ab8-51c46c141c99"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item\\Item_Sprite.ts": {
@@ -330,7 +330,7 @@
       "uuid": "f5f1d92b-f4fe-4cb6-aeb3-65f9c37195a4"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\ui\\UI_Game.ts": {
-      "time": 1752486035809.7002,
+      "time": 1752831970475.866,
       "uuid": "b81eead2-4f0b-44d5-80c9-68c99150e925"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\account\\bll\\AccountNetData.ts": {
@@ -350,7 +350,7 @@
       "uuid": "da7c0e11-124d-41dc-8484-379e09c981b5"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\common\\config\\GameUIConfig.ts": {
-      "time": 1751940275571.0867,
+      "time": 1752823739124.566,
       "uuid": "ffa5cdbb-3d85-42be-80bb-63b60eca5ffc"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\common\\ecs\\SingletonModuleComp.ts": {
@@ -872,7 +872,7 @@
       "uuid": "f3c1a152-5d73-4a05-9a74-6d2c7e6e6a92"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\prefabs\\UI_Game.prefab": {
-      "time": 1752661872240.8914,
+      "time": 1752832099694.4067,
       "uuid": "f7cacafc-a860-4b44-97e3-713c6f11b70f"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\home\\prefabs\\UI_Hall.prefab": {
@@ -1764,6 +1764,146 @@
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\gameview\\玻璃瓶顶层.png": {
       "time": 1752646887540.471,
       "uuid": "f3aa9fda-7b93-47de-9c7e-76a35b546861"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\item\\Item_ShowBall.prefab.meta": {
+      "time": 1752817640599.9158
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\item\\Item_ShowBall.prefab": {
+      "time": 1752822385400.641,
+      "uuid": "38827d2f-ebbc-449b-b648-bf32efbf9238"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item\\Item_ShowBall.ts.meta": {
+      "time": 1752817775775.5435
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item\\Item_ShowBall.ts": {
+      "time": 1752818003345.087,
+      "uuid": "9b448b57-2fa3-4273-90c9-a23db7820ef8"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\prefabs\\UI_Result.prefab.meta": {
+      "time": 1752823528684.5237
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\prefabs\\UI_Result.prefab": {
+      "time": 1752831121644.2312,
+      "uuid": "2bd21ac6-5ab8-4dd2-9171-96c52ffe1104"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult.meta": {
+      "time": 1752823779993.4443
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult": {
+      "time": 1752824607102.9014,
+      "uuid": "2388224a-beb2-4fc9-af85-36398e6368e7"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\home.png.meta": {
+      "time": 1752823927611.8784
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\home.png": {
+      "time": 1740625074000,
+      "uuid": "0e057f08-6d70-4106-b520-7d429cd705e7"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\share.png.meta": {
+      "time": 1752823931813.2358
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\share.png": {
+      "time": 1740625084000,
+      "uuid": "4ea945f1-8d8a-4dc6-9e98-fef0fed1a567"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\win.png.meta": {
+      "time": 1752823933304.4512
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\win.png": {
+      "time": 1740625136000,
+      "uuid": "3656fbe0-51ec-4ed1-8425-dc3bf04fbb02"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\restart.png.meta": {
+      "time": 1752823935721.2751
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\restart.png": {
+      "time": 1740624658000,
+      "uuid": "28897d84-abd4-4336-b067-33406fa84442"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\next.png.meta": {
+      "time": 1752824114842.3086
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\next.png": {
+      "time": 1740625060000,
+      "uuid": "ec461641-32e0-4eea-9b66-04c1c59a0736"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\lose.png.meta": {
+      "time": 1752824607124.5315
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\lose.png": {
+      "time": 1752823954909.0667,
+      "uuid": "c2ea86b1-56bf-4b5b-ac0d-d164583a5c42"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\script\\game\\ui\\UI_Result.ts.meta": {
+      "time": 1752824660308.363
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\script\\game\\ui\\UI_Result.ts": {
+      "time": 1752830617539.2512,
+      "uuid": "a8e6aed0-b494-49c5-9ac1-4378b3239fa8"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\prefab\\UI_Setting.prefab.meta": {
+      "time": 1752832688438.868
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\prefab\\UI_Setting.prefab": {
+      "time": 1752834658488.9507,
+      "uuid": "2ba740af-8ad1-407b-8f10-b86fe1b61db6"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\bgBoard.png.meta": {
+      "time": 1752833057995.7603
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\bgBoard.png": {
+      "time": 1752573747049.2722,
+      "uuid": "2e6be02e-a704-40f3-b517-25cf435ffca6"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\settingicon.png.meta": {
+      "time": 1752833062537.894
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\settingicon.png": {
+      "time": 1752573748152.6042,
+      "uuid": "6c8c32ca-5626-4386-9279-60ca29432cf6"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\settingtittle.png.meta": {
+      "time": 1752833071512.502
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\settingtittle.png": {
+      "time": 1752573748051.4614,
+      "uuid": "ef1dd531-973b-49ca-82ca-e8dd8d08395a"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\off.png.meta": {
+      "time": 1752833074362.7825
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\off.png": {
+      "time": 1752573748206.099,
+      "uuid": "e3cf9144-6c5e-4241-9aa4-ac1492bfdc4a"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\on.png.meta": {
+      "time": 1752833076350.2256
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\on.png": {
+      "time": 1752573748248.8748,
+      "uuid": "8362e07a-e657-43b7-82b4-f42e40815b30"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\point.png.meta": {
+      "time": 1752834103823.3892
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\point.png": {
+      "time": 1752573748004.157,
+      "uuid": "c92eedd4-e35c-4060-bdca-9bcbfd09347d"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\script\\commonscript.meta": {
+      "time": 1752834280379.3003
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\script\\commonscript": {
+      "time": 1752834294075.795,
+      "uuid": "a7bdefba-5c2d-40b2-aeda-1a5d30047049"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\script\\commonscript\\UI_Setting.ts.meta": {
+      "time": 1752834294077.7935
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\script\\commonscript\\UI_Setting.ts": {
+      "time": 1752834446369.3955,
+      "uuid": "61a46962-46a6-4ee4-acc8-42d844961faf"
     }
   },
   "missing": {
@@ -2926,6 +3066,76 @@
       "path": "D:\\WorkSpace\\slxxx\\assets\\resources\\loading\\loading\\texture\\载入条背景.png",
       "time": 1752544606948.2346,
       "removeTime": 1752544851429
+    },
+    "b39dd548-e26b-4f60-b782-64cf9569428d": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\game\\layer",
+      "time": 1752823349979.3374,
+      "removeTime": 1752823358670
+    },
+    "0e057f08-6d70-4106-b520-7d429cd705e7": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\主页.png",
+      "time": 1740625074000,
+      "removeTime": 1752823927596
+    },
+    "4ea945f1-8d8a-4dc6-9e98-fef0fed1a567": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\分享.png",
+      "time": 1740625084000,
+      "removeTime": 1752823931799
+    },
+    "3656fbe0-51ec-4ed1-8425-dc3bf04fbb02": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\胜利.png",
+      "time": 1740625136000,
+      "removeTime": 1752823933284
+    },
+    "28897d84-abd4-4336-b067-33406fa84442": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\重开.png",
+      "time": 1740624658000,
+      "removeTime": 1752823935683
+    },
+    "ec461641-32e0-4eea-9b66-04c1c59a0736": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\下一关.png",
+      "time": 1740625060000,
+      "removeTime": 1752824114824
+    },
+    "94d549a6-143a-4c3c-a21d-12052e861434": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\MOEY%MP$_DIM0X}@VG1AK9O.png",
+      "time": 1740625046000,
+      "removeTime": 1752824182524
+    },
+    "c2ea86b1-56bf-4b5b-ac0d-d164583a5c42": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\失败.png",
+      "time": 1752823954909.0667,
+      "removeTime": 1752824607105
+    },
+    "2e6be02e-a704-40f3-b517-25cf435ffca6": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\小界面背景板.png",
+      "time": 1752573747049.2722,
+      "removeTime": 1752833057977
+    },
+    "6c8c32ca-5626-4386-9279-60ca29432cf6": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\设置图标.png",
+      "time": 1752573748152.6042,
+      "removeTime": 1752833062518
+    },
+    "ef1dd531-973b-49ca-82ca-e8dd8d08395a": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\设置 字.png",
+      "time": 1752573748051.4614,
+      "removeTime": 1752833071498
+    },
+    "e3cf9144-6c5e-4241-9aa4-ac1492bfdc4a": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\设置条关闭.png",
+      "time": 1752573748206.099,
+      "removeTime": 1752833074349
+    },
+    "8362e07a-e657-43b7-82b4-f42e40815b30": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\设置条开启.png",
+      "time": 1752573748248.8748,
+      "removeTime": 1752833076336
+    },
+    "c92eedd4-e35c-4060-bdca-9bcbfd09347d": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\设置 圆点.png",
+      "time": 1752573748004.157,
+      "removeTime": 1752834103810
     }
   }
 }

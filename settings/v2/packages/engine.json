@@ -21,10 +21,10 @@
         "_value": false
       },
       "3d": {
-        "_value": false
+        "_value": true
       },
       "meshopt": {
-        "_value": false
+        "_value": true
       },
       "2d": {
         "_value": true
@@ -73,7 +73,7 @@
         "_value": false
       },
       "physics-2d": {
-        "_value": false,
+        "_value": true,
         "_option": "physics-2d-box2d",
         "_flags": {
           "physics-2d-box2d-wasm": {
@@ -182,6 +182,7 @@
     },
     "includeModules": [
       "2d",
+      "3d",
       "animation",
       "audio",
       "base",
@@ -189,7 +190,9 @@
       "dragon-bones",
       "gfx-webgl",
       "intersection-2d",
+      "meshopt",
       "particle-2d",
+      "physics-2d-box2d",
       "profiler",
       "spine",
       "tween",

@@ -12,6 +12,12 @@ import { GameComponent } from "../../../../extensions/oops-plugin-framework/asse
 import { instantiate } from "cc";
 import Logic_Game from "../logic/Logic_game";
 import LevelBase from "./LevelBase";
+import { PhysicsSystem2D } from "cc";
+import { EPhysics2DDrawFlags } from "cc";
+import { ElimLocColor } from "../../common/GameConfig";
+import { IEffectParams } from "db://oops-framework/libs/animator-effect/EffectSingleCase";
+import { Item_ShowBall } from "../item/Item_ShowBall";
+import { UIID } from "../common/config/GameUIConfig";
 
 const { ccclass, property, inspector } = _decorator;
 
@@ -20,25 +26,36 @@ export default class UI_Game extends GameComponent {
     @property(Node)
     levelNode: Node = new Node();
     @property(Node)
-    elimNode: Node = new Node();;
+    elimNode: Node = new Node();
     @property(Item_ElimLoc)
     commonNode: Item_ElimLoc = new Item_ElimLoc();
     @property(Prefab)
     prefabElim: Prefab = new Prefab();
     @property(Prefab)
     prefabSprite: Prefab = new Prefab();
+    //创建小球根节点
+    @property(Node)
+    dropRoot: Node = null!;
 
     protected onLoad(): void {
         this.addEvent();
+        PhysicsSystem2D.instance.enable = true;
+        PhysicsSystem2D.instance.debugDrawFlags = EPhysics2DDrawFlags.Aabb |
+            EPhysics2DDrawFlags.Pair |
+            EPhysics2DDrawFlags.CenterOfMass |
+            EPhysics2DDrawFlags.Joint |
+            EPhysics2DDrawFlags.Shape;
     }
 
     private addEvent() {
         oops.message.on(EventName.GAME_BUBBLE_BOOM, this.onHandler, this);
+        oops.message.on(EventName.GAME_BUBBLE_REMOVE, this.onHandler, this);
     }
 
     protected start(): void {
         oops.pool.preload(30, PoolType.Item_ElimLoc, 'game');
         oops.pool.preload(30, PoolType.Item_Sprite, 'game');
+        oops.pool.preload(30, PoolType.Item_ShowBall, 'game');
         this.createPrefabNodeAsync(`level/level${1}`, 'game').then((node) => {
             this.levelNode.addChild(node);
         });
@@ -56,6 +73,11 @@ export default class UI_Game extends GameComponent {
             case EventName.GAME_BUBBLE_BOOM:
                 this.onGetBubbleBoom(arg);
                 break;
+            case EventName.GAME_BUBBLE_REMOVE:
+                this.onGetBubbleRemove(arg);
+                break;
+            default:
+                break;
         }
     }
 
@@ -63,6 +85,7 @@ export default class UI_Game extends GameComponent {
         let roots = this.elimNode.getComponentsInChildren(Item_ElimLoc);
         let bubbleRoot = bubble.getBubbleRoot();
         let sprites = bubbleRoot.getComponentsInChildren(Item_Sprite);
+        let commmonSrc = this.commonNode.getComponent(Item_ElimLoc);
         let call: Function = () => {
             bubble.remove()
             this.afterMove();
@@ -70,14 +93,24 @@ export default class UI_Game extends GameComponent {
         for (let i = 0; i < sprites.length; i++) {
             let sp = sprites[i];
             let el = roots.find(elim => elim.checkCanMove(sp));
+            let cmCanMove = commmonSrc?.checkCanMove(sp);
             let callback: Function = i == sprites.length - 1 ? call : () => { };
             if (el) {
                 this.move(el, sp, callback);
             }
-            else {
+            else if (cmCanMove) {
                 this.move(this.commonNode, sp, callback);
             }
+            else {
+                //游戏结束了
+                this.GameOver(false);
+                break;
+            }
         }
+    }
+
+    private GameOver(isWin: boolean) {
+        oops.gui.open(UIID.UI_Result, { isWin: isWin });
     }
 
 
@@ -122,12 +155,20 @@ export default class UI_Game extends GameComponent {
             let next = cmp.updateLayerIndex(layer);
             if (999 === next) {
                 //游戏结束
+                this.GameOver(true);
             } else {
                 Logic_Game.setCurLayerIndex(next);
                 oops.message.dispatchEvent(EventName.GAME_LAYER_UP, next);
             }
         };
 
+    }
+
+    //泡泡移除
+    private onGetBubbleRemove(color: ElimLocColor) {
+        let ball = oops.pool.show(PoolType.Item_ShowBall, this.dropRoot, { bundleName: 'game' });
+        let src = ball.getComponent(Item_ShowBall);
+        src?.init(color);
     }
 
 }

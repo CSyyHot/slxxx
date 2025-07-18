@@ -724,7 +724,7 @@
       ]
     },
     "cce:/internal/x/prerequisite-imports": {
-      "mTimestamp": 61616928.4272,
+      "mTimestamp": 261717892.9382,
       "chunkId": "6d8fd2b0177941b032ddc0733af48a561fb60657",
       "imports": [
         {
@@ -882,7 +882,7 @@
           }
         },
         {
-          "value": "file:///D:/WorkSpace/slxxx/assets/script/game/account/Account.ts",
+          "value": "file:///D:/WorkSpace/slxxx/assets/script/commonscript/UI_Setting.ts",
           "resolved": "__unresolved_11",
           "loc": {
             "start": {
@@ -891,395 +891,395 @@
             },
             "end": {
               "line": 5,
-              "column": 1425
+              "column": 1428
+            }
+          }
+        },
+        {
+          "value": "file:///D:/WorkSpace/slxxx/assets/script/game/account/Account.ts",
+          "resolved": "__unresolved_12",
+          "loc": {
+            "start": {
+              "line": 5,
+              "column": 1444
+            },
+            "end": {
+              "line": 5,
+              "column": 1510
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/account/bll/AccountNetData.ts",
-          "resolved": "__unresolved_12",
+          "resolved": "__unresolved_13",
           "loc": {
             "start": {
               "line": 5,
-              "column": 1441
+              "column": 1526
             },
             "end": {
               "line": 5,
-              "column": 1518
+              "column": 1603
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/account/model/AccountModelComp.ts",
-          "resolved": "__unresolved_13",
+          "resolved": "__unresolved_14",
           "loc": {
             "start": {
               "line": 5,
-              "column": 1534
+              "column": 1619
             },
             "end": {
               "line": 5,
-              "column": 1615
+              "column": 1700
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/common/config/GameEvent.ts",
-          "resolved": "__unresolved_14",
+          "resolved": "__unresolved_15",
           "loc": {
             "start": {
               "line": 5,
-              "column": 1631
+              "column": 1716
             },
             "end": {
               "line": 5,
-              "column": 1705
+              "column": 1790
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/common/config/GameResPath.ts",
-          "resolved": "__unresolved_15",
+          "resolved": "__unresolved_16",
           "loc": {
             "start": {
               "line": 5,
-              "column": 1721
+              "column": 1806
             },
             "end": {
               "line": 5,
-              "column": 1797
+              "column": 1882
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/common/config/GameUIConfig.ts",
-          "resolved": "__unresolved_16",
+          "resolved": "__unresolved_17",
           "loc": {
             "start": {
               "line": 5,
-              "column": 1813
+              "column": 1898
             },
             "end": {
               "line": 5,
-              "column": 1890
+              "column": 1975
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/common/ecs/SingletonModuleComp.ts",
-          "resolved": "__unresolved_17",
+          "resolved": "__unresolved_18",
           "loc": {
             "start": {
               "line": 5,
-              "column": 1906
+              "column": 1991
             },
             "end": {
               "line": 5,
-              "column": 1987
+              "column": 2072
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/common/ecs/position/EcsPositionSystem.ts",
-          "resolved": "__unresolved_18",
+          "resolved": "__unresolved_19",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2003
+              "column": 2088
             },
             "end": {
               "line": 5,
-              "column": 2091
+              "column": 2176
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/common/ecs/position/MoveTo.ts",
-          "resolved": "__unresolved_19",
+          "resolved": "__unresolved_20",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2107
+              "column": 2192
             },
             "end": {
               "line": 5,
-              "column": 2184
+              "column": 2269
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/common/prompt/TipsManager.ts",
-          "resolved": "__unresolved_20",
+          "resolved": "__unresolved_21",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2200
+              "column": 2285
             },
             "end": {
               "line": 5,
-              "column": 2276
+              "column": 2361
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/common/table/TableLanguage.ts",
-          "resolved": "__unresolved_21",
+          "resolved": "__unresolved_22",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2292
+              "column": 2377
             },
             "end": {
               "line": 5,
-              "column": 2369
+              "column": 2454
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/common/table/TablePromptWindow.ts",
-          "resolved": "__unresolved_22",
+          "resolved": "__unresolved_23",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2385
+              "column": 2470
             },
             "end": {
               "line": 5,
-              "column": 2466
+              "column": 2551
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/common/table/TableRoleJob.ts",
-          "resolved": "__unresolved_23",
+          "resolved": "__unresolved_24",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2482
+              "column": 2567
             },
             "end": {
               "line": 5,
-              "column": 2558
+              "column": 2643
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/common/table/TableRoleLevelUp.ts",
-          "resolved": "__unresolved_24",
+          "resolved": "__unresolved_25",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2574
+              "column": 2659
             },
             "end": {
               "line": 5,
-              "column": 2654
+              "column": 2739
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/demo/Demo.ts",
-          "resolved": "__unresolved_25",
+          "resolved": "__unresolved_26",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2670
+              "column": 2755
             },
             "end": {
               "line": 5,
-              "column": 2730
+              "column": 2815
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/initialize/Initialize.ts",
-          "resolved": "__unresolved_26",
+          "resolved": "__unresolved_27",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2746
+              "column": 2831
             },
             "end": {
               "line": 5,
-              "column": 2818
+              "column": 2903
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/initialize/bll/InitRes.ts",
-          "resolved": "__unresolved_27",
+          "resolved": "__unresolved_28",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2834
+              "column": 2919
             },
             "end": {
               "line": 5,
-              "column": 2907
+              "column": 2992
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/initialize/view/Hot.ts",
-          "resolved": "__unresolved_28",
+          "resolved": "__unresolved_29",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2923
+              "column": 3008
             },
             "end": {
               "line": 5,
-              "column": 2993
+              "column": 3078
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/initialize/view/HotUpdate.ts",
-          "resolved": "__unresolved_29",
+          "resolved": "__unresolved_30",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3009
+              "column": 3094
             },
             "end": {
               "line": 5,
-              "column": 3085
+              "column": 3170
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/initialize/view/LoadingViewComp.ts",
-          "resolved": "__unresolved_30",
+          "resolved": "__unresolved_31",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3101
+              "column": 3186
             },
             "end": {
               "line": 5,
-              "column": 3183
+              "column": 3268
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/item/Item_ElimLoc.ts",
-          "resolved": "__unresolved_31",
+          "resolved": "__unresolved_32",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3199
+              "column": 3284
             },
             "end": {
               "line": 5,
-              "column": 3267
+              "column": 3352
+            }
+          }
+        },
+        {
+          "value": "file:///D:/WorkSpace/slxxx/assets/script/game/item/Item_ShowBall.ts",
+          "resolved": "__unresolved_33",
+          "loc": {
+            "start": {
+              "line": 5,
+              "column": 3368
+            },
+            "end": {
+              "line": 5,
+              "column": 3437
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/item/Item_Sprite.ts",
-          "resolved": "__unresolved_32",
+          "resolved": "__unresolved_34",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3283
+              "column": 3453
             },
             "end": {
               "line": 5,
-              "column": 3350
+              "column": 3520
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/item/Item_bubble.ts",
-          "resolved": "__unresolved_33",
+          "resolved": "__unresolved_35",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3366
+              "column": 3536
             },
             "end": {
               "line": 5,
-              "column": 3433
+              "column": 3603
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/item/NewComponent.ts",
-          "resolved": "__unresolved_34",
+          "resolved": "__unresolved_36",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3449
+              "column": 3619
             },
             "end": {
               "line": 5,
-              "column": 3517
+              "column": 3687
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/level/Level1.ts",
-          "resolved": "__unresolved_35",
+          "resolved": "__unresolved_37",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3533
+              "column": 3703
             },
             "end": {
               "line": 5,
-              "column": 3596
+              "column": 3766
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/logic/Logic_game.ts",
-          "resolved": "__unresolved_36",
+          "resolved": "__unresolved_38",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3612
+              "column": 3782
             },
             "end": {
               "line": 5,
-              "column": 3679
+              "column": 3849
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/Role.ts",
-          "resolved": "__unresolved_37",
-          "loc": {
-            "start": {
-              "line": 5,
-              "column": 3695
-            },
-            "end": {
-              "line": 5,
-              "column": 3755
-            }
-          }
-        },
-        {
-          "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/RoleEvent.ts",
-          "resolved": "__unresolved_38",
-          "loc": {
-            "start": {
-              "line": 5,
-              "column": 3771
-            },
-            "end": {
-              "line": 5,
-              "column": 3836
-            }
-          }
-        },
-        {
-          "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/bll/RoleChangeJob.ts",
           "resolved": "__unresolved_39",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3852
+              "column": 3865
             },
             "end": {
               "line": 5,
@@ -1288,7 +1288,7 @@
           }
         },
         {
-          "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/bll/RoleUpgrade.ts",
+          "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/RoleEvent.ts",
           "resolved": "__unresolved_40",
           "loc": {
             "start": {
@@ -1297,1235 +1297,1249 @@
             },
             "end": {
               "line": 5,
-              "column": 4012
+              "column": 4006
+            }
+          }
+        },
+        {
+          "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/bll/RoleChangeJob.ts",
+          "resolved": "__unresolved_41",
+          "loc": {
+            "start": {
+              "line": 5,
+              "column": 4022
+            },
+            "end": {
+              "line": 5,
+              "column": 4095
+            }
+          }
+        },
+        {
+          "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/bll/RoleUpgrade.ts",
+          "resolved": "__unresolved_42",
+          "loc": {
+            "start": {
+              "line": 5,
+              "column": 4111
+            },
+            "end": {
+              "line": 5,
+              "column": 4182
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/model/RoleEnum.ts",
-          "resolved": "__unresolved_41",
+          "resolved": "__unresolved_43",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4028
+              "column": 4198
             },
             "end": {
               "line": 5,
-              "column": 4098
+              "column": 4268
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/model/RoleModelBaseComp.ts",
-          "resolved": "__unresolved_42",
+          "resolved": "__unresolved_44",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4114
+              "column": 4284
             },
             "end": {
               "line": 5,
-              "column": 4193
+              "column": 4363
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/model/RoleModelComp.ts",
-          "resolved": "__unresolved_43",
+          "resolved": "__unresolved_45",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4209
+              "column": 4379
             },
             "end": {
               "line": 5,
-              "column": 4284
+              "column": 4454
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/model/RoleModelJobComp.ts",
-          "resolved": "__unresolved_44",
+          "resolved": "__unresolved_46",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4300
+              "column": 4470
             },
             "end": {
               "line": 5,
-              "column": 4378
+              "column": 4548
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/model/RoleModelLevelComp.ts",
-          "resolved": "__unresolved_45",
+          "resolved": "__unresolved_47",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4394
+              "column": 4564
             },
             "end": {
               "line": 5,
-              "column": 4474
+              "column": 4644
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/model/attribute/RoleNumeric.ts",
-          "resolved": "__unresolved_46",
+          "resolved": "__unresolved_48",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4490
+              "column": 4660
             },
             "end": {
               "line": 5,
-              "column": 4573
+              "column": 4743
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/model/attribute/RoleNumericMap.ts",
-          "resolved": "__unresolved_47",
+          "resolved": "__unresolved_49",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4589
+              "column": 4759
             },
             "end": {
               "line": 5,
-              "column": 4675
+              "column": 4845
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/view/RoleViewAnimator.ts",
-          "resolved": "__unresolved_48",
+          "resolved": "__unresolved_50",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4691
+              "column": 4861
             },
             "end": {
               "line": 5,
-              "column": 4768
+              "column": 4938
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/view/RoleViewComp.ts",
-          "resolved": "__unresolved_49",
+          "resolved": "__unresolved_51",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4784
+              "column": 4954
             },
             "end": {
               "line": 5,
-              "column": 4857
+              "column": 5027
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/view/RoleViewController.ts",
-          "resolved": "__unresolved_50",
+          "resolved": "__unresolved_52",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4873
+              "column": 5043
             },
             "end": {
               "line": 5,
-              "column": 4952
+              "column": 5122
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/view/RoleViewInfoComp.ts",
-          "resolved": "__unresolved_51",
+          "resolved": "__unresolved_53",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4968
+              "column": 5138
             },
             "end": {
               "line": 5,
-              "column": 5045
+              "column": 5215
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/view/RoleViewLoader.ts",
-          "resolved": "__unresolved_52",
+          "resolved": "__unresolved_54",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5061
+              "column": 5231
             },
             "end": {
               "line": 5,
-              "column": 5136
+              "column": 5306
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/view/animator/AnimationEventHandler.ts",
-          "resolved": "__unresolved_53",
+          "resolved": "__unresolved_55",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5152
+              "column": 5322
             },
             "end": {
               "line": 5,
-              "column": 5243
+              "column": 5413
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/view/animator/RoleStateAttack.ts",
-          "resolved": "__unresolved_54",
+          "resolved": "__unresolved_56",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5259
+              "column": 5429
             },
             "end": {
               "line": 5,
-              "column": 5344
+              "column": 5514
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/view/animator/RoleStateDead.ts",
-          "resolved": "__unresolved_55",
+          "resolved": "__unresolved_57",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5360
+              "column": 5530
             },
             "end": {
               "line": 5,
-              "column": 5443
+              "column": 5613
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/role/view/animator/RoleStateHit.ts",
-          "resolved": "__unresolved_56",
+          "resolved": "__unresolved_58",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5459
+              "column": 5629
             },
             "end": {
               "line": 5,
-              "column": 5541
+              "column": 5711
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/ui/LevelBase.ts",
-          "resolved": "__unresolved_57",
+          "resolved": "__unresolved_59",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5557
+              "column": 5727
             },
             "end": {
               "line": 5,
-              "column": 5620
+              "column": 5790
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/assets/script/game/ui/UI_Game.ts",
-          "resolved": "__unresolved_58",
+          "resolved": "__unresolved_60",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5636
+              "column": 5806
             },
             "end": {
               "line": 5,
-              "column": 5697
+              "column": 5867
+            }
+          }
+        },
+        {
+          "value": "file:///D:/WorkSpace/slxxx/assets/script/game/ui/UI_Result.ts",
+          "resolved": "__unresolved_61",
+          "loc": {
+            "start": {
+              "line": 5,
+              "column": 5883
+            },
+            "end": {
+              "line": 5,
+              "column": 5946
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/Oops.ts",
-          "resolved": "__unresolved_59",
+          "resolved": "__unresolved_62",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5713
+              "column": 5962
             },
             "end": {
               "line": 5,
-              "column": 5794
+              "column": 6043
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/Root.ts",
-          "resolved": "__unresolved_60",
+          "resolved": "__unresolved_63",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5810
+              "column": 6059
             },
             "end": {
               "line": 5,
-              "column": 5891
+              "column": 6140
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/common/audio/AudioEffect.ts",
-          "resolved": "__unresolved_61",
+          "resolved": "__unresolved_64",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5907
+              "column": 6156
             },
             "end": {
               "line": 5,
-              "column": 6008
+              "column": 6257
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/common/audio/AudioEffectPool.ts",
-          "resolved": "__unresolved_62",
+          "resolved": "__unresolved_65",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6024
+              "column": 6273
             },
             "end": {
               "line": 5,
-              "column": 6129
+              "column": 6378
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/common/audio/AudioManager.ts",
-          "resolved": "__unresolved_63",
+          "resolved": "__unresolved_66",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6145
+              "column": 6394
             },
             "end": {
               "line": 5,
-              "column": 6247
+              "column": 6496
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/common/audio/AudioMusic.ts",
-          "resolved": "__unresolved_64",
+          "resolved": "__unresolved_67",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6263
+              "column": 6512
             },
             "end": {
               "line": 5,
-              "column": 6363
+              "column": 6612
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/common/event/EventDispatcher.ts",
-          "resolved": "__unresolved_65",
+          "resolved": "__unresolved_68",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6379
+              "column": 6628
             },
             "end": {
               "line": 5,
-              "column": 6484
+              "column": 6733
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/common/event/EventMessage.ts",
-          "resolved": "__unresolved_66",
+          "resolved": "__unresolved_69",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6500
+              "column": 6749
             },
             "end": {
               "line": 5,
-              "column": 6602
+              "column": 6851
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/common/event/MessageManager.ts",
-          "resolved": "__unresolved_67",
+          "resolved": "__unresolved_70",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6618
+              "column": 6867
             },
             "end": {
               "line": 5,
-              "column": 6722
+              "column": 6971
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/common/loader/ResLoader.ts",
-          "resolved": "__unresolved_68",
+          "resolved": "__unresolved_71",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6738
+              "column": 6987
             },
             "end": {
               "line": 5,
-              "column": 6838
+              "column": 7087
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/common/log/Logger.ts",
-          "resolved": "__unresolved_69",
+          "resolved": "__unresolved_72",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6854
+              "column": 7103
             },
             "end": {
               "line": 5,
-              "column": 6948
+              "column": 7197
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/common/random/RandomManager.ts",
-          "resolved": "__unresolved_70",
+          "resolved": "__unresolved_73",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6964
+              "column": 7213
             },
             "end": {
               "line": 5,
-              "column": 7068
+              "column": 7317
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/common/random/SeedRandom.ts",
-          "resolved": "__unresolved_71",
+          "resolved": "__unresolved_74",
           "loc": {
             "start": {
               "line": 5,
-              "column": 7084
+              "column": 7333
             },
             "end": {
               "line": 5,
-              "column": 7185
+              "column": 7434
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/common/storage/StorageManager.ts",
-          "resolved": "__unresolved_72",
+          "resolved": "__unresolved_75",
           "loc": {
             "start": {
               "line": 5,
-              "column": 7201
+              "column": 7450
             },
             "end": {
               "line": 5,
-              "column": 7307
+              "column": 7556
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/common/storage/StorageSecurityCrypto.ts",
-          "resolved": "__unresolved_73",
+          "resolved": "__unresolved_76",
           "loc": {
             "start": {
               "line": 5,
-              "column": 7323
+              "column": 7572
             },
             "end": {
               "line": 5,
-              "column": 7436
+              "column": 7685
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/common/storage/StorageSecuritySimple.ts",
-          "resolved": "__unresolved_74",
+          "resolved": "__unresolved_77",
           "loc": {
             "start": {
               "line": 5,
-              "column": 7452
+              "column": 7701
             },
             "end": {
               "line": 5,
-              "column": 7565
+              "column": 7814
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/common/timer/Timer.ts",
-          "resolved": "__unresolved_75",
+          "resolved": "__unresolved_78",
           "loc": {
             "start": {
               "line": 5,
-              "column": 7581
+              "column": 7830
             },
             "end": {
               "line": 5,
-              "column": 7676
+              "column": 7925
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/common/timer/TimerManager.ts",
-          "resolved": "__unresolved_76",
+          "resolved": "__unresolved_79",
           "loc": {
             "start": {
               "line": 5,
-              "column": 7692
+              "column": 7941
             },
             "end": {
               "line": 5,
-              "column": 7794
+              "column": 8043
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/game/GameManager.ts",
-          "resolved": "__unresolved_77",
+          "resolved": "__unresolved_80",
           "loc": {
             "start": {
               "line": 5,
-              "column": 7810
+              "column": 8059
             },
             "end": {
               "line": 5,
-              "column": 7903
+              "column": 8152
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/gui/GuiEnum.ts",
-          "resolved": "__unresolved_78",
+          "resolved": "__unresolved_81",
           "loc": {
             "start": {
               "line": 5,
-              "column": 7919
+              "column": 8168
             },
             "end": {
               "line": 5,
-              "column": 8007
+              "column": 8256
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/Defines.ts",
-          "resolved": "__unresolved_79",
+          "resolved": "__unresolved_82",
           "loc": {
             "start": {
               "line": 5,
-              "column": 8023
+              "column": 8272
             },
             "end": {
               "line": 5,
-              "column": 8117
+              "column": 8366
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/DelegateComponent.ts",
-          "resolved": "__unresolved_80",
+          "resolved": "__unresolved_83",
           "loc": {
             "start": {
               "line": 5,
-              "column": 8133
+              "column": 8382
             },
             "end": {
               "line": 5,
-              "column": 8237
+              "column": 8486
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerDialog.ts",
-          "resolved": "__unresolved_81",
+          "resolved": "__unresolved_84",
           "loc": {
             "start": {
               "line": 5,
-              "column": 8253
+              "column": 8502
             },
             "end": {
               "line": 5,
-              "column": 8351
+              "column": 8600
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerEnum.ts",
-          "resolved": "__unresolved_82",
+          "resolved": "__unresolved_85",
           "loc": {
             "start": {
               "line": 5,
-              "column": 8367
+              "column": 8616
             },
             "end": {
               "line": 5,
-              "column": 8463
+              "column": 8712
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerManager.ts",
-          "resolved": "__unresolved_83",
+          "resolved": "__unresolved_86",
           "loc": {
             "start": {
               "line": 5,
-              "column": 8479
+              "column": 8728
             },
             "end": {
               "line": 5,
-              "column": 8578
+              "column": 8827
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerNotify.ts",
-          "resolved": "__unresolved_84",
+          "resolved": "__unresolved_87",
           "loc": {
             "start": {
               "line": 5,
-              "column": 8594
+              "column": 8843
             },
             "end": {
               "line": 5,
-              "column": 8692
+              "column": 8941
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerPopup.ts",
-          "resolved": "__unresolved_85",
+          "resolved": "__unresolved_88",
           "loc": {
             "start": {
               "line": 5,
-              "column": 8708
+              "column": 8957
             },
             "end": {
               "line": 5,
-              "column": 8805
+              "column": 9054
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerUI.ts",
-          "resolved": "__unresolved_86",
+          "resolved": "__unresolved_89",
           "loc": {
             "start": {
               "line": 5,
-              "column": 8821
+              "column": 9070
             },
             "end": {
               "line": 5,
-              "column": 8915
+              "column": 9164
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/UIConfig.ts",
-          "resolved": "__unresolved_87",
+          "resolved": "__unresolved_90",
           "loc": {
             "start": {
               "line": 5,
-              "column": 8931
+              "column": 9180
             },
             "end": {
               "line": 5,
-              "column": 9026
+              "column": 9275
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/gui/prompt/CommonPrompt.ts",
-          "resolved": "__unresolved_88",
+          "resolved": "__unresolved_91",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9042
+              "column": 9291
             },
             "end": {
               "line": 5,
-              "column": 9142
+              "column": 9391
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/gui/prompt/LoadingIndicator.ts",
-          "resolved": "__unresolved_89",
+          "resolved": "__unresolved_92",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9158
+              "column": 9407
             },
             "end": {
               "line": 5,
-              "column": 9262
+              "column": 9511
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/gui/prompt/Notify.ts",
-          "resolved": "__unresolved_90",
+          "resolved": "__unresolved_93",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9278
+              "column": 9527
             },
             "end": {
               "line": 5,
-              "column": 9372
+              "column": 9621
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/ArrayUtil.ts",
-          "resolved": "__unresolved_91",
+          "resolved": "__unresolved_94",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9388
+              "column": 9637
             },
             "end": {
               "line": 5,
-              "column": 9480
+              "column": 9729
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/CameraUtil.ts",
-          "resolved": "__unresolved_92",
+          "resolved": "__unresolved_95",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9496
+              "column": 9745
             },
             "end": {
               "line": 5,
-              "column": 9589
+              "column": 9838
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/DeviceUtil.ts",
-          "resolved": "__unresolved_93",
+          "resolved": "__unresolved_96",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9605
+              "column": 9854
             },
             "end": {
               "line": 5,
-              "column": 9698
+              "column": 9947
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/EncryptUtil.ts",
-          "resolved": "__unresolved_94",
+          "resolved": "__unresolved_97",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9714
+              "column": 9963
             },
             "end": {
               "line": 5,
-              "column": 9808
+              "column": 10057
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/ImageUtil.ts",
-          "resolved": "__unresolved_95",
+          "resolved": "__unresolved_98",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9824
+              "column": 10073
             },
             "end": {
               "line": 5,
-              "column": 9916
+              "column": 10165
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/JsonUtil.ts",
-          "resolved": "__unresolved_96",
+          "resolved": "__unresolved_99",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9932
+              "column": 10181
             },
             "end": {
               "line": 5,
-              "column": 10023
+              "column": 10272
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/LayerUtil.ts",
-          "resolved": "__unresolved_97",
+          "resolved": "__unresolved_100",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10039
+              "column": 10288
             },
             "end": {
               "line": 5,
-              "column": 10131
+              "column": 10380
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/MathUtil.ts",
-          "resolved": "__unresolved_98",
+          "resolved": "__unresolved_101",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10147
+              "column": 10396
             },
             "end": {
               "line": 5,
-              "column": 10238
+              "column": 10487
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/ObjectUtil.ts",
-          "resolved": "__unresolved_99",
+          "resolved": "__unresolved_102",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10254
+              "column": 10503
             },
             "end": {
               "line": 5,
-              "column": 10347
+              "column": 10596
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/PhysicsUtil.ts",
-          "resolved": "__unresolved_100",
+          "resolved": "__unresolved_103",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10363
+              "column": 10612
             },
             "end": {
               "line": 5,
-              "column": 10457
+              "column": 10706
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/PlatformUtil.ts",
-          "resolved": "__unresolved_101",
+          "resolved": "__unresolved_104",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10473
+              "column": 10722
             },
             "end": {
               "line": 5,
-              "column": 10568
+              "column": 10817
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/RegexUtil.ts",
-          "resolved": "__unresolved_102",
+          "resolved": "__unresolved_105",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10584
+              "column": 10833
             },
             "end": {
               "line": 5,
-              "column": 10676
+              "column": 10925
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/RotateUtil.ts",
-          "resolved": "__unresolved_103",
+          "resolved": "__unresolved_106",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10692
+              "column": 10941
             },
             "end": {
               "line": 5,
-              "column": 10785
+              "column": 11034
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/StringUtil.ts",
-          "resolved": "__unresolved_104",
+          "resolved": "__unresolved_107",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10801
+              "column": 11050
             },
             "end": {
               "line": 5,
-              "column": 10894
+              "column": 11143
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/TimeUtils.ts",
-          "resolved": "__unresolved_105",
+          "resolved": "__unresolved_108",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10910
+              "column": 11159
             },
             "end": {
               "line": 5,
-              "column": 11002
+              "column": 11251
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/Vec3Util.ts",
-          "resolved": "__unresolved_106",
+          "resolved": "__unresolved_109",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11018
+              "column": 11267
             },
             "end": {
               "line": 5,
-              "column": 11109
+              "column": 11358
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/utils/ViewUtil.ts",
-          "resolved": "__unresolved_107",
+          "resolved": "__unresolved_110",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11125
+              "column": 11374
             },
             "end": {
               "line": 5,
-              "column": 11216
+              "column": 11465
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/2d/Ambilight.ts",
-          "resolved": "__unresolved_108",
+          "resolved": "__unresolved_111",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11232
+              "column": 11481
             },
             "end": {
               "line": 5,
-              "column": 11337
+              "column": 11586
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/2d/FlashSpine.ts",
-          "resolved": "__unresolved_109",
+          "resolved": "__unresolved_112",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11353
+              "column": 11602
             },
             "end": {
               "line": 5,
-              "column": 11459
+              "column": 11708
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/2d/FlashSprite.ts",
-          "resolved": "__unresolved_110",
+          "resolved": "__unresolved_113",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11475
+              "column": 11724
             },
             "end": {
               "line": 5,
-              "column": 11582
+              "column": 11831
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/2d/SpineFinishedRelease.ts",
-          "resolved": "__unresolved_111",
+          "resolved": "__unresolved_114",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11598
+              "column": 11847
             },
             "end": {
               "line": 5,
-              "column": 11714
+              "column": 11963
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/Effect2DFollow3D.ts",
-          "resolved": "__unresolved_112",
+          "resolved": "__unresolved_115",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11730
+              "column": 11979
             },
             "end": {
               "line": 5,
-              "column": 11839
+              "column": 12088
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/EffectDelayRelease.ts",
-          "resolved": "__unresolved_113",
+          "resolved": "__unresolved_116",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11855
+              "column": 12104
             },
             "end": {
               "line": 5,
-              "column": 11966
+              "column": 12215
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/EffectEvent.ts",
-          "resolved": "__unresolved_114",
+          "resolved": "__unresolved_117",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11982
+              "column": 12231
             },
             "end": {
               "line": 5,
-              "column": 12086
+              "column": 12335
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/EffectFinishedRelease.ts",
-          "resolved": "__unresolved_115",
+          "resolved": "__unresolved_118",
           "loc": {
             "start": {
               "line": 5,
-              "column": 12102
+              "column": 12351
             },
             "end": {
               "line": 5,
-              "column": 12216
+              "column": 12465
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/EffectSingleCase.ts",
-          "resolved": "__unresolved_116",
+          "resolved": "__unresolved_119",
           "loc": {
             "start": {
               "line": 5,
-              "column": 12232
+              "column": 12481
             },
             "end": {
               "line": 5,
-              "column": 12341
+              "column": 12590
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator-move/MoveRigidBody.ts",
-          "resolved": "__unresolved_117",
+          "resolved": "__unresolved_120",
           "loc": {
             "start": {
               "line": 5,
-              "column": 12357
+              "column": 12606
             },
             "end": {
               "line": 5,
-              "column": 12461
+              "column": 12710
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator-move/MoveTo.ts",
-          "resolved": "__unresolved_118",
+          "resolved": "__unresolved_121",
           "loc": {
             "start": {
               "line": 5,
-              "column": 12477
+              "column": 12726
             },
             "end": {
               "line": 5,
-              "column": 12574
+              "column": 12823
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator-move/MoveTranslate.ts",
-          "resolved": "__unresolved_119",
+          "resolved": "__unresolved_122",
           "loc": {
             "start": {
               "line": 5,
-              "column": 12590
+              "column": 12839
             },
             "end": {
               "line": 5,
-              "column": 12694
+              "column": 12943
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorAnimation.ts",
-          "resolved": "__unresolved_120",
+          "resolved": "__unresolved_123",
           "loc": {
             "start": {
               "line": 5,
-              "column": 12710
+              "column": 12959
             },
             "end": {
               "line": 5,
-              "column": 12813
+              "column": 13062
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorCustomization.ts",
-          "resolved": "__unresolved_121",
+          "resolved": "__unresolved_124",
           "loc": {
             "start": {
               "line": 5,
-              "column": 12829
+              "column": 13078
             },
             "end": {
               "line": 5,
-              "column": 12936
+              "column": 13185
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorDragonBones.ts",
-          "resolved": "__unresolved_122",
+          "resolved": "__unresolved_125",
           "loc": {
             "start": {
               "line": 5,
-              "column": 12952
+              "column": 13201
             },
             "end": {
               "line": 5,
-              "column": 13057
+              "column": 13306
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorSkeletal.ts",
-          "resolved": "__unresolved_123",
+          "resolved": "__unresolved_126",
           "loc": {
             "start": {
               "line": 5,
-              "column": 13073
+              "column": 13322
             },
             "end": {
               "line": 5,
-              "column": 13175
+              "column": 13424
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorSpine.ts",
-          "resolved": "__unresolved_124",
+          "resolved": "__unresolved_127",
           "loc": {
             "start": {
               "line": 5,
-              "column": 13191
+              "column": 13440
             },
             "end": {
               "line": 5,
-              "column": 13290
+              "column": 13539
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorSpineSecondary.ts",
-          "resolved": "__unresolved_125",
+          "resolved": "__unresolved_128",
           "loc": {
             "start": {
               "line": 5,
-              "column": 13306
+              "column": 13555
             },
             "end": {
               "line": 5,
-              "column": 13414
+              "column": 13663
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorBase.ts",
-          "resolved": "__unresolved_126",
+          "resolved": "__unresolved_129",
           "loc": {
             "start": {
               "line": 5,
-              "column": 13430
-            },
-            "end": {
-              "line": 5,
-              "column": 13533
-            }
-          }
-        },
-        {
-          "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorCondition.ts",
-          "resolved": "__unresolved_127",
-          "loc": {
-            "start": {
-              "line": 5,
-              "column": 13549
-            },
-            "end": {
-              "line": 5,
-              "column": 13657
-            }
-          }
-        },
-        {
-          "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorController.ts",
-          "resolved": "__unresolved_128",
-          "loc": {
-            "start": {
-              "line": 5,
-              "column": 13673
+              "column": 13679
             },
             "end": {
               "line": 5,
@@ -2534,8 +2548,8 @@
           }
         },
         {
-          "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorParams.ts",
-          "resolved": "__unresolved_129",
+          "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorCondition.ts",
+          "resolved": "__unresolved_130",
           "loc": {
             "start": {
               "line": 5,
@@ -2543,1099 +2557,1127 @@
             },
             "end": {
               "line": 5,
-              "column": 13903
+              "column": 13906
+            }
+          }
+        },
+        {
+          "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorController.ts",
+          "resolved": "__unresolved_131",
+          "loc": {
+            "start": {
+              "line": 5,
+              "column": 13922
+            },
+            "end": {
+              "line": 5,
+              "column": 14031
+            }
+          }
+        },
+        {
+          "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorParams.ts",
+          "resolved": "__unresolved_132",
+          "loc": {
+            "start": {
+              "line": 5,
+              "column": 14047
+            },
+            "end": {
+              "line": 5,
+              "column": 14152
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorState.ts",
-          "resolved": "__unresolved_130",
+          "resolved": "__unresolved_133",
           "loc": {
             "start": {
               "line": 5,
-              "column": 13919
+              "column": 14168
             },
             "end": {
               "line": 5,
-              "column": 14023
+              "column": 14272
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorStateLogic.ts",
-          "resolved": "__unresolved_131",
+          "resolved": "__unresolved_134",
           "loc": {
             "start": {
               "line": 5,
-              "column": 14039
+              "column": 14288
             },
             "end": {
               "line": 5,
-              "column": 14148
+              "column": 14397
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorTransition.ts",
-          "resolved": "__unresolved_132",
+          "resolved": "__unresolved_135",
           "loc": {
             "start": {
               "line": 5,
-              "column": 14164
+              "column": 14413
             },
             "end": {
               "line": 5,
-              "column": 14273
+              "column": 14522
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/BTreeNode.ts",
-          "resolved": "__unresolved_133",
+          "resolved": "__unresolved_136",
           "loc": {
             "start": {
               "line": 5,
-              "column": 14289
+              "column": 14538
             },
             "end": {
               "line": 5,
-              "column": 14389
+              "column": 14638
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/BehaviorTree.ts",
-          "resolved": "__unresolved_134",
+          "resolved": "__unresolved_137",
           "loc": {
             "start": {
               "line": 5,
-              "column": 14405
+              "column": 14654
             },
             "end": {
               "line": 5,
-              "column": 14508
+              "column": 14757
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/BranchNode.ts",
-          "resolved": "__unresolved_135",
+          "resolved": "__unresolved_138",
           "loc": {
             "start": {
               "line": 5,
-              "column": 14524
+              "column": 14773
             },
             "end": {
               "line": 5,
-              "column": 14625
+              "column": 14874
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/Decorator.ts",
-          "resolved": "__unresolved_136",
+          "resolved": "__unresolved_139",
           "loc": {
             "start": {
               "line": 5,
-              "column": 14641
+              "column": 14890
             },
             "end": {
               "line": 5,
-              "column": 14741
+              "column": 14990
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/IControl.ts",
-          "resolved": "__unresolved_137",
+          "resolved": "__unresolved_140",
           "loc": {
             "start": {
               "line": 5,
-              "column": 14757
+              "column": 15006
             },
             "end": {
               "line": 5,
-              "column": 14856
+              "column": 15105
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/Priority.ts",
-          "resolved": "__unresolved_138",
+          "resolved": "__unresolved_141",
           "loc": {
             "start": {
               "line": 5,
-              "column": 14872
+              "column": 15121
             },
             "end": {
               "line": 5,
-              "column": 14971
+              "column": 15220
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/Selector.ts",
-          "resolved": "__unresolved_139",
+          "resolved": "__unresolved_142",
           "loc": {
             "start": {
               "line": 5,
-              "column": 14987
+              "column": 15236
             },
             "end": {
               "line": 5,
-              "column": 15086
+              "column": 15335
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/Sequence.ts",
-          "resolved": "__unresolved_140",
+          "resolved": "__unresolved_143",
           "loc": {
             "start": {
               "line": 5,
-              "column": 15102
+              "column": 15351
             },
             "end": {
               "line": 5,
-              "column": 15201
+              "column": 15450
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/Task.ts",
-          "resolved": "__unresolved_141",
+          "resolved": "__unresolved_144",
           "loc": {
             "start": {
               "line": 5,
-              "column": 15217
+              "column": 15466
             },
             "end": {
               "line": 5,
-              "column": 15312
+              "column": 15561
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/index.ts",
-          "resolved": "__unresolved_142",
+          "resolved": "__unresolved_145",
           "loc": {
             "start": {
               "line": 5,
-              "column": 15328
+              "column": 15577
             },
             "end": {
               "line": 5,
-              "column": 15424
+              "column": 15673
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/camera/FreeFlightCamera.ts",
-          "resolved": "__unresolved_143",
+          "resolved": "__unresolved_146",
           "loc": {
             "start": {
               "line": 5,
-              "column": 15440
+              "column": 15689
             },
             "end": {
               "line": 5,
-              "column": 15540
+              "column": 15789
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/camera/OrbitCamera.ts",
-          "resolved": "__unresolved_144",
+          "resolved": "__unresolved_147",
           "loc": {
             "start": {
               "line": 5,
-              "column": 15556
+              "column": 15805
             },
             "end": {
               "line": 5,
-              "column": 15651
+              "column": 15900
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/collection/AsyncQueue.ts",
-          "resolved": "__unresolved_145",
+          "resolved": "__unresolved_148",
           "loc": {
             "start": {
               "line": 5,
-              "column": 15667
+              "column": 15916
             },
             "end": {
               "line": 5,
-              "column": 15765
+              "column": 16014
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/collection/Collection.ts",
-          "resolved": "__unresolved_146",
+          "resolved": "__unresolved_149",
           "loc": {
             "start": {
               "line": 5,
-              "column": 15781
+              "column": 16030
             },
             "end": {
               "line": 5,
-              "column": 15879
+              "column": 16128
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/collection/List.ts",
-          "resolved": "__unresolved_147",
+          "resolved": "__unresolved_150",
           "loc": {
             "start": {
               "line": 5,
-              "column": 15895
+              "column": 16144
             },
             "end": {
               "line": 5,
-              "column": 15987
+              "column": 16236
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECS.ts",
-          "resolved": "__unresolved_148",
+          "resolved": "__unresolved_151",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16003
+              "column": 16252
             },
             "end": {
               "line": 5,
-              "column": 16087
+              "column": 16336
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSComp.ts",
-          "resolved": "__unresolved_149",
+          "resolved": "__unresolved_152",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16103
+              "column": 16352
             },
             "end": {
               "line": 5,
-              "column": 16191
+              "column": 16440
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSEntity.ts",
-          "resolved": "__unresolved_150",
+          "resolved": "__unresolved_153",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16207
+              "column": 16456
             },
             "end": {
               "line": 5,
-              "column": 16297
+              "column": 16546
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSGroup.ts",
-          "resolved": "__unresolved_151",
+          "resolved": "__unresolved_154",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16313
+              "column": 16562
             },
             "end": {
               "line": 5,
-              "column": 16402
+              "column": 16651
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSMask.ts",
-          "resolved": "__unresolved_152",
+          "resolved": "__unresolved_155",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16418
+              "column": 16667
             },
             "end": {
               "line": 5,
-              "column": 16506
+              "column": 16755
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSMatcher.ts",
-          "resolved": "__unresolved_153",
+          "resolved": "__unresolved_156",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16522
+              "column": 16771
             },
             "end": {
               "line": 5,
-              "column": 16613
+              "column": 16862
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSModel.ts",
-          "resolved": "__unresolved_154",
+          "resolved": "__unresolved_157",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16629
+              "column": 16878
             },
             "end": {
               "line": 5,
-              "column": 16718
+              "column": 16967
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSSystem.ts",
-          "resolved": "__unresolved_155",
+          "resolved": "__unresolved_158",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16734
+              "column": 16983
             },
             "end": {
               "line": 5,
-              "column": 16824
+              "column": 17073
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/extension/ArrayExt.ts",
-          "resolved": "__unresolved_156",
+          "resolved": "__unresolved_159",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16840
+              "column": 17089
             },
             "end": {
               "line": 5,
-              "column": 16935
+              "column": 17184
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/extension/DateExt.ts",
-          "resolved": "__unresolved_157",
+          "resolved": "__unresolved_160",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16951
+              "column": 17200
             },
             "end": {
               "line": 5,
-              "column": 17045
+              "column": 17294
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/extension/DirectorExt.ts",
-          "resolved": "__unresolved_158",
+          "resolved": "__unresolved_161",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17061
+              "column": 17310
             },
             "end": {
               "line": 5,
-              "column": 17159
+              "column": 17408
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/extension/NodeDragExt.ts",
-          "resolved": "__unresolved_159",
+          "resolved": "__unresolved_162",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17175
+              "column": 17424
             },
             "end": {
               "line": 5,
-              "column": 17273
+              "column": 17522
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/extension/NodeExt.ts",
-          "resolved": "__unresolved_160",
+          "resolved": "__unresolved_163",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17289
+              "column": 17538
             },
             "end": {
               "line": 5,
-              "column": 17383
+              "column": 17632
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/gui/button/ButtonEffect.ts",
-          "resolved": "__unresolved_161",
+          "resolved": "__unresolved_164",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17399
+              "column": 17648
             },
             "end": {
               "line": 5,
-              "column": 17499
+              "column": 17748
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/gui/button/ButtonSimple.ts",
-          "resolved": "__unresolved_162",
+          "resolved": "__unresolved_165",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17515
+              "column": 17764
             },
             "end": {
               "line": 5,
-              "column": 17615
+              "column": 17864
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/gui/button/ButtonTouchLong.ts",
-          "resolved": "__unresolved_163",
+          "resolved": "__unresolved_166",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17631
+              "column": 17880
             },
             "end": {
               "line": 5,
-              "column": 17734
+              "column": 17983
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/gui/button/UIButton.ts",
-          "resolved": "__unresolved_164",
+          "resolved": "__unresolved_167",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17750
+              "column": 17999
             },
             "end": {
               "line": 5,
-              "column": 17846
+              "column": 18095
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/gui/label/LabelChange.ts",
-          "resolved": "__unresolved_165",
+          "resolved": "__unresolved_168",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17862
+              "column": 18111
             },
             "end": {
               "line": 5,
-              "column": 17960
+              "column": 18209
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/gui/label/LabelNumber.ts",
-          "resolved": "__unresolved_166",
+          "resolved": "__unresolved_169",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17976
+              "column": 18225
             },
             "end": {
               "line": 5,
-              "column": 18074
+              "column": 18323
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/gui/label/LabelTime.ts",
-          "resolved": "__unresolved_167",
+          "resolved": "__unresolved_170",
           "loc": {
             "start": {
               "line": 5,
-              "column": 18090
+              "column": 18339
             },
             "end": {
               "line": 5,
-              "column": 18186
+              "column": 18435
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/Language.ts",
-          "resolved": "__unresolved_168",
+          "resolved": "__unresolved_171",
           "loc": {
             "start": {
               "line": 5,
-              "column": 18202
+              "column": 18451
             },
             "end": {
               "line": 5,
-              "column": 18300
+              "column": 18549
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/LanguageData.ts",
-          "resolved": "__unresolved_169",
+          "resolved": "__unresolved_172",
           "loc": {
             "start": {
               "line": 5,
-              "column": 18316
+              "column": 18565
             },
             "end": {
               "line": 5,
-              "column": 18418
+              "column": 18667
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/LanguageLabel.ts",
-          "resolved": "__unresolved_170",
+          "resolved": "__unresolved_173",
           "loc": {
             "start": {
               "line": 5,
-              "column": 18434
+              "column": 18683
             },
             "end": {
               "line": 5,
-              "column": 18537
+              "column": 18786
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/LanguagePack.ts",
-          "resolved": "__unresolved_171",
+          "resolved": "__unresolved_174",
           "loc": {
             "start": {
               "line": 5,
-              "column": 18553
+              "column": 18802
             },
             "end": {
               "line": 5,
-              "column": 18655
+              "column": 18904
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/LanguageSpine.ts",
-          "resolved": "__unresolved_172",
+          "resolved": "__unresolved_175",
           "loc": {
             "start": {
               "line": 5,
-              "column": 18671
+              "column": 18920
             },
             "end": {
               "line": 5,
-              "column": 18774
+              "column": 19023
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/LanguageSprite.ts",
-          "resolved": "__unresolved_173",
+          "resolved": "__unresolved_176",
           "loc": {
             "start": {
               "line": 5,
-              "column": 18790
+              "column": 19039
             },
             "end": {
               "line": 5,
-              "column": 18894
+              "column": 19143
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/JsonOb.ts",
-          "resolved": "__unresolved_174",
+          "resolved": "__unresolved_177",
           "loc": {
             "start": {
               "line": 5,
-              "column": 18910
+              "column": 19159
             },
             "end": {
               "line": 5,
-              "column": 19004
+              "column": 19253
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/StringFormat.ts",
-          "resolved": "__unresolved_175",
+          "resolved": "__unresolved_178",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19020
+              "column": 19269
             },
             "end": {
               "line": 5,
-              "column": 19120
+              "column": 19369
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMBase.ts",
-          "resolved": "__unresolved_176",
+          "resolved": "__unresolved_179",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19136
+              "column": 19385
             },
             "end": {
               "line": 5,
-              "column": 19230
+              "column": 19479
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMCompsEdit.ts",
-          "resolved": "__unresolved_177",
+          "resolved": "__unresolved_180",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19246
+              "column": 19495
             },
             "end": {
               "line": 5,
-              "column": 19345
+              "column": 19594
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMCustom.ts",
-          "resolved": "__unresolved_178",
+          "resolved": "__unresolved_181",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19361
+              "column": 19610
             },
             "end": {
               "line": 5,
-              "column": 19457
+              "column": 19706
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMEnv.ts",
-          "resolved": "__unresolved_179",
+          "resolved": "__unresolved_182",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19473
+              "column": 19722
             },
             "end": {
               "line": 5,
-              "column": 19566
+              "column": 19815
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMEvent.ts",
-          "resolved": "__unresolved_180",
+          "resolved": "__unresolved_183",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19582
+              "column": 19831
             },
             "end": {
               "line": 5,
-              "column": 19677
+              "column": 19926
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMLabel.ts",
-          "resolved": "__unresolved_181",
+          "resolved": "__unresolved_184",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19693
+              "column": 19942
             },
             "end": {
               "line": 5,
-              "column": 19788
+              "column": 20037
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMModify.ts",
-          "resolved": "__unresolved_182",
+          "resolved": "__unresolved_185",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19804
+              "column": 20053
             },
             "end": {
               "line": 5,
-              "column": 19900
+              "column": 20149
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMParent.ts",
-          "resolved": "__unresolved_183",
+          "resolved": "__unresolved_186",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19916
+              "column": 20165
             },
             "end": {
               "line": 5,
-              "column": 20012
+              "column": 20261
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMProgress.ts",
-          "resolved": "__unresolved_184",
+          "resolved": "__unresolved_187",
           "loc": {
             "start": {
               "line": 5,
-              "column": 20028
+              "column": 20277
             },
             "end": {
               "line": 5,
-              "column": 20126
+              "column": 20375
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMState.ts",
-          "resolved": "__unresolved_185",
+          "resolved": "__unresolved_188",
           "loc": {
             "start": {
               "line": 5,
-              "column": 20142
+              "column": 20391
             },
             "end": {
               "line": 5,
-              "column": 20237
+              "column": 20486
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/ViewModel.ts",
-          "resolved": "__unresolved_186",
+          "resolved": "__unresolved_189",
           "loc": {
             "start": {
               "line": 5,
-              "column": 20253
+              "column": 20502
             },
             "end": {
               "line": 5,
-              "column": 20350
+              "column": 20599
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/ui/BhvButtonGroup.ts",
-          "resolved": "__unresolved_187",
+          "resolved": "__unresolved_190",
           "loc": {
             "start": {
               "line": 5,
-              "column": 20366
+              "column": 20615
             },
             "end": {
               "line": 5,
-              "column": 20471
+              "column": 20720
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/ui/BhvFrameIndex.ts",
-          "resolved": "__unresolved_188",
+          "resolved": "__unresolved_191",
           "loc": {
             "start": {
               "line": 5,
-              "column": 20487
+              "column": 20736
             },
             "end": {
               "line": 5,
-              "column": 20591
+              "column": 20840
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/ui/BhvRollNumber.ts",
-          "resolved": "__unresolved_189",
+          "resolved": "__unresolved_192",
           "loc": {
             "start": {
               "line": 5,
-              "column": 20607
+              "column": 20856
             },
             "end": {
               "line": 5,
-              "column": 20711
+              "column": 20960
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/ui/BhvSwitchPage.ts",
-          "resolved": "__unresolved_190",
+          "resolved": "__unresolved_193",
           "loc": {
             "start": {
               "line": 5,
-              "column": 20727
+              "column": 20976
             },
             "end": {
               "line": 5,
-              "column": 20831
+              "column": 21080
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/network/HttpRequest.ts",
-          "resolved": "__unresolved_191",
+          "resolved": "__unresolved_194",
           "loc": {
             "start": {
               "line": 5,
-              "column": 20847
+              "column": 21096
             },
             "end": {
               "line": 5,
-              "column": 20943
+              "column": 21192
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/network/NetInterface.ts",
-          "resolved": "__unresolved_192",
+          "resolved": "__unresolved_195",
           "loc": {
             "start": {
               "line": 5,
-              "column": 20959
+              "column": 21208
             },
             "end": {
               "line": 5,
-              "column": 21056
+              "column": 21305
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/network/NetManager.ts",
-          "resolved": "__unresolved_193",
+          "resolved": "__unresolved_196",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21072
+              "column": 21321
             },
             "end": {
               "line": 5,
-              "column": 21167
+              "column": 21416
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/network/NetNode.ts",
-          "resolved": "__unresolved_194",
+          "resolved": "__unresolved_197",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21183
+              "column": 21432
             },
             "end": {
               "line": 5,
-              "column": 21275
+              "column": 21524
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/network/NetProtocolPako.ts",
-          "resolved": "__unresolved_195",
+          "resolved": "__unresolved_198",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21291
+              "column": 21540
             },
             "end": {
               "line": 5,
-              "column": 21391
+              "column": 21640
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/network/WebSock.ts",
-          "resolved": "__unresolved_196",
+          "resolved": "__unresolved_199",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21407
+              "column": 21656
             },
             "end": {
               "line": 5,
-              "column": 21499
+              "column": 21748
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/render-texture/RtToModel.ts",
-          "resolved": "__unresolved_197",
+          "resolved": "__unresolved_200",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21515
+              "column": 21764
             },
             "end": {
               "line": 5,
-              "column": 21616
+              "column": 21865
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/libs/render-texture/RtToSprite.ts",
-          "resolved": "__unresolved_198",
+          "resolved": "__unresolved_201",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21632
+              "column": 21881
             },
             "end": {
               "line": 5,
-              "column": 21734
+              "column": 21983
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/module/common/CCComp.ts",
-          "resolved": "__unresolved_199",
+          "resolved": "__unresolved_202",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21750
+              "column": 21999
             },
             "end": {
               "line": 5,
-              "column": 21842
+              "column": 22091
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/module/common/CCVMParentComp.ts",
-          "resolved": "__unresolved_200",
+          "resolved": "__unresolved_203",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21858
+              "column": 22107
             },
             "end": {
               "line": 5,
-              "column": 21958
+              "column": 22207
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/module/common/GameCollision.ts",
-          "resolved": "__unresolved_201",
+          "resolved": "__unresolved_204",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21974
+              "column": 22223
             },
             "end": {
               "line": 5,
-              "column": 22073
+              "column": 22322
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/module/common/GameComponent.ts",
-          "resolved": "__unresolved_202",
+          "resolved": "__unresolved_205",
           "loc": {
             "start": {
               "line": 5,
-              "column": 22089
+              "column": 22338
             },
             "end": {
               "line": 5,
-              "column": 22188
+              "column": 22437
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/module/common/ModuleUtil.ts",
-          "resolved": "__unresolved_203",
+          "resolved": "__unresolved_206",
           "loc": {
             "start": {
               "line": 5,
-              "column": 22204
+              "column": 22453
             },
             "end": {
               "line": 5,
-              "column": 22300
+              "column": 22549
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/module/config/BuildTimeConstants.ts",
-          "resolved": "__unresolved_204",
+          "resolved": "__unresolved_207",
           "loc": {
             "start": {
               "line": 5,
-              "column": 22316
+              "column": 22565
             },
             "end": {
               "line": 5,
-              "column": 22420
+              "column": 22669
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/module/config/Config.ts",
-          "resolved": "__unresolved_205",
+          "resolved": "__unresolved_208",
           "loc": {
             "start": {
               "line": 5,
-              "column": 22436
+              "column": 22685
             },
             "end": {
               "line": 5,
-              "column": 22528
+              "column": 22777
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/module/config/GameConfig.ts",
-          "resolved": "__unresolved_206",
+          "resolved": "__unresolved_209",
           "loc": {
             "start": {
               "line": 5,
-              "column": 22544
+              "column": 22793
             },
             "end": {
               "line": 5,
-              "column": 22640
+              "column": 22889
             }
           }
         },
         {
           "value": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/module/config/GameQueryConfig.ts",
-          "resolved": "__unresolved_207",
+          "resolved": "__unresolved_210",
           "loc": {
             "start": {
               "line": 5,
-              "column": 22656
+              "column": 22905
             },
             "end": {
               "line": 5,
-              "column": 22757
+              "column": 23006
             }
           }
         }
@@ -3716,6 +3758,13 @@
           "resolved": {
             "type": "module",
             "url": "file:///D:/WorkSpace/slxxx/assets/script/common/SingletonMgr.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///D:/WorkSpace/slxxx/assets/script/commonscript/UI_Setting.ts"
           },
           "messages": []
         },
@@ -3863,6 +3912,13 @@
           "resolved": {
             "type": "module",
             "url": "file:///D:/WorkSpace/slxxx/assets/script/game/item/Item_ElimLoc.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///D:/WorkSpace/slxxx/assets/script/game/item/Item_ShowBall.ts"
           },
           "messages": []
         },
@@ -4052,6 +4108,13 @@
           "resolved": {
             "type": "module",
             "url": "file:///D:/WorkSpace/slxxx/assets/script/game/ui/UI_Game.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///D:/WorkSpace/slxxx/assets/script/game/ui/UI_Result.ts"
           },
           "messages": []
         },
@@ -22572,7 +22635,7 @@
     },
     "file:///D:/WorkSpace/slxxx/assets/script/common/EventName.ts": {
       "mTimestamp": {
-        "mtime": 1752483707985.4968,
+        "mtime": 1752818295301.8833,
         "uuid": "23eaed58-a981-498e-8254-30c37241d8a8"
       },
       "chunkId": "a1f5a612957d7bb3107d2026722e821321cfcda4",
@@ -22646,7 +22709,7 @@
     },
     "file:///D:/WorkSpace/slxxx/assets/script/common/PoolType.ts": {
       "mTimestamp": {
-        "mtime": 1751940275562.3474,
+        "mtime": 1752818119105.4873,
         "uuid": "632e1e09-769e-423b-8546-9daf1a666a95"
       },
       "chunkId": "0e19a84f5217f172638f2109c5e6c7cd00085f5d",
@@ -23072,7 +23135,7 @@
     },
     "file:///D:/WorkSpace/slxxx/assets/script/game/common/config/GameUIConfig.ts": {
       "mTimestamp": {
-        "mtime": 1751940275571.0867,
+        "mtime": 1752823739124.566,
         "uuid": "ffa5cdbb-3d85-42be-80bb-63b60eca5ffc"
       },
       "chunkId": "20abdd5848d0ee7c019dfbc3ff7b67645fe9334f",
@@ -24650,7 +24713,7 @@
     },
     "file:///D:/WorkSpace/slxxx/assets/script/game/item/Item_ElimLoc.ts": {
       "mTimestamp": {
-        "mtime": 1752634552331.7336,
+        "mtime": 1752832411315.2197,
         "uuid": "043ba4a7-241a-47dd-9ab8-51c46c141c99"
       },
       "chunkId": "6a18e5734006b05fa02cd38a644e056b5fd261f3",
@@ -24710,11 +24773,11 @@
           "loc": {
             "start": {
               "line": 6,
-              "column": 33
+              "column": 32
             },
             "end": {
               "line": 6,
-              "column": 37
+              "column": 36
             }
           }
         },
@@ -24769,6 +24832,20 @@
             "end": {
               "line": 12,
               "column": 52
+            }
+          }
+        },
+        {
+          "value": "../../common/EventName",
+          "resolved": "__unresolved_4",
+          "loc": {
+            "start": {
+              "line": 13,
+              "column": 22
+            },
+            "end": {
+              "line": 13,
+              "column": 46
             }
           }
         }
@@ -24849,6 +24926,13 @@
           "resolved": {
             "type": "module",
             "url": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/Oops.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///D:/WorkSpace/slxxx/assets/script/common/EventName.ts"
           },
           "messages": []
         }
@@ -27507,7 +27591,7 @@
     },
     "file:///D:/WorkSpace/slxxx/assets/script/game/ui/UI_Game.ts": {
       "mTimestamp": {
-        "mtime": 1752486035809.7002,
+        "mtime": 1752831970475.866,
         "uuid": "b81eead2-4f0b-44d5-80c9-68c99150e925"
       },
       "chunkId": "0c3343808ae0f2a0393c1741b422d1de140cf0c3",
@@ -27699,6 +27783,60 @@
               "column": 35
             }
           }
+        },
+        {
+          "value": "cc",
+          "loc": {
+            "start": {
+              "line": 15,
+              "column": 32
+            },
+            "end": {
+              "line": 15,
+              "column": 36
+            }
+          }
+        },
+        {
+          "value": "cc",
+          "loc": {
+            "start": {
+              "line": 16,
+              "column": 36
+            },
+            "end": {
+              "line": 16,
+              "column": 40
+            }
+          }
+        },
+        {
+          "value": "../item/Item_ShowBall",
+          "resolved": "__unresolved_10",
+          "loc": {
+            "start": {
+              "line": 19,
+              "column": 30
+            },
+            "end": {
+              "line": 19,
+              "column": 53
+            }
+          }
+        },
+        {
+          "value": "../common/config/GameUIConfig",
+          "resolved": "__unresolved_11",
+          "loc": {
+            "start": {
+              "line": 20,
+              "column": 21
+            },
+            "end": {
+              "line": 20,
+              "column": 52
+            }
+          }
         }
       ],
       "type": "esm",
@@ -27812,6 +27950,34 @@
           "resolved": {
             "type": "module",
             "url": "file:///D:/WorkSpace/slxxx/assets/script/game/ui/LevelBase.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///D:/WorkSpace/slxxx/assets/script/game/item/Item_ShowBall.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///D:/WorkSpace/slxxx/assets/script/game/common/config/GameUIConfig.ts"
           },
           "messages": []
         }
@@ -38695,6 +38861,299 @@
           "resolved": {
             "type": "module",
             "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        }
+      ]
+    },
+    "file:///D:/WorkSpace/slxxx/assets/script/game/item/Item_ShowBall.ts": {
+      "mTimestamp": {
+        "mtime": 1752818003345.087,
+        "uuid": "9b448b57-2fa3-4273-90c9-a23db7820ef8"
+      },
+      "chunkId": "cf920ba92e1d2d8f42dd76e1ccee9fb94bccb693",
+      "imports": [
+        {
+          "value": "cce:/internal/code-quality/cr.mjs",
+          "resolved": "__unresolved_0"
+        },
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc",
+          "loc": {
+            "start": {
+              "line": 1,
+              "column": 23
+            },
+            "end": {
+              "line": 1,
+              "column": 27
+            }
+          }
+        },
+        {
+          "value": "cc",
+          "loc": {
+            "start": {
+              "line": 2,
+              "column": 50
+            },
+            "end": {
+              "line": 2,
+              "column": 54
+            }
+          }
+        },
+        {
+          "value": "db://oops-framework/module/common/GameComponent",
+          "resolved": "__unresolved_1",
+          "loc": {
+            "start": {
+              "line": 3,
+              "column": 30
+            },
+            "end": {
+              "line": 3,
+              "column": 79
+            }
+          }
+        },
+        {
+          "value": "../../common/GameConfig",
+          "resolved": "__unresolved_2",
+          "loc": {
+            "start": {
+              "line": 4,
+              "column": 29
+            },
+            "end": {
+              "line": 4,
+              "column": 54
+            }
+          }
+        }
+      ],
+      "type": "esm",
+      "resolutions": [
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/code-quality/cr.mjs"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/module/common/GameComponent.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///D:/WorkSpace/slxxx/assets/script/common/GameConfig.ts"
+          },
+          "messages": []
+        }
+      ]
+    },
+    "file:///D:/WorkSpace/slxxx/assets/script/game/ui/UI_Result.ts": {
+      "mTimestamp": {
+        "mtime": 1752830617539.2512,
+        "uuid": "a8e6aed0-b494-49c5-9ac1-4378b3239fa8"
+      },
+      "chunkId": "59330183376879d000d34926f34ae107a8dcd63d",
+      "imports": [
+        {
+          "value": "cce:/internal/code-quality/cr.mjs",
+          "resolved": "__unresolved_0"
+        },
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc",
+          "loc": {
+            "start": {
+              "line": 2,
+              "column": 44
+            },
+            "end": {
+              "line": 2,
+              "column": 48
+            }
+          }
+        },
+        {
+          "value": "db://oops-framework/module/common/GameComponent",
+          "resolved": "__unresolved_1",
+          "loc": {
+            "start": {
+              "line": 3,
+              "column": 30
+            },
+            "end": {
+              "line": 3,
+              "column": 79
+            }
+          }
+        }
+      ],
+      "type": "esm",
+      "resolutions": [
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/code-quality/cr.mjs"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/module/common/GameComponent.ts"
+          },
+          "messages": []
+        }
+      ]
+    },
+    "file:///D:/WorkSpace/slxxx/assets/script/commonscript/UI_Setting.ts": {
+      "mTimestamp": {
+        "mtime": 1752834446369.3955,
+        "uuid": "61a46962-46a6-4ee4-acc8-42d844961faf"
+      },
+      "chunkId": "3a29f6490872d36f080b504096611a8b24cf1c1a",
+      "imports": [
+        {
+          "value": "cce:/internal/code-quality/cr.mjs",
+          "resolved": "__unresolved_0"
+        },
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc",
+          "loc": {
+            "start": {
+              "line": 2,
+              "column": 44
+            },
+            "end": {
+              "line": 2,
+              "column": 48
+            }
+          }
+        },
+        {
+          "value": "db://oops-framework/module/common/GameComponent",
+          "resolved": "__unresolved_1",
+          "loc": {
+            "start": {
+              "line": 3,
+              "column": 30
+            },
+            "end": {
+              "line": 3,
+              "column": 79
+            }
+          }
+        }
+      ],
+      "type": "esm",
+      "resolutions": [
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/code-quality/cr.mjs"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/module/common/GameComponent.ts"
           },
           "messages": []
         }

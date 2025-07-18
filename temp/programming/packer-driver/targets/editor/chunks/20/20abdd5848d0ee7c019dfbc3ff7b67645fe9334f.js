@@ -38,6 +38,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
         UIID[UIID["Demo"] = 4] = "Demo";
         UIID[UIID["Demo_Role_Info"] = 5] = "Demo_Role_Info";
         UIID[UIID["UI_Game"] = 6] = "UI_Game";
+        UIID[UIID["UI_Result"] = 7] = "UI_Result";
         return UIID;
       }({}));
       /** 打开界面方式的配置数据 */
@@ -82,6 +83,14 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
             error: Error()
           }), LayerType) : LayerType).UI,
           prefab: "prefabs/UI_Game",
+          mask: true,
+          bundle: 'game'
+        },
+        [UIID.UI_Result]: {
+          layer: (_crd && LayerType === void 0 ? (_reportPossibleCrUseOfLayerType({
+            error: Error()
+          }), LayerType) : LayerType).PopUp,
+          prefab: "prefabs/UI_Result",
           mask: true,
           bundle: 'game'
         }
