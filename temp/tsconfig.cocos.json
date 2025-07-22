@@ -12,13 +12,13 @@
     ],
     "paths": {
       "db://internal/*": [
-        "C:\\ProgramData\\cocos\\editors\\Creator\\3.8.5\\resources\\resources\\3d\\engine\\editor\\assets\\*"
+        "/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/*"
       ],
       "db://assets/*": [
-        "D:\\WorkSpace\\slxxx\\assets\\*"
+        "/Users/coco/Documents/creator/slxxx/assets/*"
       ],
       "db://oops-framework/*": [
-        "D:\\WorkSpace\\slxxx\\extensions\\oops-plugin-framework\\assets\\*"
+        "/Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/*"
       ]
     },
     "experimentalDecorators": true,

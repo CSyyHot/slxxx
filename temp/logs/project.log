@@ -1,0 +1,43 @@
+7-15-2025 20:22:38 - log: Load engine in /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine
+7-15-2025 20:22:39 - log: Profile changed: engine (modules.includeModules: 2d,animation,audio,base,custom-pipeline,dragon-bones,gfx-webgl,intersection-2d,particle-2d,profiler,spine,tween,ui,video)
+7-15-2025 20:22:39 - log: Register native engine in /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/native
+7-15-2025 20:22:39 - log: Request namespace: device-list
+7-15-2025 20:22:45 - error: The plug-in main process failed to load. Error: Cannot find module 'axios'
+Require stack:
+- /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/dist/common/version.js
+- /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/dist/main.js
+- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/package/dist/browser/package.ccc
+- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/package/dist/browser/index.js
+- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/package/index.js
+- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/dist/startup/protected/browser/index.ccc
+- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/dist/startup/protected/index.ccc
+- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/dist/startup/index.ccc
+- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/dist/init.ccc
+- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/index.js
+- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/launch/dist/index.js
+- 
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1152:15)
+    at Function.s._resolveFilename (node:electron/js2c/browser_init:2:121381)
+    at Function._resolveFilename (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/cc/preload.ts:109:46)
+    at Module._load (node:internal/modules/cjs/loader:993:27)
+    at Function.c._load (node:electron/js2c/node_init:2:17025)
+    at Function._load (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/cc/preload.ts:127:35)
+    at Module.require (node:internal/modules/cjs/loader:1240:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/dist/common/version.js:5:15)
+    at Module._compile (node:internal/modules/cjs/loader:1373:14)
+    at Object.extFunction (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/dist/require.js:1:2078)
+    at Module.load (node:internal/modules/cjs/loader:1215:32)
+    at Module._load (node:internal/modules/cjs/loader:1031:12)
+    at Function.c._load (node:electron/js2c/node_init:2:17025)
+    at Function._load (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/cc/preload.ts:127:35)
+    at Module.require (node:internal/modules/cjs/loader:1240:19)
+7-15-2025 20:22:59 - log: [Scene] meshopt wasm decoder initialized
+7-15-2025 20:22:59 - log: [Scene] [box2d]:box2d wasm lib loaded.
+7-15-2025 20:22:59 - log: [Scene] [bullet]:bullet wasm lib loaded.
+7-15-2025 20:22:59 - log: [Scene] [PHYSICS]: using builtin.
+7-15-2025 20:23:00 - log: [Scene] Cocos Creator v3.8.5
+7-15-2025 20:23:00 - log: [Scene] Using custom pipeline: Builtin
+7-15-2025 20:23:00 - log: [Scene] [PHYSICS2D]: switch from box2d-wasm to builtin.
+7-15-2025 20:23:46 - log: Use preview template {link(/Users/coco/Documents/creator/slxxx/preview-template/index.ejs)}
+7-15-2025 20:32:47 - log: Use preview template {link(/Users/coco/Documents/creator/slxxx/preview-template/index.ejs)}

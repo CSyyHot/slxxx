@@ -1,0 +1,147 @@
+System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _context) {
+  "use strict";
+
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Component, Node, Item_bubble, _dec, _class, _class2, _descriptor, _crd, ccclass, property, inspector, LevelBase;
+
+  function _initializerDefineProperty(target, property, descriptor, context) { if (!descriptor) return; Object.defineProperty(target, property, { enumerable: descriptor.enumerable, configurable: descriptor.configurable, writable: descriptor.writable, value: descriptor.initializer ? descriptor.initializer.call(context) : void 0 }); }
+
+  function _applyDecoratedDescriptor(target, property, decorators, descriptor, context) { var desc = {}; Object.keys(descriptor).forEach(function (key) { desc[key] = descriptor[key]; }); desc.enumerable = !!desc.enumerable; desc.configurable = !!desc.configurable; if ('value' in desc || desc.initializer) { desc.writable = true; } desc = decorators.slice().reverse().reduce(function (desc, decorator) { return decorator(target, property, desc) || desc; }, desc); if (context && desc.initializer !== void 0) { desc.value = desc.initializer ? desc.initializer.call(context) : void 0; desc.initializer = undefined; } if (desc.initializer === void 0) { Object.defineProperty(target, property, desc); desc = null; } return desc; }
+
+  function _initializerWarningHelper(descriptor, context) { throw new Error('Decorating class property failed. Please ensure that ' + 'transform-class-properties is enabled and runs after the decorators transform.'); }
+
+  function _reportPossibleCrUseOfItem_bubble(extras) {
+    _reporterNs.report("Item_bubble", "../item/Item_bubble", _context.meta, extras);
+  }
+
+  return {
+    setters: [function (_unresolved_) {
+      _reporterNs = _unresolved_;
+    }, function (_cc) {
+      _cclegacy = _cc.cclegacy;
+      __checkObsolete__ = _cc.__checkObsolete__;
+      __checkObsoleteInNamespace__ = _cc.__checkObsoleteInNamespace__;
+      _decorator = _cc._decorator;
+      Component = _cc.Component;
+      Node = _cc.Node;
+    }, function (_unresolved_2) {
+      Item_bubble = _unresolved_2.default;
+    }],
+    execute: function () {
+      _crd = true;
+
+      _cclegacy._RF.push({}, "f5f1dkr9P5Mtq6zZfnDcZWk", "LevelBase", undefined);
+
+      __checkObsolete__(['_decorator']);
+
+      __checkObsolete__(['Component', 'Node']);
+
+      ({
+        ccclass,
+        property,
+        inspector
+      } = _decorator);
+
+      _export("default", LevelBase = (_dec = property(Node), ccclass(_class = (_class2 = class LevelBase extends Component {
+        constructor(...args) {
+          super(...args);
+
+          _initializerDefineProperty(this, "node_BubbleRoot", _descriptor, this);
+
+          this._totalLayer = 0;
+        }
+
+        get totalLayer() {
+          return this._totalLayer;
+        }
+
+        set totalLayer(value) {
+          this._totalLayer = value;
+        }
+
+        onLoad() {
+          this._initlayer();
+        }
+
+        start() {}
+
+        init() {} // 初始化气泡层
+
+
+        _initlayer() {
+          let children = this.node_BubbleRoot.children;
+          this.totalLayer = children.length;
+
+          for (let i = 0; i < children.length; i++) {
+            this._initBubble(i);
+          }
+        }
+
+        _initBubble(layer) {
+          let layerRoot = this.node_BubbleRoot.getChildByName(`${layer}`);
+          let children = layerRoot == null ? void 0 : layerRoot.children;
+          children == null || children.forEach((child, index) => {
+            let cmp = child.getComponent(_crd && Item_bubble === void 0 ? (_reportPossibleCrUseOfItem_bubble({
+              error: Error()
+            }), Item_bubble) : Item_bubble);
+            cmp && (cmp.layer = layer);
+          });
+        }
+        /**
+         * 检测当前层级是否还有泡泡
+         * @param index 当前层级
+         * @returns false 表示当前层级没有泡泡 true 表示当前层级有泡泡
+         */
+
+
+        checkCurrentLayerIndex(index) {
+          let layerRoot = this.node_BubbleRoot.getChildByName(`${index}`);
+
+          if (layerRoot && layerRoot.children.length > 0) {
+            return true;
+          }
+
+          return false;
+        }
+        /**
+         * 更新当前层级的泡泡
+         * @param index 当前层级
+         */
+
+
+        updateLayerIndex(index) {
+          //判断当前层级是否还有泡泡，有则返回当前层级，没有则返回下一层级的泡泡， 再判断index + 1是不是最终层
+          if (this.checkCurrentLayerIndex(index)) {
+            return index;
+          } else {
+            if (index + 1 < this.totalLayer) {
+              return index + 1;
+            } else {
+              return 999;
+            }
+          }
+        }
+        /**
+         * @returns 返回泡泡的根节点
+         */
+
+
+        getBubbleRoot() {
+          return this.node_BubbleRoot;
+        }
+
+      }, (_descriptor = _applyDecoratedDescriptor(_class2.prototype, "node_BubbleRoot", [_dec], {
+        configurable: true,
+        enumerable: true,
+        writable: true,
+        initializer: function () {
+          return new Node();
+        }
+      })), _class2)) || _class));
+
+      _cclegacy._RF.pop();
+
+      _crd = false;
+    }
+  };
+});
+//# sourceMappingURL=84934a7c56f6011decd4affb97ca6ddd1016ac07.js.map
