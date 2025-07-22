@@ -11,5 +11,22 @@
   "custom_joint_texture_layouts": [],
   "script": {
     "preserveSymlinks": true
+  },
+  "physics": {
+    "collisionGroups": [
+      {
+        "index": 1,
+        "name": "bottle"
+      },
+      {
+        "index": 2,
+        "name": "spriteBall"
+      }
+    ],
+    "collisionMatrix": {
+      "0": 1,
+      "1": 4,
+      "2": 6
+    }
   }
 }

@@ -1,7 +1,7 @@
-System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5", "__unresolved_6", "__unresolved_7", "__unresolved_8", "__unresolved_9"], function (_export, _context) {
+System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5", "__unresolved_6", "__unresolved_7", "__unresolved_8", "__unresolved_9", "__unresolved_10", "__unresolved_11"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Prefab, EventName, Item_ElimLoc, Item_Sprite, Item_bubble, tween, v3, Node, oops, PoolType, GameComponent, Logic_Game, LevelBase, _dec, _dec2, _dec3, _dec4, _dec5, _class, _class2, _descriptor, _descriptor2, _descriptor3, _descriptor4, _descriptor5, _crd, ccclass, property, inspector, UI_Game;
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Prefab, EventName, Item_ElimLoc, Item_Sprite, Item_bubble, tween, v3, Node, oops, PoolType, GameComponent, Logic_Game, LevelBase, PhysicsSystem2D, EPhysics2DDrawFlags, Item_ShowBall, UIID, _dec, _dec2, _dec3, _dec4, _dec5, _dec6, _class, _class2, _descriptor, _descriptor2, _descriptor3, _descriptor4, _descriptor5, _descriptor6, _crd, ccclass, property, inspector, UI_Game;
 
   function _initializerDefineProperty(target, property, descriptor, context) { if (!descriptor) return; Object.defineProperty(target, property, { enumerable: descriptor.enumerable, configurable: descriptor.configurable, writable: descriptor.writable, value: descriptor.initializer ? descriptor.initializer.call(context) : void 0 }); }
 
@@ -45,6 +45,18 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
     _reporterNs.report("LevelBase", "./LevelBase", _context.meta, extras);
   }
 
+  function _reportPossibleCrUseOfElimLocColor(extras) {
+    _reporterNs.report("ElimLocColor", "../../common/GameConfig", _context.meta, extras);
+  }
+
+  function _reportPossibleCrUseOfItem_ShowBall(extras) {
+    _reporterNs.report("Item_ShowBall", "../item/Item_ShowBall", _context.meta, extras);
+  }
+
+  function _reportPossibleCrUseOfUIID(extras) {
+    _reporterNs.report("UIID", "../common/config/GameUIConfig", _context.meta, extras);
+  }
+
   return {
     setters: [function (_unresolved_) {
       _reporterNs = _unresolved_;
@@ -57,6 +69,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       tween = _cc.tween;
       v3 = _cc.v3;
       Node = _cc.Node;
+      PhysicsSystem2D = _cc.PhysicsSystem2D;
+      EPhysics2DDrawFlags = _cc.EPhysics2DDrawFlags;
     }, function (_unresolved_2) {
       EventName = _unresolved_2.default;
     }, function (_unresolved_3) {
@@ -75,6 +89,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       Logic_Game = _unresolved_9.default;
     }, function (_unresolved_10) {
       LevelBase = _unresolved_10.default;
+    }, function (_unresolved_11) {
+      Item_ShowBall = _unresolved_11.Item_ShowBall;
+    }, function (_unresolved_12) {
+      UIID = _unresolved_12.UIID;
     }],
     execute: function () {
       _crd = true;
@@ -91,6 +109,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
       __checkObsolete__(['instantiate']);
 
+      __checkObsolete__(['PhysicsSystem2D']);
+
+      __checkObsolete__(['EPhysics2DDrawFlags']);
+
       ({
         ccclass,
         property,
@@ -99,7 +121,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
       _export("default", UI_Game = (_dec = property(Node), _dec2 = property(Node), _dec3 = property(_crd && Item_ElimLoc === void 0 ? (_reportPossibleCrUseOfItem_ElimLoc({
         error: Error()
-      }), Item_ElimLoc) : Item_ElimLoc), _dec4 = property(Prefab), _dec5 = property(Prefab), ccclass(_class = (_class2 = class UI_Game extends (_crd && GameComponent === void 0 ? (_reportPossibleCrUseOfGameComponent({
+      }), Item_ElimLoc) : Item_ElimLoc), _dec4 = property(Prefab), _dec5 = property(Prefab), _dec6 = property(Node), ccclass(_class = (_class2 = class UI_Game extends (_crd && GameComponent === void 0 ? (_reportPossibleCrUseOfGameComponent({
         error: Error()
       }), GameComponent) : GameComponent) {
         constructor() {
@@ -114,10 +136,15 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           _initializerDefineProperty(this, "prefabElim", _descriptor4, this);
 
           _initializerDefineProperty(this, "prefabSprite", _descriptor5, this);
+
+          //创建小球根节点
+          _initializerDefineProperty(this, "dropRoot", _descriptor6, this);
         }
 
         onLoad() {
           this.addEvent();
+          PhysicsSystem2D.instance.enable = true;
+          PhysicsSystem2D.instance.debugDrawFlags = EPhysics2DDrawFlags.Aabb | EPhysics2DDrawFlags.Pair | EPhysics2DDrawFlags.CenterOfMass | EPhysics2DDrawFlags.Joint | EPhysics2DDrawFlags.Shape;
         }
 
         addEvent() {
@@ -126,6 +153,11 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           }), oops) : oops).message.on((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
             error: Error()
           }), EventName) : EventName).GAME_BUBBLE_BOOM, this.onHandler, this);
+          (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+            error: Error()
+          }), oops) : oops).message.on((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
+            error: Error()
+          }), EventName) : EventName).GAME_BUBBLE_REMOVE, this.onHandler, this);
         }
 
         start() {
@@ -139,6 +171,11 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           }), oops) : oops).pool.preload(30, (_crd && PoolType === void 0 ? (_reportPossibleCrUseOfPoolType({
             error: Error()
           }), PoolType) : PoolType).Item_Sprite, 'game');
+          (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+            error: Error()
+          }), oops) : oops).pool.preload(30, (_crd && PoolType === void 0 ? (_reportPossibleCrUseOfPoolType({
+            error: Error()
+          }), PoolType) : PoolType).Item_ShowBall, 'game');
           this.createPrefabNodeAsync("level/level" + 1, 'game').then(node => {
             this.levelNode.addChild(node);
           }); //初始化数据
@@ -163,6 +200,15 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
             }), EventName) : EventName).GAME_BUBBLE_BOOM:
               this.onGetBubbleBoom(arg);
               break;
+
+            case (_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
+              error: Error()
+            }), EventName) : EventName).GAME_BUBBLE_REMOVE:
+              this.onGetBubbleRemove(arg);
+              break;
+
+            default:
+              break;
           }
         }
 
@@ -176,6 +222,9 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           var sprites = bubbleRoot.getComponentsInChildren(_crd && Item_Sprite === void 0 ? (_reportPossibleCrUseOfItem_Sprite({
             error: Error()
           }), Item_Sprite) : Item_Sprite);
+          var commmonSrc = this.commonNode.getComponent(_crd && Item_ElimLoc === void 0 ? (_reportPossibleCrUseOfItem_ElimLoc({
+            error: Error()
+          }), Item_ElimLoc) : Item_ElimLoc);
 
           var call = () => {
             bubble.remove();
@@ -185,18 +234,34 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           var _loop = function _loop() {
             var sp = sprites[i];
             var el = roots.find(elim => elim.checkCanMove(sp));
+            var cmCanMove = commmonSrc == null ? void 0 : commmonSrc.checkCanMove(sp);
             var callback = i == sprites.length - 1 ? call : () => {};
 
             if (el) {
               _this.move(el, sp, callback);
-            } else {
+            } else if (cmCanMove) {
               _this.move(_this.commonNode, sp, callback);
+            } else {
+              //游戏结束了
+              _this.GameOver(false);
+
+              return 1; // break
             }
           };
 
           for (var i = 0; i < sprites.length; i++) {
-            _loop();
+            if (_loop()) break;
           }
+        }
+
+        GameOver(isWin) {
+          (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+            error: Error()
+          }), oops) : oops).gui.open((_crd && UIID === void 0 ? (_reportPossibleCrUseOfUIID({
+            error: Error()
+          }), UIID) : UIID).UI_Result, {
+            isWin: isWin
+          });
         }
 
         moveToElimLoc(bubble) {}
@@ -251,7 +316,9 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
             bIndexAdd = cmp.checkCurrentLayerIndex(layer);
             var next = cmp.updateLayerIndex(layer);
 
-            if (999 === next) {//游戏结束
+            if (999 === next) {
+              //游戏结束
+              this.GameOver(true);
             } else {
               (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
                 error: Error()
@@ -265,6 +332,21 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           }
 
           ;
+        } //泡泡移除
+
+
+        onGetBubbleRemove(color) {
+          var ball = (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+            error: Error()
+          }), oops) : oops).pool.show((_crd && PoolType === void 0 ? (_reportPossibleCrUseOfPoolType({
+            error: Error()
+          }), PoolType) : PoolType).Item_ShowBall, this.dropRoot, {
+            bundleName: 'game'
+          });
+          var src = ball.getComponent(_crd && Item_ShowBall === void 0 ? (_reportPossibleCrUseOfItem_ShowBall({
+            error: Error()
+          }), Item_ShowBall) : Item_ShowBall);
+          src == null || src.init(color);
         }
 
       }, (_descriptor = _applyDecoratedDescriptor(_class2.prototype, "levelNode", [_dec], {
@@ -303,6 +385,13 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
         writable: true,
         initializer: function initializer() {
           return new Prefab();
+        }
+      }), _descriptor6 = _applyDecoratedDescriptor(_class2.prototype, "dropRoot", [_dec6], {
+        configurable: true,
+        enumerable: true,
+        writable: true,
+        initializer: function initializer() {
+          return null;
         }
       })), _class2)) || _class));
 

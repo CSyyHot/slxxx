@@ -10,11 +10,11 @@
       "uuid": "11349493-059b-466d-8a63-bc29a4d895cd"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script": {
-      "time": 1751940275564.349,
+      "time": 1752834280378.3147,
       "uuid": "c71845dc-9d65-4d6d-8aca-dcb8079e4aae"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game": {
-      "time": 1751940275496.289,
+      "time": 1752823358667.8289,
       "uuid": "7312c129-4195-4923-8acd-ea2e5349472f"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\home": {
@@ -62,11 +62,11 @@
       "uuid": "b8688d91-9274-40b5-a605-23ee4e5a4eec"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img": {
-      "time": 1751940275486.0078,
+      "time": 1752823779992.4438,
       "uuid": "64e339e2-d19a-4c9f-a687-cc0498b31c1c"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\item": {
-      "time": 1751940275494.4824,
+      "time": 1752817640594.9146,
       "uuid": "58eb9f28-4498-4aeb-a246-7ad8dfb4c90f"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\level": {
@@ -74,7 +74,7 @@
       "uuid": "12e83b14-90dd-4aeb-906c-8a1d5e1d74b1"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\prefabs": {
-      "time": 1751940275497.29,
+      "time": 1752823528680.5234,
       "uuid": "970e0928-cb9e-4a2e-90f2-6f5ea29ed925"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\home\\prefabs": {
@@ -90,11 +90,11 @@
       "uuid": "0b70ab49-9f2b-4cbb-b4cb-849b2e477598"
     },
     "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\prefab": {
-      "time": 1751940275518.1423,
+      "time": 1752832688433.863,
       "uuid": "853ce1af-fb40-4f30-aebb-f12234f3d7fe"
     },
     "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture": {
-      "time": 1751940275521.1426,
+      "time": 1752834103807.2424,
       "uuid": "0489d8e2-9e0b-4c7e-b5ec-647a864e9214"
     },
     "D:\\WorkSpace\\slxxx\\assets\\resources\\config\\game": {
@@ -154,7 +154,7 @@
       "uuid": "b005e8c9-418f-4529-8b5c-862aeb5977b1"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item": {
-      "time": 1751940275585.521,
+      "time": 1752817775772.5415,
       "uuid": "232fb343-cd82-4a46-b507-309c55a5333d"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\level": {
@@ -170,7 +170,7 @@
       "uuid": "ffdd5a80-e057-4f91-92af-a86e1b26cbc6"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\ui": {
-      "time": 1751940275608.6733,
+      "time": 1752824660305.8489,
       "uuid": "05901ac1-4098-4855-8cbf-1e7ac60d6287"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\bg": {
@@ -182,7 +182,7 @@
       "uuid": "cda5845a-4987-47bb-983d-a19f9db01f95"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\gameview": {
-      "time": 1751940275486.0078,
+      "time": 1752646895743.691,
       "uuid": "b763db23-5254-4fc0-9850-4a850a267ad1"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\sprites": {
@@ -270,7 +270,7 @@
       "uuid": "0eec0b38-aab6-45ee-89cf-95806b0fecbe"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\common\\EventName.ts": {
-      "time": 1752483707985.4968,
+      "time": 1752818295301.8833,
       "uuid": "23eaed58-a981-498e-8254-30c37241d8a8"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\common\\GameConfig.ts": {
@@ -278,7 +278,7 @@
       "uuid": "f991c2c7-8d58-4e21-9b59-cfde47752362"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\common\\PoolType.ts": {
-      "time": 1751940275562.3474,
+      "time": 1752818119105.4873,
       "uuid": "632e1e09-769e-423b-8546-9daf1a666a95"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\account\\Account.ts": {
@@ -294,11 +294,11 @@
       "uuid": "ffbce42c-e99f-48a0-8e73-ea6b756af330"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item\\Item_bubble.ts": {
-      "time": 1752483865279.4048,
+      "time": 1752634480072.5645,
       "uuid": "62262119-952c-4d0b-8a9f-c9048b3de399"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item\\Item_ElimLoc.ts": {
-      "time": 1752543210709.7146,
+      "time": 1752832411315.2197,
       "uuid": "043ba4a7-241a-47dd-9ab8-51c46c141c99"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item\\Item_Sprite.ts": {
@@ -330,7 +330,7 @@
       "uuid": "f5f1d92b-f4fe-4cb6-aeb3-65f9c37195a4"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\ui\\UI_Game.ts": {
-      "time": 1752486035809.7002,
+      "time": 1752831970475.866,
       "uuid": "b81eead2-4f0b-44d5-80c9-68c99150e925"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\account\\bll\\AccountNetData.ts": {
@@ -350,7 +350,7 @@
       "uuid": "da7c0e11-124d-41dc-8484-379e09c981b5"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\common\\config\\GameUIConfig.ts": {
-      "time": 1751940275571.0867,
+      "time": 1752823739124.566,
       "uuid": "ffa5cdbb-3d85-42be-80bb-63b60eca5ffc"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\common\\ecs\\SingletonModuleComp.ts": {
@@ -872,7 +872,7 @@
       "uuid": "f3c1a152-5d73-4a05-9a74-6d2c7e6e6a92"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\prefabs\\UI_Game.prefab": {
-      "time": 1752573495556.3572,
+      "time": 1752832099694.4067,
       "uuid": "f7cacafc-a860-4b44-97e3-713c6f11b70f"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\home\\prefabs\\UI_Hall.prefab": {
@@ -1744,1748 +1744,166 @@
       "time": 1752573521627.734,
       "uuid": "8dd73b34-1eb8-4902-b2a1-79f5775ec837"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/res": {
-      "time": 1751902030667.424,
-      "uuid": "8f8cb9ea-ea57-4880-b425-66224645dae9"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources": {
-      "time": 1751902030646.9788,
-      "uuid": "11349493-059b-466d-8a63-bc29a4d895cd"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script": {
-      "time": 1751901513714.1062,
-      "uuid": "c71845dc-9d65-4d6d-8aca-dcb8079e4aae"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game": {
-      "time": 1751901513623.7817,
-      "uuid": "7312c129-4195-4923-8acd-ea2e5349472f"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home": {
-      "time": 1751901513626.9224,
-      "uuid": "ebbbf927-ab4d-4c2f-b821-2426ce05e4b9"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/audios": {
-      "time": 1751901513643.2722,
-      "uuid": "0fcfc2fc-e17a-4f43-a59b-8b97fc052429"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common": {
-      "time": 1751901513650.0505,
-      "uuid": "b9dc5d89-1070-4f62-8a31-5b96306c192b"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/config": {
-      "time": 1751901513653.5515,
-      "uuid": "11938e97-a8b3-4375-9632-5313d684e918"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/content": {
-      "time": 1751901513655.4458,
-      "uuid": "6c5ced24-3b16-49f5-9161-12d9073266f1"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game": {
-      "time": 1751901513665.1272,
-      "uuid": "ce4f2740-a8dc-47cd-a6a0-2f1b5b45128a"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/gui": {
-      "time": 1751901513690.7908,
-      "uuid": "8082dcd2-510f-4867-b2f1-c377843e16b4"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language": {
-      "time": 1751901513697.8071,
-      "uuid": "212e9f36-3089-49a2-80d3-28e93d0d19f1"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading": {
-      "time": 1751901513707.8643,
-      "uuid": "c2392cff-8a0b-4baa-95de-e3bfe2999f3c"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/common": {
-      "time": 1752578945175.6365,
-      "uuid": "b6d82f42-54e8-40a7-b01a-fea16904cfce"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game": {
-      "time": 1751901513744.196,
-      "uuid": "b8688d91-9274-40b5-a605-23ee4e5a4eec"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img": {
-      "time": 1751901513608.2803,
-      "uuid": "64e339e2-d19a-4c9f-a687-cc0498b31c1c"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/item": {
-      "time": 1751901513621.9902,
-      "uuid": "58eb9f28-4498-4aeb-a246-7ad8dfb4c90f"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/level": {
-      "time": 1752578945141.225,
-      "uuid": "12e83b14-90dd-4aeb-906c-8a1d5e1d74b1"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/prefabs": {
-      "time": 1752578945141.6433,
-      "uuid": "970e0928-cb9e-4a2e-90f2-6f5ea29ed925"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/prefabs": {
-      "time": 1752578945142.2188,
-      "uuid": "baa0eb59-697f-45e1-9aba-cbb0c3179d1e"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res": {
-      "time": 1752578945142.451,
-      "uuid": "ccd77cf9-1e99-456a-8a94-a356a79a9b2f"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/anim": {
-      "time": 1751901513645.909,
-      "uuid": "0b70ab49-9f2b-4cbb-b4cb-849b2e477598"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/prefab": {
-      "time": 1751901513649.5222,
-      "uuid": "853ce1af-fb40-4f30-aebb-f12234f3d7fe"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/texture": {
-      "time": 1751901513652.2322,
-      "uuid": "0489d8e2-9e0b-4c7e-b5ec-647a864e9214"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/config/game": {
-      "time": 1751901513654.9387,
-      "uuid": "a2c06fee-9cbe-4e3b-b9ff-a29cdd9e6646"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/content/role": {
-      "time": 1751901513661.5002,
-      "uuid": "9bea5434-14f3-46ad-aa83-5bb06d7450a9"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/battle": {
-      "time": 1751901513664.136,
-      "uuid": "b7e2a06d-a8e7-4208-bbda-b4ad8affd938"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product": {
-      "time": 1751901513689.8945,
-      "uuid": "14998ae6-7e09-451e-bfa7-63ff55647567"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/gui/prefab": {
-      "time": 1751901513693.4456,
-      "uuid": "e05e3ca3-6657-4d57-8c14-544b16c49d9f"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/json": {
-      "time": 1751901513695.6824,
-      "uuid": "92204c5e-0e0d-437c-9b83-4bc1d2994a5d"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/spine": {
-      "time": 1751901513696.9443,
-      "uuid": "d4b2745d-3af5-4ffa-8b11-b0ac6a927551"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/texture": {
-      "time": 1751901513699.3557,
-      "uuid": "b67a859f-640d-4a5a-825e-51971fed24a5"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading": {
-      "time": 1751901513701.435,
-      "uuid": "989ba6a5-5936-4360-802e-82a5a22158da"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/prefab": {
-      "time": 1752578945174.2822,
-      "uuid": "9e4a59af-22c3-4c0b-b864-98193db88d5f"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/account": {
-      "time": 1751901513717.3,
-      "uuid": "a4fb13ea-4a93-40fd-adbd-bb220cfe8336"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common": {
-      "time": 1751901513721.787,
-      "uuid": "357b1816-e65d-47e7-938e-a74526a54b65"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/demo": {
-      "time": 1751901513723.8718,
-      "uuid": "877de6e7-ad53-4ed6-9410-6948b470660c"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize": {
-      "time": 1751901513725.4426,
-      "uuid": "b005e8c9-418f-4529-8b5c-862aeb5977b1"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/item": {
-      "time": 1752578945176.4617,
-      "uuid": "232fb343-cd82-4a46-b507-309c55a5333d"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/level": {
-      "time": 1751901513731.4243,
-      "uuid": "1d263905-e5a2-4f8b-9aac-c3b91f99296e"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/logic": {
-      "time": 1752578945176.866,
-      "uuid": "548ce2dd-a447-405d-9ecf-c6fa62c6ca29"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role": {
-      "time": 1751901513739.3342,
-      "uuid": "ffdd5a80-e057-4f91-92af-a86e1b26cbc6"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/ui": {
-      "time": 1752578945177.623,
-      "uuid": "05901ac1-4098-4855-8cbf-1e7ac60d6287"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/bg": {
-      "time": 1751901513575.3745,
-      "uuid": "cf73f441-fb62-4f5d-9342-a7ae1807cb71"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board": {
-      "time": 1751901513603.1477,
-      "uuid": "cda5845a-4987-47bb-983d-a19f9db01f95"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview": {
-      "time": 1751901513607.615,
-      "uuid": "b763db23-5254-4fc0-9850-4a850a267ad1"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites": {
-      "time": 1751901513617.6926,
-      "uuid": "6221a002-fd78-4dbd-aaad-f291cc9d8672"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall": {
-      "time": 1752578945165.0376,
-      "uuid": "aca0a106-e4a4-46da-8c7f-5223e044b6c7"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/battle/animator": {
-      "time": 1751901513663.3872,
-      "uuid": "befdfac8-df73-46ea-b225-e7e878cccebc"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/texture/en": {
-      "time": 1751901513698.9324,
-      "uuid": "ec976edd-f0a0-4f29-a3f9-c803b92ef9be"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/texture/zh": {
-      "time": 1751901513699.9268,
-      "uuid": "c03f86e4-9b94-4703-a944-93c83c0c07fd"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture": {
-      "time": 1752578945173.865,
-      "uuid": "9df30361-6dbb-444f-8809-df0b7fd3f29e"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/account/bll": {
-      "time": 1751901513716.2373,
-      "uuid": "829c1899-3552-4c56-8e03-5d056c1001f3"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/account/model": {
-      "time": 1751901513717.0725,
-      "uuid": "35161e65-2087-41b4-b51d-1130a52e6207"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/config": {
-      "time": 1751901513719.5042,
-      "uuid": "7775e602-1231-4777-a927-a5cbb41c8518"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs": {
-      "time": 1751901513720.247,
-      "uuid": "63977702-a1b8-44dd-954a-9903b5ce3872"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/prompt": {
-      "time": 1751901513721.3218,
-      "uuid": "74d4a589-399e-401e-96c4-9abd888d7266"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/table": {
-      "time": 1751901513722.8826,
-      "uuid": "cec5d176-d9f1-4cf6-95bc-e862683a7c2b"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize/bll": {
-      "time": 1751901513725.1653,
-      "uuid": "de5401a8-45c8-4249-aa4c-933102551227"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize/view": {
-      "time": 1751901513726.6985,
-      "uuid": "a36c4006-66a4-4a3e-9f87-e64b179de4e5"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/bll": {
-      "time": 1751901513734.9133,
-      "uuid": "8164d96e-0467-4bd2-9123-8a490de8c68f"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model": {
-      "time": 1751901513738.471,
-      "uuid": "3fba28ee-42f7-4be0-a42d-776301b37fbc"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view": {
-      "time": 1751901513743.307,
-      "uuid": "b6c9dfb2-45d4-485c-8d0e-55a7f98e324e"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/position": {
-      "time": 1751901513720.7922,
-      "uuid": "d2d775f5-1dc0-455e-89d7-4a17f43170e0"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model/attribute": {
-      "time": 1751901513739.071,
-      "uuid": "38fb705f-feca-4939-bbd1-dd012b488aa6"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator": {
-      "time": 1751901513743.1184,
-      "uuid": "b8e5c81d-6aa8-4b57-b517-0af8728426ba"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/Main.ts": {
-      "time": 1751901513710.7434,
-      "uuid": "0eec0b38-aab6-45ee-89cf-95806b0fecbe"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/common/EventName.ts": {
-      "time": 1752578945175.0132,
-      "uuid": "23eaed58-a981-498e-8254-30c37241d8a8"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/common/GameConfig.ts": {
-      "time": 1752578945175.304,
-      "uuid": "f991c2c7-8d58-4e21-9b59-cfde47752362"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/common/PoolType.ts": {
-      "time": 1751901513713.1797,
-      "uuid": "632e1e09-769e-423b-8546-9daf1a666a95"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/common/SingletonMgr.ts": {
-      "time": 1752578945175.5417,
-      "uuid": "68f3ce2c-4719-4f09-8d1d-731a1d382e5c"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/account/Account.ts": {
-      "time": 1751901513714.8909,
-      "uuid": "33c06a92-3daf-4c45-b4d4-39fd6efbb491"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/demo/Demo.ts": {
-      "time": 1751901513723.6433,
-      "uuid": "46770dbb-ecc5-4250-99ad-b71fcaaadfda"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize/Initialize.ts": {
-      "time": 1751901513724.3018,
-      "uuid": "ffbce42c-e99f-48a0-8e73-ea6b756af330"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_ElimLoc.ts": {
-      "time": 1752578945176.0615,
-      "uuid": "043ba4a7-241a-47dd-9ab8-51c46c141c99"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_Sprite.ts": {
-      "time": 1752578945176.3098,
-      "uuid": "5b919527-f728-46b9-b749-393dbf5913a7"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_bubble.ts": {
-      "time": 1752578945176.6287,
-      "uuid": "62262119-952c-4d0b-8a9f-c9048b3de399"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/item/NewComponent.ts": {
-      "time": 1751901513729.949,
-      "uuid": "b8f7bf11-1d8f-4876-87c9-6dada2f24931"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/level/Level1.ts": {
-      "time": 1751901513731.3352,
-      "uuid": "07ec5e0b-4f88-4cce-a301-c86fe73cbb5e"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/logic/Logic_game.ts": {
-      "time": 1752578945177.0044,
-      "uuid": "4b229cad-b183-4a27-bf39-56faa427b099"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/Role.ts": {
-      "time": 1751901513733.13,
-      "uuid": "deb5a90b-5729-4a03-9f73-28ed96202f8a"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/RoleEvent.ts": {
-      "time": 1751901513733.5205,
-      "uuid": "a2e7abd7-21aa-4dfc-ab5c-6dd0dfba2a7c"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/ui/LevelBase.ts": {
-      "time": 1752578945177.3984,
-      "uuid": "f5f1d92b-f4fe-4cb6-aeb3-65f9c37195a4"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Game.ts": {
-      "time": 1752578945177.8296,
-      "uuid": "b81eead2-4f0b-44d5-80c9-68c99150e925"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/account/bll/AccountNetData.ts": {
-      "time": 1751901513716.1448,
-      "uuid": "699d5d4d-783e-4d45-bebd-93cd46f999f1"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/account/model/AccountModelComp.ts": {
-      "time": 1751901513716.983,
-      "uuid": "48e31ef6-0516-40f9-92de-856053566b00"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameEvent.ts": {
-      "time": 1751901513718.2622,
-      "uuid": "28ac0ad6-53bf-471a-9256-ae7c8ad351a7"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameResPath.ts": {
-      "time": 1751901513718.5647,
-      "uuid": "da7c0e11-124d-41dc-8484-379e09c981b5"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameUIConfig.ts": {
-      "time": 1751901513719.1052,
-      "uuid": "ffa5cdbb-3d85-42be-80bb-63b60eca5ffc"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/SingletonModuleComp.ts": {
-      "time": 1751901513719.911,
-      "uuid": "c1147d9a-3dcd-4fd0-ad87-f4d964ee62a8"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/prompt/TipsManager.ts": {
-      "time": 1751901513721.2507,
-      "uuid": "9748eae2-11c2-4ea7-a392-76767faa1b39"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TableLanguage.ts": {
-      "time": 1751901513721.9429,
-      "uuid": "290f6330-3789-4738-a324-70369ca98be5"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TablePromptWindow.ts": {
-      "time": 1751901513722.2532,
-      "uuid": "0e0091bc-db56-4a18-8669-334ddff61370"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TableRoleJob.ts": {
-      "time": 1751901513722.5325,
-      "uuid": "45753233-f907-41fd-952a-f40d7e31396b"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TableRoleLevelUp.ts": {
-      "time": 1751901513722.814,
-      "uuid": "f71b8a82-d129-4e56-80ab-16c0ba1ca8a8"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\gameview\\盖子.png.meta": {
+      "time": 1752646896139.0232
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize/bll/InitRes.ts": {
-      "time": 1751901513725.0857,
-      "uuid": "2ee0cf3e-ed1f-4414-a41b-f8e3e7f66964"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\gameview\\玻璃瓶底层.png.meta": {
+      "time": 1752646896204.2507
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize/view/Hot.ts": {
-      "time": 1751901513725.6265,
-      "uuid": "f63770a4-6dbf-4283-9476-ca015630e0af"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\gameview\\玻璃瓶顶层.png.meta": {
+      "time": 1752646896231.0674
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize/view/HotUpdate.ts": {
-      "time": 1751901513725.9224,
-      "uuid": "f64de890-2c08-4b87-91c6-a94a9a23da00"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\gameview\\盖子.png": {
+      "time": 1752646887618.1882,
+      "uuid": "160d51fe-7cc5-439d-b2e6-469d10b4131c"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize/view/LoadingViewComp.ts": {
-      "time": 1751901513726.5903,
-      "uuid": "92429ca4-4e7c-450a-b706-c96e7c2568e3"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\gameview\\玻璃瓶底层.png": {
+      "time": 1752646887113.6511,
+      "uuid": "0d1ca28a-d8b7-4e13-8006-3e001a475501"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/bll/RoleChangeJob.ts": {
-      "time": 1751901513734.176,
-      "uuid": "7ab8a7b3-4c1d-4650-8134-cc549b1bd814"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\gameview\\玻璃瓶顶层.png": {
+      "time": 1752646887540.471,
+      "uuid": "f3aa9fda-7b93-47de-9c7e-76a35b546861"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/bll/RoleUpgrade.ts": {
-      "time": 1751901513734.453,
-      "uuid": "7750b9a2-9bdc-408e-a020-aef84fe6c85e"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\item\\Item_ShowBall.prefab.meta": {
+      "time": 1752817640599.9158
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleEnum.ts": {
-      "time": 1751901513735.9722,
-      "uuid": "a8fd6149-fa4b-4b2c-83c0-c08b3813b9f7"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\item\\Item_ShowBall.prefab": {
+      "time": 1752822385400.641,
+      "uuid": "38827d2f-ebbc-449b-b648-bf32efbf9238"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleModelBaseComp.ts": {
-      "time": 1751901513736.5122,
-      "uuid": "26768529-f065-4dc3-949f-557d97725547"
+    "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item\\Item_ShowBall.ts.meta": {
+      "time": 1752817775775.5435
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleModelComp.ts": {
-      "time": 1751901513736.8206,
-      "uuid": "0b31330a-261d-4b13-a0d5-15d2727b1dbd"
+    "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item\\Item_ShowBall.ts": {
+      "time": 1752818003345.087,
+      "uuid": "9b448b57-2fa3-4273-90c9-a23db7820ef8"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleModelJobComp.ts": {
-      "time": 1751901513737.1753,
-      "uuid": "6414fcb5-5a65-4bb9-ab33-c3bf9a13ae3f"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\prefabs\\UI_Result.prefab.meta": {
+      "time": 1752823528684.5237
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleModelLevelComp.ts": {
-      "time": 1751901513737.514,
-      "uuid": "9e999472-6fac-4a5e-b72c-0e8f8501ed77"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\prefabs\\UI_Result.prefab": {
+      "time": 1752831121644.2312,
+      "uuid": "2bd21ac6-5ab8-4dd2-9171-96c52ffe1104"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewAnimator.ts": {
-      "time": 1751901513740.0688,
-      "uuid": "a1be2022-0f27-472d-97e6-d445ac3d0df8"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult.meta": {
+      "time": 1752823779993.4443
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewComp.ts": {
-      "time": 1751901513740.348,
-      "uuid": "60726b1a-adbb-480c-97cb-2c4fbbe7228b"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult": {
+      "time": 1752824607102.9014,
+      "uuid": "2388224a-beb2-4fc9-af85-36398e6368e7"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewController.ts": {
-      "time": 1751901513740.6287,
-      "uuid": "2a2ff264-d54f-4668-917b-09538e50fda2"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\home.png.meta": {
+      "time": 1752823927611.8784
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewInfoComp.ts": {
-      "time": 1751901513740.9229,
-      "uuid": "0f226e11-e1dd-4932-957f-38382114c904"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\home.png": {
+      "time": 1740625074000,
+      "uuid": "0e057f08-6d70-4106-b520-7d429cd705e7"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewLoader.ts": {
-      "time": 1751901513741.5254,
-      "uuid": "f8b091bb-afa5-4871-b9b7-6c939d412d7a"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\share.png.meta": {
+      "time": 1752823931813.2358
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/position/EcsPositionSystem.ts": {
-      "time": 1751901513720.4036,
-      "uuid": "b44c446b-ce5f-4079-ac42-269837dbf580"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\share.png": {
+      "time": 1740625084000,
+      "uuid": "4ea945f1-8d8a-4dc6-9e98-fef0fed1a567"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/position/MoveTo.ts": {
-      "time": 1751901513720.7246,
-      "uuid": "eb55eb50-dace-4e75-8965-3475c0b11835"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\win.png.meta": {
+      "time": 1752823933304.4512
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model/attribute/RoleNumeric.ts": {
-      "time": 1751901513738.6895,
-      "uuid": "55650efd-4f72-4da7-b265-76948eeeca63"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\win.png": {
+      "time": 1740625136000,
+      "uuid": "3656fbe0-51ec-4ed1-8425-dc3bf04fbb02"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model/attribute/RoleNumericMap.ts": {
-      "time": 1751901513739.0032,
-      "uuid": "e317e44c-d724-4c2d-b3ea-974afefcfbed"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\restart.png.meta": {
+      "time": 1752823935721.2751
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator/AnimationEventHandler.ts": {
-      "time": 1751901513742.0916,
-      "uuid": "f0c5a787-4c5e-41f5-aee1-83adad904a5e"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\restart.png": {
+      "time": 1740624658000,
+      "uuid": "28897d84-abd4-4336-b067-33406fa84442"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator/RoleStateAttack.ts": {
-      "time": 1751901513742.465,
-      "uuid": "f4792744-d3f9-4d49-8ee6-b0345898d205"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\next.png.meta": {
+      "time": 1752824114842.3086
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator/RoleStateDead.ts": {
-      "time": 1751901513742.777,
-      "uuid": "9ee69db5-1542-4ec8-9b17-5b1090d47cfb"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\next.png": {
+      "time": 1740625060000,
+      "uuid": "ec461641-32e0-4eea-9b66-04c1c59a0736"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator/RoleStateHit.ts": {
-      "time": 1751901513743.0522,
-      "uuid": "ea68bd21-e518-4c5c-9250-92430ce0b74c"
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\lose.png.meta": {
+      "time": 1752824607124.5315
     },
-    "/Users/coco/Documents/creator/slxxx/assets/res.meta": {
-      "time": 1751901513566.5889
+    "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\lose.png": {
+      "time": 1752823954909.0667,
+      "uuid": "c2ea86b1-56bf-4b5b-ac0d-d164583a5c42"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/resources.meta": {
-      "time": 1751901513631.284
+    "D:\\WorkSpace\\slxxx\\assets\\script\\game\\ui\\UI_Result.ts.meta": {
+      "time": 1752824660308.363
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script.meta": {
-      "time": 1751901513709.6047
+    "D:\\WorkSpace\\slxxx\\assets\\script\\game\\ui\\UI_Result.ts": {
+      "time": 1752830617539.2512,
+      "uuid": "a8e6aed0-b494-49c5-9ac1-4378b3239fa8"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game.meta": {
-      "time": 1751901513567.2324
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\prefab\\UI_Setting.prefab.meta": {
+      "time": 1752832688438.868
     },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home.meta": {
-      "time": 1751901513625.183
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\prefab\\UI_Setting.prefab": {
+      "time": 1752834658488.9507,
+      "uuid": "2ba740af-8ad1-407b-8f10-b86fe1b61db6"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/audios.meta": {
-      "time": 1751901513631.5256
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\bgBoard.png.meta": {
+      "time": 1752833057995.7603
     },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common.meta": {
-      "time": 1751901513644.0244
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\bgBoard.png": {
+      "time": 1752573747049.2722,
+      "uuid": "2e6be02e-a704-40f3-b517-25cf435ffca6"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/config.meta": {
-      "time": 1751901513653.0352
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\settingicon.png.meta": {
+      "time": 1752833062537.894
     },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/content.meta": {
-      "time": 1751901513655.1628
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\settingicon.png": {
+      "time": 1752573748152.6042,
+      "uuid": "6c8c32ca-5626-4386-9279-60ca29432cf6"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game.meta": {
-      "time": 1751901513661.7642
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\settingtittle.png.meta": {
+      "time": 1752833071512.502
     },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/gui.meta": {
-      "time": 1751901513690.4692
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\settingtittle.png": {
+      "time": 1752573748051.4614,
+      "uuid": "ef1dd531-973b-49ca-82ca-e8dd8d08395a"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language.meta": {
-      "time": 1751901513693.8386
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\off.png.meta": {
+      "time": 1752833074362.7825
     },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading.meta": {
-      "time": 1751901513700.6255
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\off.png": {
+      "time": 1752573748206.099,
+      "uuid": "e3cf9144-6c5e-4241-9aa4-ac1492bfdc4a"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/common.meta": {
-      "time": 1751901513711.2827
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\on.png.meta": {
+      "time": 1752833076350.2256
     },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game.meta": {
-      "time": 1751901513714.0312
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\on.png": {
+      "time": 1752573748248.8748,
+      "uuid": "8362e07a-e657-43b7-82b4-f42e40815b30"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img.meta": {
-      "time": 1751901513568.526
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\point.png.meta": {
+      "time": 1752834103823.3892
     },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/item.meta": {
-      "time": 1751901513618.6284
+    "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\point.png": {
+      "time": 1752573748004.157,
+      "uuid": "c92eedd4-e35c-4060-bdca-9bcbfd09347d"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/level.meta": {
-      "time": 1751901513622.699
+    "D:\\WorkSpace\\slxxx\\assets\\script\\commonscript.meta": {
+      "time": 1752834280379.3003
     },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/prefabs.meta": {
-      "time": 1751901513623.702
+    "D:\\WorkSpace\\slxxx\\assets\\script\\commonscript": {
+      "time": 1752834294075.795,
+      "uuid": "a7bdefba-5c2d-40b2-aeda-1a5d30047049"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/prefabs.meta": {
-      "time": 1751901513625.5327
+    "D:\\WorkSpace\\slxxx\\assets\\script\\commonscript\\UI_Setting.ts.meta": {
+      "time": 1752834294077.7935
     },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res.meta": {
-      "time": 1751901513626.8452
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/anim.meta": {
-      "time": 1751901513644.2769
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/prefab.meta": {
-      "time": 1751901513646.193
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/texture.meta": {
-      "time": 1751901513649.9446
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/config/game.meta": {
-      "time": 1751901513653.4639
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/content/role.meta": {
-      "time": 1751901513655.375
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/battle.meta": {
-      "time": 1751901513662.1545
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product.meta": {
-      "time": 1751901513665.0325
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/gui/prefab.meta": {
-      "time": 1751901513690.7146
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/json.meta": {
-      "time": 1751901513694.5007
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/spine.meta": {
-      "time": 1751901513696.057
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/texture.meta": {
-      "time": 1751901513697.6626
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading.meta": {
-      "time": 1751901513700.9912
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/prefab.meta": {
-      "time": 1751901513707.7402
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/account.meta": {
-      "time": 1751901513714.671
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common.meta": {
-      "time": 1751901513717.6416
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/demo.meta": {
-      "time": 1751901513723.12
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize.meta": {
-      "time": 1751901513724.0864
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/item.meta": {
-      "time": 1751901513727.234
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/level.meta": {
-      "time": 1751901513730.801
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/logic.meta": {
-      "time": 1751901513732.0671
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role.meta": {
-      "time": 1751901513732.9077
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/ui.meta": {
-      "time": 1751901513744.0828
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/bg.meta": {
-      "time": 1751901513569.3892
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board.meta": {
-      "time": 1751901513576.3564
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview.meta": {
-      "time": 1751901513603.9402
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites.meta": {
-      "time": 1751901513608.2007
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall.meta": {
-      "time": 1751901513627.4268
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/battle/animator.meta": {
-      "time": 1751901513662.7676
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/texture/en.meta": {
-      "time": 1751901513698.0645
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/texture/zh.meta": {
-      "time": 1751901513699.2512
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture.meta": {
-      "time": 1751901513701.3313
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/account/bll.meta": {
-      "time": 1751901513715.5303
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/account/model.meta": {
-      "time": 1751901513716.5012
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/config.meta": {
-      "time": 1751901513718.0396
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs.meta": {
-      "time": 1751901513719.7036
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/prompt.meta": {
-      "time": 1751901513721.0266
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/table.meta": {
-      "time": 1751901513721.7163
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize/bll.meta": {
-      "time": 1751901513724.8616
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize/view.meta": {
-      "time": 1751901513725.3733
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/bll.meta": {
-      "time": 1751901513733.8171
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model.meta": {
-      "time": 1751901513735.113
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view.meta": {
-      "time": 1751901513739.2715
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/position.meta": {
-      "time": 1751901513720.1821
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model/attribute.meta": {
-      "time": 1751901513738.3699
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator.meta": {
-      "time": 1751901513741.8594
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/Main.ts.meta": {
-      "time": 1751901513710.9036
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/common/EventName.ts.meta": {
-      "time": 1751901513712.1104
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/common/GameConfig.ts.meta": {
-      "time": 1751901513712.7805
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/common/PoolType.ts.meta": {
-      "time": 1751901513713.6414
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/common/SingletonMgr.ts.meta": {
-      "time": 1752578945175.7517
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/account/Account.ts.meta": {
-      "time": 1751901513715.0327
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/demo/Demo.ts.meta": {
-      "time": 1751901513723.803
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize/Initialize.ts.meta": {
-      "time": 1751901513724.6035
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_ElimLoc.ts.meta": {
-      "time": 1751901513728.226
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_Sprite.ts.meta": {
-      "time": 1751901513728.9546
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_bubble.ts.meta": {
-      "time": 1751901513729.5986
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/item/NewComponent.ts.meta": {
-      "time": 1751901513730.3784
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/level/Level1.ts.meta": {
-      "time": 1751901513731.716
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/logic/Logic_game.ts.meta": {
-      "time": 1751901513732.7583
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/Role.ts.meta": {
-      "time": 1751901513733.3525
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/RoleEvent.ts.meta": {
-      "time": 1751901513733.672
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/ui/LevelBase.ts.meta": {
-      "time": 1751901513745.275
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Game.ts.meta": {
-      "time": 1751901513746.2554
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/account/bll/AccountNetData.ts.meta": {
-      "time": 1751901513716.3171
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/account/model/AccountModelComp.ts.meta": {
-      "time": 1751901513717.1753
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameEvent.ts.meta": {
-      "time": 1751901513718.4026
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameResPath.ts.meta": {
-      "time": 1751901513718.7036
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameUIConfig.ts.meta": {
-      "time": 1751901513719.2603
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/SingletonModuleComp.ts.meta": {
-      "time": 1751901513720.0547
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/prompt/TipsManager.ts.meta": {
-      "time": 1751901513721.54
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TableLanguage.ts.meta": {
-      "time": 1751901513722.0964
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TablePromptWindow.ts.meta": {
-      "time": 1751901513722.3901
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TableRoleJob.ts.meta": {
-      "time": 1751901513722.6653
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TableRoleLevelUp.ts.meta": {
-      "time": 1751901513722.9575
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize/bll/InitRes.ts.meta": {
-      "time": 1751901513725.2322
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize/view/Hot.ts.meta": {
-      "time": 1751901513725.7678
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize/view/HotUpdate.ts.meta": {
-      "time": 1751901513726.06
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize/view/LoadingViewComp.ts.meta": {
-      "time": 1751901513726.7805
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/bll/RoleChangeJob.ts.meta": {
-      "time": 1751901513734.3164
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/bll/RoleUpgrade.ts.meta": {
-      "time": 1751901513734.5874
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleEnum.ts.meta": {
-      "time": 1751901513736.1074
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleModelBaseComp.ts.meta": {
-      "time": 1751901513736.6558
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleModelComp.ts.meta": {
-      "time": 1751901513737.016
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleModelJobComp.ts.meta": {
-      "time": 1751901513737.3345
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleModelLevelComp.ts.meta": {
-      "time": 1751901513737.749
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewAnimator.ts.meta": {
-      "time": 1751901513740.212
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewComp.ts.meta": {
-      "time": 1751901513740.4836
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewController.ts.meta": {
-      "time": 1751901513740.7832
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewInfoComp.ts.meta": {
-      "time": 1751901513741.0557
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewLoader.ts.meta": {
-      "time": 1751901513741.7136
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/position/EcsPositionSystem.ts.meta": {
-      "time": 1751901513720.555
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/position/MoveTo.ts.meta": {
-      "time": 1751901513720.8745
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model/attribute/RoleNumeric.ts.meta": {
-      "time": 1751901513738.8474
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/model/attribute/RoleNumericMap.ts.meta": {
-      "time": 1751901513739.144
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator/AnimationEventHandler.ts.meta": {
-      "time": 1751901513742.2522
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator/RoleStateAttack.ts.meta": {
-      "time": 1751901513742.6301
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator/RoleStateDead.ts.meta": {
-      "time": 1751901513742.916
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator/RoleStateHit.ts.meta": {
-      "time": 1751901513743.1982
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/main.scene": {
-      "time": 1751901513565.792,
-      "uuid": "ba0b085f-f8d5-40b0-9964-2fd25728d707"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/config.json": {
-      "time": 1751901513652.7585,
-      "uuid": "0f8f84c7-5a96-49fe-a127-f66d9c90c822"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/project.manifest": {
-      "time": 1751901513708.7668,
-      "uuid": "acbe03ba-4e92-43cf-a521-c5337c12e38b"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/version.manifest": {
-      "time": 1751901513709.2607,
-      "uuid": "4eada1a4-cb98-4e24-ba67-fa8126531d52"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/audios/Gravel.mp3": {
-      "time": 1751901513631.8215,
-      "uuid": "b389ba94-1b8c-4e51-84c4-0ae55a3d5c99"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/audios/nocturne.mp3": {
-      "time": 1751901513642.5352,
-      "uuid": "d0d4d969-8db9-4024-86e4-527d8b354ead"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble.prefab": {
-      "time": 1751901513619.693,
-      "uuid": "676638cb-c994-4357-8225-3fd047e75c9d"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble2.prefab": {
-      "time": 1751901513620.67,
-      "uuid": "d60292a8-42a5-4061-8ba1-792f519bc1a5"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_ElimLoc.prefab": {
-      "time": 1751901513621.3074,
-      "uuid": "6e960038-9228-44ab-a8bc-27dce6f05867"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Sprite.prefab": {
-      "time": 1751901513621.9055,
-      "uuid": "07fcd790-0e57-428e-8e81-2c0e43ee5e02"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/level/level1.prefab": {
-      "time": 1752578945141.4272,
-      "uuid": "f3c1a152-5d73-4a05-9a74-6d2c7e6e6a92"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/prefabs/UI_Game.prefab": {
-      "time": 1752578945141.9795,
-      "uuid": "f7cacafc-a860-4b44-97e3-713c6f11b70f"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/prefabs/UI_Hall.prefab": {
-      "time": 1752578945142.3538,
-      "uuid": "8d21798c-ac22-478f-8f1d-b28b91248187"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/anim/button_scale_end.anim": {
-      "time": 1751901513644.7417,
-      "uuid": "0430e564-9665-435e-9895-7b8e19fcb0b9"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/anim/button_scale_start.anim": {
-      "time": 1751901513645.2222,
-      "uuid": "99c3c7ad-3086-4333-81e6-19b82da0c89d"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/anim/notify.anim": {
-      "time": 1751901513645.7822,
-      "uuid": "4cecde51-d46d-4b20-b02e-e58f063ec56f"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/alert.prefab": {
-      "time": 1751901513646.5488,
-      "uuid": "51127053-183b-41dc-b9d5-de54f6774526"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/confirm.prefab": {
-      "time": 1751901513647.5696,
-      "uuid": "b2c7551a-2cd9-4ef0-beef-fdce5988ff03"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/mask.prefab": {
-      "time": 1751901513648.629,
-      "uuid": "142393a8-2641-4775-a79c-cbfe1bd9e5ca"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/notify.prefab": {
-      "time": 1751901513649.067,
-      "uuid": "80f1f6cc-e3c7-4c99-8b81-1083aa66330a"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/wait.prefab": {
-      "time": 1751901513649.4407,
-      "uuid": "9498d064-7cb5-4005-b470-3af693c28cc7"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/texture/auto-atlas.pac": {
-      "time": 1751901513650.2205,
-      "uuid": "9fa4ce44-23c1-4a20-9b6c-29623ff951af"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/texture/bg_window.png": {
-      "time": 1751901513650.7925,
-      "uuid": "f9cfbca9-9f35-4dda-8925-64e34e6e9802"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/texture/btn_ok.png": {
-      "time": 1751901513651.125,
-      "uuid": "56a0bfc3-686d-4e85-bb26-5f5a6855ae06"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/texture/loading.png": {
-      "time": 1751901513651.6782,
-      "uuid": "06942a20-0474-4385-9a85-293366d2473e"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/texture/toast.png": {
-      "time": 1751901513652.1492,
-      "uuid": "ef58b575-d5bd-4b6b-ac05-6364e90ff8fc"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/config/game/Language.json": {
-      "time": 1751901513653.7017,
-      "uuid": "b92e9be8-b6df-4e15-8b4b-16326a243229"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/config/game/NetCode.json": {
-      "time": 1751901513653.9841,
-      "uuid": "632275d6-db6d-4335-9d55-31da137fb8f6"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/config/game/PromptWindow.json": {
-      "time": 1751901513654.2483,
-      "uuid": "f563a1f3-e357-40cf-9fdb-28ad8b1b1d1d"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/config/game/RoleJob.json": {
-      "time": 1751901513654.5198,
-      "uuid": "ff18f0c9-550b-4e48-aca8-d37fe1d2b510"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/config/game/RoleLevelUp.json": {
-      "time": 1751901513654.8525,
-      "uuid": "11a2f047-e929-4f50-8df1-d31311013e88"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/content/role/model1.atlas": {
-      "time": 1751901513655.6084,
-      "uuid": "34c4dead-1166-4a46-ab10-efba80c0e2ed"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/content/role/model1.json": {
-      "time": 1751901513657.327,
-      "uuid": "04254b30-9771-4e13-b7cc-888a0f812a1d"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/content/role/model1.png": {
-      "time": 1751901513661.3657,
-      "uuid": "f1358af2-8b3d-4816-ae38-bc2a2d38105f"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/battle/role.prefab": {
-      "time": 1751901513664.0095,
-      "uuid": "6b14b71e-74ef-4af5-9375-546472b45751"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-guide.png": {
-      "time": 1751901513665.7366,
-      "uuid": "225a80ed-d82f-416a-900d-438675d18170"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-hot-update.png": {
-      "time": 1751901513669.1482,
-      "uuid": "d3de4991-3456-4787-8186-1b548039579c"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-moba.png": {
-      "time": 1751901513671.6367,
-      "uuid": "6c1b17dd-cee8-411b-a947-91300be76807"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-net.png": {
-      "time": 1751901513672.657,
-      "uuid": "4b10079c-763d-40a9-b288-199e0a08bbef"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-rpg-player2d.png": {
-      "time": 1751901513676.3843,
-      "uuid": "0e3767b1-41b1-4dd6-ba8e-9afac0027ca5"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-rpg-player3d.png": {
-      "time": 1751901513679.2253,
-      "uuid": "d034d979-447a-4772-9c6f-670cf9ad8e8d"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-tiledmap.png": {
-      "time": 1751901513681.5337,
-      "uuid": "dda672ed-158b-414d-96e3-07e5cd5aca1e"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-turn-battle.png": {
-      "time": 1751901513683.732,
-      "uuid": "85df24a3-5dd8-4e14-a427-060b2e841f53"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-tutorial.png": {
-      "time": 1751901513687.1045,
-      "uuid": "3f3e5a01-8a46-4aec-affb-e23d403fc166"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-war-chess.png": {
-      "time": 1751901513689.7605,
-      "uuid": "0caa8593-eab0-4c16-9262-edb4f671bada"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/gui/prefab/demo.prefab": {
-      "time": 1751901513691.5557,
-      "uuid": "5b6511a4-181b-4c81-9f9c-51e4c21b4d64"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/gui/prefab/role_info.prefab": {
-      "time": 1751901513692.6167,
-      "uuid": "5d143d96-858f-4478-8bb4-f8279e87b509"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/gui/prefab/role_info_base.prefab": {
-      "time": 1751901513693.2,
-      "uuid": "3ca889da-d664-4591-a123-063073c6609b"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/json/en.json": {
-      "time": 1751901513695.0645,
-      "uuid": "2c0f4643-d84a-49b9-9069-8efe9434304c"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/json/zh.json": {
-      "time": 1751901513695.5535,
-      "uuid": "f39d9bde-aff1-4255-846f-cbc4169d5d45"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/prefab/loading.prefab": {
-      "time": 1752582213602.458,
-      "uuid": "b3142304-c27f-4492-b94f-551d154a2bf4"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/bg/玩法界面.jpg": {
-      "time": 1751901513572.5437,
-      "uuid": "cc6091db-de4f-4b2f-9d5c-b93e54afa396"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/bg/背景.png": {
-      "time": 1751901513574.8115,
-      "uuid": "d7f2440f-8432-4240-863a-65b8c57b61a3"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/三角 .png": {
-      "time": 1751901513577.4167,
-      "uuid": "2c3fd8e1-0e86-46dd-9031-13becc03a25a"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/五边形.png": {
-      "time": 1751901513579.4834,
-      "uuid": "ef93b588-7b7d-4092-8da0-0dcbcb79d90c"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/六边形.png": {
-      "time": 1751901513582.1335,
-      "uuid": "6fe50622-a304-487b-bf56-b91b71c1c5ac"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/十字.png": {
-      "time": 1751901513584.2307,
-      "uuid": "e8e4f18c-a2a2-44fd-941b-c1f1b8d1038e"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/叶形.png": {
-      "time": 1751901513585.9795,
-      "uuid": "7c995ac2-5c2f-411f-a83f-886b32907143"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/圆三角.png": {
-      "time": 1751901513588.3,
-      "uuid": "fd70ef7e-d8df-43bb-b203-8cbab497d37e"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/大圆.png": {
-      "time": 1751901513590.5505,
-      "uuid": "5f91aba1-d62d-4c7a-86dd-6cb316a5b8c2"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/大方.png": {
-      "time": 1751901513592.7878,
-      "uuid": "df56ce9f-8db8-4cba-b209-e61eb73ad6af"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小六边形 .png": {
-      "time": 1751901513594.098,
-      "uuid": "9f46bf23-3216-4fa8-a8f6-d2c904505771"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小圆.png": {
-      "time": 1751901513595.407,
-      "uuid": "c8124c19-de6e-43d3-b0fa-8ca11e59d768"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小方.png": {
-      "time": 1751901513596.4946,
-      "uuid": "e647d986-d04d-41c0-a753-f2efec0da06d"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小矩形.png": {
-      "time": 1751901513597.9636,
-      "uuid": "a0bc00f7-3370-43c2-9857-95be3ec299ad"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/短条.png": {
-      "time": 1751901513598.8535,
-      "uuid": "855329fb-4a4a-4d2d-a0e1-7e8b35af2dec"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/等边三角.png": {
-      "time": 1751901513600.186,
-      "uuid": "64d76972-982e-4932-908d-725bd48394c9"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/长条.png": {
-      "time": 1751901513601.5046,
-      "uuid": "97e6190f-3252-4c27-b22d-34421dc145f2"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/骨头.png": {
-      "time": 1751901513603.0154,
-      "uuid": "21bac4e0-e392-4076-80e8-74592fd549be"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/downleave.png": {
-      "time": 1751901513604.792,
-      "uuid": "674fe510-87a8-4254-b119-8d109a52c330"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/upleave.png": {
-      "time": 1751901513605.6428,
-      "uuid": "e10b3a34-0806-440f-9e9b-d840d9379e04"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/中间树枝.png": {
-      "time": 1751901513606.6333,
-      "uuid": "78918019-2889-4697-ba51-e41a45272b87"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/小树枝.png": {
-      "time": 1751901513607.509,
-      "uuid": "ebe0e99b-9be5-4399-891e-e88d1e73c1b7"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/橙色.png": {
-      "time": 1751901513608.8127,
-      "uuid": "c6a29d6c-15d3-45c3-970e-5e88f8245ee0"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/粉色.png": {
-      "time": 1751901513610.0112,
-      "uuid": "13d831de-ebc0-4b05-a371-acd1b284077f"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/紫色.png": {
-      "time": 1751901513611.1768,
-      "uuid": "ccde2d1c-eba7-4710-8568-42b67859b501"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/红色.png": {
-      "time": 1751901513612.3499,
-      "uuid": "86a9be25-5a70-4e5e-857d-7888cdc32d92"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/绿色.png": {
-      "time": 1751901513613.2336,
-      "uuid": "6a673a45-e7ba-4f8e-8ac0-c91148fd4483"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/蓝紫.png": {
-      "time": 1751901513614.3533,
-      "uuid": "e285c77b-9cc9-444e-bc8a-474b4791fb26"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/蓝色.png": {
-      "time": 1751901513615.4927,
-      "uuid": "ee0fcb67-7665-404e-a8eb-a89839ac05c0"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/褐色.png": {
-      "time": 1751901513616.4521,
-      "uuid": "4f7d130b-ed9b-435d-853a-d89b86fb1dce"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/金色.png": {
-      "time": 1751901513617.5896,
-      "uuid": "087776d6-a9dc-4552-9a17-d92932abd1a4"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面.jpg": {
-      "time": 1752578945146.1448,
-      "uuid": "8dd73b34-1eb8-4902-b2a1-79f5775ec837"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面背景.png": {
-      "time": 1752578945148.5332,
-      "uuid": "5265b7e8-d91e-4e82-86ec-79a570bc7b3e"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/关闭按钮.png": {
-      "time": 1752578945149.084,
-      "uuid": "1d790f5d-14d4-46f2-83cd-5e33655d7b1f"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/再邀请   个新人可获得奖励.png": {
-      "time": 1752578945149.583,
-      "uuid": "56b5fd9e-3fca-4d6d-9a39-176cb9bc11bd"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/分享.png": {
-      "time": 1752578945150.1016,
-      "uuid": "8a7b1fbc-70b8-4533-92bc-7a347c7c4d8c"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/刷新按钮.png": {
-      "time": 1752578945150.492,
-      "uuid": "4f585bab-c2b1-4cc5-a1d1-d74d607f4f35"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/前往收藏 按钮.png": {
-      "time": 1752578945150.9924,
-      "uuid": "58025878-336c-4805-aa98-b17c24478513"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/好友排行榜背景.png": {
-      "time": 1752578945151.5579,
-      "uuid": "95134a45-4d77-48b1-9ce6-4d0bed31d4fe"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/小界面背景板.png": {
-      "time": 1752578945152.0593,
-      "uuid": "3278879e-1c2b-40b1-a4de-1fb2a1cf897d"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/广告跳过券x3.png": {
-      "time": 1752578945152.4673,
-      "uuid": "cee92033-35d8-4c6c-be9a-7b2257004d45"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/开始游戏.png": {
-      "time": 1752578945152.8672,
-      "uuid": "8ce6a251-6b90-48fb-8111-7cdcc2430090"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜.png": {
-      "time": 1752578945153.246,
-      "uuid": "411828d7-e849-428a-a8b4-831701d50818"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜三以后.png": {
-      "time": 1752578945153.7068,
-      "uuid": "540a159b-872b-4e5c-9300-eb59871868d1"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜小框.png": {
-      "time": 1752578945154.2485,
-      "uuid": "d8e4a331-c680-465a-9704-bafbf37ae810"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜第一.png": {
-      "time": 1752578945154.6016,
-      "uuid": "34240244-49c9-4647-aa81-c4e89d75e54f"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜第三.png": {
-      "time": 1752578945155.0278,
-      "uuid": "7623c2ab-4025-48cc-a03c-4103291b1dd6"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜第二.png": {
-      "time": 1752578945155.5857,
-      "uuid": "9f78503b-dbf9-4ca2-a038-542b495d5a45"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏有奖 字.png": {
-      "time": 1752578945156.0002,
-      "uuid": "1bfecaca-b20f-436b-85a2-268f4b571fe3"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏有礼.png": {
-      "time": 1752578945156.4836,
-      "uuid": "55d691b6-7d76-4dbd-9def-0963d24c3156"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏示意图.png": {
-      "time": 1752578945156.9836,
-      "uuid": "1ae2ecfc-184c-4948-bf34-9fb751440f23"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收集精灵.png": {
-      "time": 1752578945157.801,
-      "uuid": "fbeca3b7-60bf-4937-afc3-788f0a5114c3"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/更多玩法.png": {
-      "time": 1752578945158.4407,
-      "uuid": "6313fa18-19bc-43dc-8823-f99663602e41"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/游戏圈.png": {
-      "time": 1752578945159.0981,
-      "uuid": "061aaec6-48cd-4b79-ac6d-48ec54f4ed90"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/炫耀一下按钮.png": {
-      "time": 1752578945159.7634,
-      "uuid": "cb30f393-54ad-465d-85f0-3d9905b0972b"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置 圆点.png": {
-      "time": 1752578945160.2144,
-      "uuid": "d2284872-cbec-4219-920f-0bd4772144a2"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置 字.png": {
-      "time": 1752578945160.8713,
-      "uuid": "be07fa78-dec8-42f5-8f81-d341297d24c2"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置.png": {
-      "time": 1752578945161.6072,
-      "uuid": "bd0f072f-a0ce-4128-9b23-74c9b9616a57"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置图标.png": {
-      "time": 1752578945162.1453,
-      "uuid": "a9b15668-f2b6-437a-a92d-4ccaf6376eab"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置条关闭.png": {
-      "time": 1752578945162.6511,
-      "uuid": "1019d6ee-fa68-48db-bd0e-42d693afc1b4"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置条开启.png": {
-      "time": 1752578945163.1882,
-      "uuid": "a7ce4b9e-1ce5-401a-8b52-91b69431cbc9"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/邀请奖励小框.png": {
-      "time": 1752578945163.6614,
-      "uuid": "67d283b9-6bde-4674-96d2-57d9cca28c63"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/邀请好友按钮.png": {
-      "time": 1752578945164.2332,
-      "uuid": "6c97c3c3-2e29-4f9f-8f06-525507b84fd0"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/邀请有礼 字.png": {
-      "time": 1752578945164.8845,
-      "uuid": "724d2c83-672a-46af-946b-0315614093c4"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/battle/animator/role.json": {
-      "time": 1751901513663.0176,
-      "uuid": "6ee5f40e-b1b2-47a9-b428-4147a1bd955a"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/battle/animator/role_edit.json": {
-      "time": 1751901513663.3142,
-      "uuid": "98a3dad2-3c6c-48ba-a625-1f065ef308cd"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/texture/en/image.jpg": {
-      "time": 1751901513698.4087,
-      "uuid": "3d5b607a-face-426b-8200-acf8384108db"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/texture/zh/image.jpg": {
-      "time": 1751901513699.6064,
-      "uuid": "a65eaaec-d315-4134-a79e-23bb817d1939"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bar.png": {
-      "time": 1752578945165.7725,
-      "uuid": "dd59fa4d-a317-4056-a059-cd0018c54b29"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bar0.png": {
-      "time": 1752578945166.717,
-      "uuid": "a307ad99-14d9-4003-8aa5-15bbc1c91144"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bar1.png": {
-      "time": 1752578945167.315,
-      "uuid": "a3daa1e0-6355-4a5d-86ca-f1471f9943c7"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/barbg.png": {
-      "time": 1752578945168.2195,
-      "uuid": "3d3ee03a-bff1-4a4c-8542-bbc343bf823e"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/barin.png": {
-      "time": 1752578945168.698,
-      "uuid": "13f3891e-abb2-4ae8-bd9c-e2e3ea853ded"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bg.png": {
-      "time": 1752578945171.4785,
-      "uuid": "3c3258c1-4469-4e53-83db-bcc8da54c65d"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/fj.png": {
-      "time": 1752578945172.275,
-      "uuid": "fa1841c7-1a83-4db2-930d-d6c18d813742"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/icon_loading_bar.png": {
-      "time": 1751901513705.0767,
-      "uuid": "1ac049d7-c899-492a-89a7-4e8d85ce4cb1"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/panel_loading_bottom_frame.png": {
-      "time": 1751901513707.2756,
-      "uuid": "a2001856-24f5-4ac7-9309-1207a3210cd8"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/tittle.png": {
-      "time": 1752578945172.9695,
-      "uuid": "12489764-8c0e-4de6-9b05-2cd3698e1279"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/zg.png": {
-      "time": 1752578945173.7317,
-      "uuid": "57dbf903-e859-49a6-b728-e93f75bb2293"
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/main.scene.meta": {
-      "time": 1751901513566.027
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/config.json.meta": {
-      "time": 1751901513652.9065
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/version.manifest.meta": {
-      "time": 1751901513709.4304
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/project.manifest.meta": {
-      "time": 1751901513709.0771
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble.prefab.meta": {
-      "time": 1751901513620.2388
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble2.prefab.meta": {
-      "time": 1751901513620.9604
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_ElimLoc.prefab.meta": {
-      "time": 1751901513621.5933
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/audios/Gravel.mp3.meta": {
-      "time": 1751901513633.856
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Sprite.prefab.meta": {
-      "time": 1751901513622.192
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/level/level1.prefab.meta": {
-      "time": 1751901513623.4133
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/prefabs/UI_Hall.prefab.meta": {
-      "time": 1751901513626.5476
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/prefabs/UI_Game.prefab.meta": {
-      "time": 1751901513624.8862
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/audios/nocturne.mp3.meta": {
-      "time": 1751901513643.3694
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/anim/button_scale_end.anim.meta": {
-      "time": 1751901513644.923
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/anim/button_scale_start.anim.meta": {
-      "time": 1751901513645.5867
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/alert.prefab.meta": {
-      "time": 1751901513646.8164
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/confirm.prefab.meta": {
-      "time": 1751901513647.8567
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/anim/notify.anim.meta": {
-      "time": 1751901513646.0356
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/mask.prefab.meta": {
-      "time": 1751901513648.8357
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/texture/auto-atlas.pac.meta": {
-      "time": 1751901513650.5947
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/notify.prefab.meta": {
-      "time": 1751901513649.2249
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/wait.prefab.meta": {
-      "time": 1751901513649.5957
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/config/game/Language.json.meta": {
-      "time": 1751901513653.853
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/config/game/NetCode.json.meta": {
-      "time": 1751901513654.1152
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/texture/bg_window.png.meta": {
-      "time": 1751901513650.9697
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/config/game/PromptWindow.json.meta": {
-      "time": 1751901513654.3862
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/texture/btn_ok.png.meta": {
-      "time": 1751901513651.5046
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/texture/loading.png.meta": {
-      "time": 1751901513651.8367
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/common/texture/toast.png.meta": {
-      "time": 1751901513652.3032
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/config/game/RoleJob.json.meta": {
-      "time": 1751901513654.6594
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/config/game/RoleLevelUp.json.meta": {
-      "time": 1751901513655.01
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/content/role/model1.atlas.meta": {
-      "time": 1751901513655.7546
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/battle/role.prefab.meta": {
-      "time": 1751901513664.377
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/content/role/model1.json.meta": {
-      "time": 1751901513657.8887
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/content/role/model1.png.meta": {
-      "time": 1751901513661.6023
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-guide.png.meta": {
-      "time": 1751901513666.4294
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-net.png.meta": {
-      "time": 1751901513673.1875
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-moba.png.meta": {
-      "time": 1751901513672.114
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-hot-update.png.meta": {
-      "time": 1751901513669.8354
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-rpg-player3d.png.meta": {
-      "time": 1751901513680.2493
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-tiledmap.png.meta": {
-      "time": 1751901513682.0476
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-rpg-player2d.png.meta": {
-      "time": 1751901513677.1125
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-turn-battle.png.meta": {
-      "time": 1751901513685.5564
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-tutorial.png.meta": {
-      "time": 1751901513687.7144
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/gui/prefab/demo.prefab.meta": {
-      "time": 1751901513692.2634
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/gui/prefab/role_info_base.prefab.meta": {
-      "time": 1751901513693.573
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/gui/prefab/role_info.prefab.meta": {
-      "time": 1751901513692.9028
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/json/en.json.meta": {
-      "time": 1751901513695.3115
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/json/zh.json.meta": {
-      "time": 1751901513695.7952
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/prefab/loading.prefab.meta": {
-      "time": 1751901513708.3604
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-war-chess.png.meta": {
-      "time": 1751901513690.2898
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/三角 .png.meta": {
-      "time": 1751901513578.155
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/五边形.png.meta": {
-      "time": 1751901513580.2703
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/bg/背景.png.meta": {
-      "time": 1751901513575.9426
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/bg/玩法界面.jpg.meta": {
-      "time": 1751901513573.1191
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/六边形.png.meta": {
-      "time": 1751901513583.3162
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/十字.png.meta": {
-      "time": 1751901513584.7527
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/叶形.png.meta": {
-      "time": 1751901513586.7476
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/圆三角.png.meta": {
-      "time": 1751901513589.0813
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/大圆.png.meta": {
-      "time": 1751901513591.3792
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/大方.png.meta": {
-      "time": 1751901513593.3213
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小六边形 .png.meta": {
-      "time": 1751901513594.5537
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小圆.png.meta": {
-      "time": 1751901513595.775
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小矩形.png.meta": {
-      "time": 1751901513598.392
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小方.png.meta": {
-      "time": 1751901513597.2021
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/短条.png.meta": {
-      "time": 1751901513599.348
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/等边三角.png.meta": {
-      "time": 1751901513600.6777
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/长条.png.meta": {
-      "time": 1751901513602.3306
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/骨头.png.meta": {
-      "time": 1751901513603.5525
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/downleave.png.meta": {
-      "time": 1751901513605.1636
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/upleave.png.meta": {
-      "time": 1751901513605.9785
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/中间树枝.png.meta": {
-      "time": 1751901513607.0256
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/小树枝.png.meta": {
-      "time": 1751901513607.8477
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/粉色.png.meta": {
-      "time": 1751901513610.5134
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/橙色.png.meta": {
-      "time": 1751901513609.1633
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/紫色.png.meta": {
-      "time": 1751901513611.6973
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/红色.png.meta": {
-      "time": 1751901513612.6938
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/绿色.png.meta": {
-      "time": 1751901513613.5488
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/蓝紫.png.meta": {
-      "time": 1751901513614.8684
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/蓝色.png.meta": {
-      "time": 1751901513615.8103
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/褐色.png.meta": {
-      "time": 1751901513617.059
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/金色.png.meta": {
-      "time": 1751901513618.1165
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/关闭按钮.png.meta": {
-      "time": 1752578945149.3257
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/再邀请   个新人可获得奖励.png.meta": {
-      "time": 1752578945149.814
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面背景.png.meta": {
-      "time": 1752578945148.9048
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/分享.png.meta": {
-      "time": 1752578945150.2812
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面.jpg.meta": {
-      "time": 1752578945147.4004
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/刷新按钮.png.meta": {
-      "time": 1752578945150.6777
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/前往收藏 按钮.png.meta": {
-      "time": 1752578945151.1804
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/好友排行榜背景.png.meta": {
-      "time": 1752578945151.8186
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/小界面背景板.png.meta": {
-      "time": 1752578945152.2524
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/广告跳过券x3.png.meta": {
-      "time": 1752578945152.6497
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/开始游戏.png.meta": {
-      "time": 1752578945153.0415
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜.png.meta": {
-      "time": 1752578945153.4487
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜三以后.png.meta": {
-      "time": 1752578945153.989
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜小框.png.meta": {
-      "time": 1752578945154.434
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜第一.png.meta": {
-      "time": 1752578945154.7742
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜第三.png.meta": {
-      "time": 1752578945155.3079
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜第二.png.meta": {
-      "time": 1752578945155.7832
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏有奖 字.png.meta": {
-      "time": 1752578945156.1973
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏有礼.png.meta": {
-      "time": 1752578945156.6655
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏示意图.png.meta": {
-      "time": 1752578945157.2483
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收集精灵.png.meta": {
-      "time": 1752578945158.0435
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/更多玩法.png.meta": {
-      "time": 1752578945158.749
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/游戏圈.png.meta": {
-      "time": 1752578945159.3894
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/炫耀一下按钮.png.meta": {
-      "time": 1752578945159.9807
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置 圆点.png.meta": {
-      "time": 1752578945160.4705
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置 字.png.meta": {
-      "time": 1752578945161.2515
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置.png.meta": {
-      "time": 1752578945161.8772
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置图标.png.meta": {
-      "time": 1752578945162.399
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置条关闭.png.meta": {
-      "time": 1752578945162.9192
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置条开启.png.meta": {
-      "time": 1752578945163.4263
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/battle/animator/role.json.meta": {
-      "time": 1751901513663.1733
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/game/battle/animator/role_edit.json.meta": {
-      "time": 1751901513663.4539
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/邀请奖励小框.png.meta": {
-      "time": 1752578945163.9219
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/邀请好友按钮.png.meta": {
-      "time": 1752578945164.5496
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/邀请有礼 字.png.meta": {
-      "time": 1752578945165.2068
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/texture/en/image.jpg.meta": {
-      "time": 1751901513698.8003
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/language/texture/zh/image.jpg.meta": {
-      "time": 1751901513699.8281
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bar.png.meta": {
-      "time": 1752578945166.35
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bar0.png.meta": {
-      "time": 1752578945167.045
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bar1.png.meta": {
-      "time": 1752578945167.5452
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/barin.png.meta": {
-      "time": 1752578945168.932
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/barbg.png.meta": {
-      "time": 1752578945168.467
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/fj.png.meta": {
-      "time": 1752578945172.5457
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/icon_loading_bar.png.meta": {
-      "time": 1751901513707.0408
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/panel_loading_bottom_frame.png.meta": {
-      "time": 1751901513707.488
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/tittle.png.meta": {
-      "time": 1752578945173.2908
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/zg.png.meta": {
-      "time": 1752578945174.0105
-    },
-    "/Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bg.png.meta": {
-      "time": 1752578945172.0098
+    "D:\\WorkSpace\\slxxx\\assets\\script\\commonscript\\UI_Setting.ts": {
+      "time": 1752834446369.3955,
+      "uuid": "61a46962-46a6-4ee4-acc8-42d844961faf"
     }
   },
   "missing": {
@@ -4648,6 +3066,76 @@
       "path": "D:\\WorkSpace\\slxxx\\assets\\resources\\loading\\loading\\texture\\载入条背景.png",
       "time": 1752544606948.2346,
       "removeTime": 1752544851429
+    },
+    "b39dd548-e26b-4f60-b782-64cf9569428d": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\game\\layer",
+      "time": 1752823349979.3374,
+      "removeTime": 1752823358670
+    },
+    "0e057f08-6d70-4106-b520-7d429cd705e7": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\主页.png",
+      "time": 1740625074000,
+      "removeTime": 1752823927596
+    },
+    "4ea945f1-8d8a-4dc6-9e98-fef0fed1a567": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\分享.png",
+      "time": 1740625084000,
+      "removeTime": 1752823931799
+    },
+    "3656fbe0-51ec-4ed1-8425-dc3bf04fbb02": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\胜利.png",
+      "time": 1740625136000,
+      "removeTime": 1752823933284
+    },
+    "28897d84-abd4-4336-b067-33406fa84442": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\重开.png",
+      "time": 1740624658000,
+      "removeTime": 1752823935683
+    },
+    "ec461641-32e0-4eea-9b66-04c1c59a0736": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\下一关.png",
+      "time": 1740625060000,
+      "removeTime": 1752824114824
+    },
+    "94d549a6-143a-4c3c-a21d-12052e861434": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\MOEY%MP$_DIM0X}@VG1AK9O.png",
+      "time": 1740625046000,
+      "removeTime": 1752824182524
+    },
+    "c2ea86b1-56bf-4b5b-ac0d-d164583a5c42": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\res\\game\\img\\uiresult\\失败.png",
+      "time": 1752823954909.0667,
+      "removeTime": 1752824607105
+    },
+    "2e6be02e-a704-40f3-b517-25cf435ffca6": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\小界面背景板.png",
+      "time": 1752573747049.2722,
+      "removeTime": 1752833057977
+    },
+    "6c8c32ca-5626-4386-9279-60ca29432cf6": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\设置图标.png",
+      "time": 1752573748152.6042,
+      "removeTime": 1752833062518
+    },
+    "ef1dd531-973b-49ca-82ca-e8dd8d08395a": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\设置 字.png",
+      "time": 1752573748051.4614,
+      "removeTime": 1752833071498
+    },
+    "e3cf9144-6c5e-4241-9aa4-ac1492bfdc4a": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\设置条关闭.png",
+      "time": 1752573748206.099,
+      "removeTime": 1752833074349
+    },
+    "8362e07a-e657-43b7-82b4-f42e40815b30": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\设置条开启.png",
+      "time": 1752573748248.8748,
+      "removeTime": 1752833076336
+    },
+    "c92eedd4-e35c-4060-bdca-9bcbfd09347d": {
+      "path": "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\设置 圆点.png",
+      "time": 1752573748004.157,
+      "removeTime": 1752834103810
     }
   }
 }

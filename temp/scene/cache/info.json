@@ -1,9 +1,11 @@
 {
     "systemInfo": {
         "arch": "x64",
-        "cpu": "Intel(R) Core(TM) i5-8257U CPU @ 1.40GHz",
-        "version": "Darwin Kernel Version 24.4.0: Fri Apr 11 18:28:23 PDT 2025; root:xnu-11417.101.15~117/RELEASE_X86_64"
+        "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+        "version": "Windows 11 Home China"
     },
-    "sceneListMap": {},
-    "deviceMd5": "d6eb0e533350986ae9c3a7085bb89eab"
+    "sceneListMap": {
+        "ba0b085f-f8d5-40b0-9964-2fd25728d707": "D:\\WorkSpace\\slxxx\\assets\\main.scene"
+    },
+    "deviceMd5": "d0a61475570ee01829e9d3894a0867f4"
 }

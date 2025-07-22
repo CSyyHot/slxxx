@@ -1,43 +1,882 @@
-7-15-2025 20:22:38 - log: Load engine in /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine
-7-15-2025 20:22:39 - log: Profile changed: engine (modules.includeModules: 2d,animation,audio,base,custom-pipeline,dragon-bones,gfx-webgl,intersection-2d,particle-2d,profiler,spine,tween,ui,video)
-7-15-2025 20:22:39 - log: Register native engine in /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/native
-7-15-2025 20:22:39 - log: Request namespace: device-list
-7-15-2025 20:22:45 - error: The plug-in main process failed to load. Error: Cannot find module 'axios'
+2025-7-15 17:49:02 - log: Load engine in C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine
+2025-7-15 17:49:03 - log: Profile changed: engine (modules.includeModules: 2d,animation,audio,base,custom-pipeline,dragon-bones,gfx-webgl,intersection-2d,particle-2d,profiler,spine,tween,ui,video)
+2025-7-15 17:49:03 - log: Register native engine in C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\native
+2025-7-15 17:49:03 - log: Request namespace: device-list
+2025-7-15 17:49:07 - error: The plug-in main process failed to load. Error: Cannot find module 'axios'
 Require stack:
-- /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/dist/common/version.js
-- /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/dist/main.js
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/package/dist/browser/package.ccc
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/package/dist/browser/index.js
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/package/index.js
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/dist/startup/protected/browser/index.ccc
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/dist/startup/protected/index.ccc
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/dist/startup/index.ccc
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/dist/init.ccc
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/index.js
-- /Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/launch/dist/index.js
+- D:\WorkSpace\slxxx\extensions\oops-plugin-framework\dist\common\version.js
+- D:\WorkSpace\slxxx\extensions\oops-plugin-framework\dist\main.js
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\package\dist\browser\package.ccc
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\package\dist\browser\index.js
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\package\index.js
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\creator\dist\startup\protected\browser\index.ccc
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\creator\dist\startup\protected\index.ccc
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\creator\dist\startup\index.ccc
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\creator\dist\init.ccc
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\creator\index.js
+- C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\launch\dist\index.js
 - 
     at Module._resolveFilename (node:internal/modules/cjs/loader:1152:15)
-    at Function.s._resolveFilename (node:electron/js2c/browser_init:2:121381)
-    at Function._resolveFilename (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/cc/preload.ts:109:46)
+    at s._resolveFilename (node:electron/js2c/browser_init:2:121381)
+    at Function.Module._resolveFilename (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\creator\index.js:8:24)
+    at Function._resolveFilename (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\cc\preload.ts:109:46)
     at Module._load (node:internal/modules/cjs/loader:993:27)
     at Function.c._load (node:electron/js2c/node_init:2:17025)
-    at Function._load (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/cc/preload.ts:127:35)
+    at Function._load (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\cc\preload.ts:127:35)
     at Module.require (node:internal/modules/cjs/loader:1240:19)
     at require (node:internal/modules/helpers:179:18)
-    at Object.<anonymous> (/Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/dist/common/version.js:5:15)
-    at Module._compile (node:internal/modules/cjs/loader:1373:14)
-    at Object.extFunction (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/dist/require.js:1:2078)
-    at Module.load (node:internal/modules/cjs/loader:1215:32)
-    at Module._load (node:internal/modules/cjs/loader:1031:12)
-    at Function.c._load (node:electron/js2c/node_init:2:17025)
-    at Function._load (/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/app.asar/node_modules/cc/preload.ts:127:35)
-    at Module.require (node:internal/modules/cjs/loader:1240:19)
-7-15-2025 20:22:59 - log: [Scene] meshopt wasm decoder initialized
-7-15-2025 20:22:59 - log: [Scene] [box2d]:box2d wasm lib loaded.
-7-15-2025 20:22:59 - log: [Scene] [bullet]:bullet wasm lib loaded.
-7-15-2025 20:22:59 - log: [Scene] [PHYSICS]: using builtin.
-7-15-2025 20:23:00 - log: [Scene] Cocos Creator v3.8.5
-7-15-2025 20:23:00 - log: [Scene] Using custom pipeline: Builtin
-7-15-2025 20:23:00 - log: [Scene] [PHYSICS2D]: switch from box2d-wasm to builtin.
-7-15-2025 20:23:46 - log: Use preview template {link(/Users/coco/Documents/creator/slxxx/preview-template/index.ejs)}
-7-15-2025 20:32:47 - log: Use preview template {link(/Users/coco/Documents/creator/slxxx/preview-template/index.ejs)}
+    at Object.<anonymous> (D:\WorkSpace\slxxx\extensions\oops-plugin-framework\dist\common\version.js:5:15)
+2025-7-15 17:49:13 - log: [Scene] [bullet]:bullet wasm lib loaded.
+2025-7-15 17:49:13 - log: [Scene] meshopt wasm decoder initialized
+2025-7-15 17:49:13 - log: [Scene] [box2d]:box2d wasm lib loaded.
+2025-7-15 17:49:13 - log: [Scene] [PHYSICS]: using builtin.
+2025-7-15 17:49:13 - log: [Scene] Cocos Creator v3.8.5
+2025-7-15 17:49:13 - log: [Scene] Using custom pipeline: Builtin
+2025-7-15 17:49:14 - log: [Scene] [PHYSICS2D]: switch from box2d-wasm to builtin.
+2025-7-15 17:49:19 - warn: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)Error: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4734
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:49:19 - warn: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)Error: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4799
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:49:19 - warn: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)Error: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4734
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:49:19 - warn: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)Error: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4799
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:49:35 - warn: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)Error: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4734
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:49:35 - warn: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)Error: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4799
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:49:35 - warn: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)Error: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4734
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:49:35 - warn: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)Error: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4799
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:49:37 - warn: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)Error: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4734
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:49:37 - warn: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)Error: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4799
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:49:37 - warn: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)Error: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4734
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:49:37 - warn: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)Error: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4799
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:50:00 - warn: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)Error: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4734
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:50:00 - warn: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)Error: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4799
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:50:00 - warn: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)Error: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4734
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:50:00 - warn: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)Error: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4799
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:50:42 - warn: [Scene] ProgressBar FILLED mode only works when barSprite's Type is FILLED!Error: [Scene] ProgressBar FILLED mode only works when barSprite's Type is FILLED!
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at warnID (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160336:5)
+    at ProgressBar._updateBarStatus (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:72572:17)
+    at ProgressBar.set progress [as progress] (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:72474:16)
+    at NumberDump.decode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\types\number-dump.ccc:1:197)
+    at _decodeByType (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\decode.ccc:1:4617)
+    at decodePatch (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\decode.ccc:1:6064)
+    at DumpUtil.restoreProperty (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:847)
+    at NodeManager.setProperty (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:7996)
+    at PrefabSceneFacade.setNodeProperty (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\prefab-scene-facade.ccc:1:1713)
+    at SceneFacadeManager.setNodeProperty (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10605)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:50:42 - warn: [Scene] ProgressBar FILLED mode only works when barSprite's Type is FILLED!Error: [Scene] ProgressBar FILLED mode only works when barSprite's Type is FILLED!
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at warnID (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160336:5)
+    at ProgressBar._updateBarStatus (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:72572:17)
+    at ProgressBar.set progress [as progress] (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:72474:16)
+    at NumberDump.decode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\types\number-dump.ccc:1:197)
+    at _decodeByType (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\decode.ccc:1:4617)
+    at decodePatch (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\decode.ccc:1:6064)
+    at DumpUtil.restoreProperty (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:847)
+    at NodeManager.setProperty (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:7996)
+    at PrefabSceneFacade.setNodeProperty (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\prefab-scene-facade.ccc:1:1713)
+    at SceneFacadeManager.setNodeProperty (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10605)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:50:42 - warn: [Scene] ProgressBar FILLED mode only works when barSprite's Type is FILLED!Error: [Scene] ProgressBar FILLED mode only works when barSprite's Type is FILLED!
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at warnID (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160336:5)
+    at ProgressBar._updateBarStatus (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:72572:17)
+    at ProgressBar.set progress [as progress] (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:72474:16)
+    at NumberDump.decode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\types\number-dump.ccc:1:197)
+    at _decodeByType (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\decode.ccc:1:4617)
+    at decodePatch (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\decode.ccc:1:6064)
+    at DumpUtil.restoreProperty (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:847)
+    at NodeManager.setProperty (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:7996)
+    at PrefabSceneFacade.setNodeProperty (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\prefab-scene-facade.ccc:1:1713)
+    at SceneFacadeManager.setNodeProperty (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10605)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:50:46 - warn: [Scene] ProgressBar FILLED mode only works when barSprite's Type is FILLED!Error: [Scene] ProgressBar FILLED mode only works when barSprite's Type is FILLED!
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at warnID (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160336:5)
+    at ProgressBar._updateBarStatus (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:72572:17)
+    at ProgressBar.set progress [as progress] (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:72474:16)
+    at NumberDump.decode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\types\number-dump.ccc:1:197)
+    at _decodeByType (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\decode.ccc:1:4617)
+    at decodePatch (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\decode.ccc:1:6064)
+    at decodeComponents (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\decode.ccc:1:2886)
+    at decodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\decode.ccc:1:4483)
+    at SceneUndoCommand.applyData (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\undo\scene.ccc:1:722)
+    at SceneUndoCommand.undo (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\undo\scene.ccc:1:616)
+    at SceneUndoCommand.perform (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\undo\base.ccc:1:209)
+    at SceneUndoManager.undo (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\undo\base.ccc:1:752)
+    at SceneUndoManager.undo (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\undo\scene.ccc:1:3833)
+    at PrefabSceneFacade.undo (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:12889)
+    at SceneFacadeManager.undo (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:15384)
+2025-7-15 17:52:08 - warn: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)Error: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4734
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:52:08 - warn: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)Error: [Scene] 'LabelOutline.color' is deprecated. (Please use Label.outlineColor instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4799
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:52:08 - warn: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)Error: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4734
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:52:08 - warn: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)Error: [Scene] 'LabelOutline.width' is deprecated. (Please use Label.outlineWidth instead.)
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at markAsWarningLog (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243816:11)
+    at LabelOutline.d.get (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:243826:15)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4799
+    at Array.forEach (<anonymous>)
+    at encodeComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:4640)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2576
+    at Array.map (<anonymous>)
+    at encodeNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\encode.ccc:1:2569)
+    at DumpUtil.dumpNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\export\dump\index.ccc:1:685)
+    at NodeManager.queryDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\node\index.ccc:1:5801)
+    at PrefabSceneFacade.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\general-scene-facade.ccc:1:6751)
+    at SceneFacadeManager.queryNodeDump (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:10190)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-15 17:52:37 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-15 18:04:24 - warn: [Scene] Reference "_cameraComponent" of "Canvas<Canvas>" to external scene object "Camera" can not be saved in prefab asset.Error: [Scene] Reference "_cameraComponent" of "Canvas<Canvas>" to external scene object "Camera" can not be saved in prefab asset.
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\engine\dist\editor-extends\utils\prefab.ccc:1:3207
+    at visitObjTypeReferences (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\engine\dist\editor-extends\utils\prefab.ccc:1:1598)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\engine\dist\editor-extends\utils\prefab.ccc:1:2779
+    at walkNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\engine\dist\editor-extends\utils\prefab.ccc:1:1195)
+    at walkNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\engine\dist\editor-extends\utils\prefab.ccc:1:1258)
+    at Object.checkAndStripNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\engine\dist\editor-extends\utils\prefab.ccc:1:2536)
+    at PrefabUtil.getPrefabForSerialize (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\prefab\utils.ccc:1:4893)
+    at PrefabSceneProxy.serialize (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scene\proxy\prefab-scene-proxy.ccc:1:4718)
+    at PrefabSceneProxy.save (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scene\proxy\prefab-scene-proxy.ccc:1:5077)
+    at PrefabSceneProxy.checkClose (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scene\proxy\prefab-scene-proxy.ccc:1:2642)
+    at PrefabSceneProxy.open (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scene\proxy\prefab-scene-proxy.ccc:1:802)
+    at PrefabSceneFacade.openScene (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\prefab-scene-facade.ccc:1:1358)
+    at SceneFacadeManager.openScene (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:7178)
+2025-7-16 10:54:54 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-16 11:21:16 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-16 14:18:56 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 11:06:09 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 11:07:36 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 11:08:14 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 11:09:02 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 11:17:17 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 11:17:18 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 11:17:54 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 11:18:56 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 11:19:16 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 13:48:21 - warn: [Assets] 为更好地打开脚本，请在 {preferences} -> {program} -> {scriptEditor} 里配置打开脚本的应用程序Warn: [Assets] 为更好地打开脚本，请在 {preferences} -> {program} -> {scriptEditor} 里配置打开脚本的应用程序
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at NewConsole.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1510)
+    at findVsCode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\engine-extensions\extensions\engine-extends\dist\handler\utils.ccc:1:3546)
+    at Object.openCode [as open] (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\engine-extensions\extensions\engine-extends\dist\handler\utils.ccc:1:3282)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\ipc.ccc:1:530)
+2025-7-18 13:49:39 - warn: [Assets] 为更好地打开脚本，请在 {preferences} -> {program} -> {scriptEditor} 里配置打开脚本的应用程序Warn: [Assets] 为更好地打开脚本，请在 {preferences} -> {program} -> {scriptEditor} 里配置打开脚本的应用程序
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at NewConsole.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1510)
+    at findVsCode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\engine-extensions\extensions\engine-extends\dist\handler\utils.ccc:1:3546)
+    at Object.openCode [as open] (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\engine-extensions\extensions\engine-extends\dist\handler\utils.ccc:1:3282)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\ipc.ccc:1:530)
+2025-7-18 14:09:24 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 14:11:24 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 14:15:32 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 14:20:39 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 14:23:36 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 14:28:35 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 14:45:03 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 14:51:04 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 14:52:14 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 15:05:09 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 15:08:45 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 15:26:38 - error: [Window] Cannot set properties of undefined (setting 'isPrefabRoot')TypeError: Cannot set properties of undefined (setting 'isPrefabRoot')
+    at Object.reset (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\editor-extensions\extensions\hierarchy\dist\components\tree-data.ccc:1:2184)
+    at async VueComponent.refresh (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\editor-extensions\extensions\hierarchy\dist\components\tree.ccc:1:1984)
+2025-7-18 15:26:40 - error: [Window] Cannot set properties of undefined (setting 'isPrefabRoot')TypeError: Cannot set properties of undefined (setting 'isPrefabRoot')
+    at Object.reset (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\editor-extensions\extensions\hierarchy\dist\components\tree-data.ccc:1:2184)
+    at async VueComponent.refresh (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\editor-extensions\extensions\hierarchy\dist\components\tree.ccc:1:1984)
+2025-7-18 15:26:40 - error: [Window] Cannot set properties of undefined (setting 'isPrefabRoot')TypeError: Cannot set properties of undefined (setting 'isPrefabRoot')
+    at Object.reset (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\editor-extensions\extensions\hierarchy\dist\components\tree-data.ccc:1:2184)
+    at async VueComponent.refresh (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\editor-extensions\extensions\hierarchy\dist\components\tree.ccc:1:1984)
+2025-7-18 15:26:42 - error: [Window] Cannot set properties of undefined (setting 'isPrefabRoot')TypeError: Cannot set properties of undefined (setting 'isPrefabRoot')
+    at Object.reset (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\editor-extensions\extensions\hierarchy\dist\components\tree-data.ccc:1:2184)
+    at async VueComponent.refresh (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\editor-extensions\extensions\hierarchy\dist\components\tree.ccc:1:1984)
+2025-7-18 15:26:42 - error: [Window] Cannot set properties of undefined (setting 'isPrefabRoot')TypeError: Cannot set properties of undefined (setting 'isPrefabRoot')
+    at Object.reset (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\editor-extensions\extensions\hierarchy\dist\components\tree-data.ccc:1:2184)
+    at async VueComponent.refresh (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\editor-extensions\extensions\hierarchy\dist\components\tree.ccc:1:1984)
+2025-7-18 15:44:50 - warn: [Assets] 为更好地打开脚本，请在 {preferences} -> {program} -> {scriptEditor} 里配置打开脚本的应用程序Warn: [Assets] 为更好地打开脚本，请在 {preferences} -> {program} -> {scriptEditor} 里配置打开脚本的应用程序
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at NewConsole.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1510)
+    at findVsCode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\engine-extensions\extensions\engine-extends\dist\handler\utils.ccc:1:3546)
+    at Object.openCode [as open] (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\engine-extensions\extensions\engine-extends\dist\handler\utils.ccc:1:3282)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\ipc.ccc:1:530)
+2025-7-18 17:15:54 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 17:20:05 - warn: [Assets] 为更好地打开脚本，请在 {preferences} -> {program} -> {scriptEditor} 里配置打开脚本的应用程序Warn: [Assets] 为更好地打开脚本，请在 {preferences} -> {program} -> {scriptEditor} 里配置打开脚本的应用程序
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at NewConsole.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1510)
+    at findVsCode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\engine-extensions\extensions\engine-extends\dist\handler\utils.ccc:1:3546)
+    at Object.openCode [as open] (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\engine-extensions\extensions\engine-extends\dist\handler\utils.ccc:1:3282)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\ipc.ccc:1:530)
+2025-7-18 17:22:06 - warn: [Assets] 为更好地打开脚本，请在 {preferences} -> {program} -> {scriptEditor} 里配置打开脚本的应用程序Warn: [Assets] 为更好地打开脚本，请在 {preferences} -> {program} -> {scriptEditor} 里配置打开脚本的应用程序
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at NewConsole.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1510)
+    at findVsCode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\engine-extensions\extensions\engine-extends\dist\handler\utils.ccc:1:3546)
+    at Object.openCode [as open] (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\engine-extensions\extensions\engine-extends\dist\handler\utils.ccc:1:3282)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\ipc.ccc:1:530)
+2025-7-18 17:24:26 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 17:27:19 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 17:28:16 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 17:28:19 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 17:30:36 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 17:31:18 - warn: [Scene] You are trying to destroy a object twice or more.Error: [Scene] You are trying to destroy a object twice or more.
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at warnID (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160336:5)
+    at Node.destroy (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:142560:13)
+    at Node.destroy (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:46692:21)
+    at MiniPreview.clearByComponent (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\mini-preview\index.ccc:1:3572)
+    at MiniPreview.createPreviewNode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\mini-preview\index.ccc:1:3923)
+    at MiniPreview.handleSelect (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\mini-preview\index.ccc:1:3164)
+    at PreviewManager.callPreviewFunction (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\preview\index.ccc:1:3277)
+    at SceneFacadeManager.callPreviewFunction (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\facade\scene-facade-manager.ccc:1:28088)
+    at step (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:1:732)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:401
+    at new Promise (<anonymous>)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\ipc.ccc:2:338
+    at IpcRenderer.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\ipc\web\webview.ccc:1:1004)
+    at IpcRenderer.emit (node:events:519:28)
+    at Object.onMessage (node:electron/js2c/renderer_init:2:8837)
+2025-7-18 17:32:03 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 17:32:26 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 17:47:50 - warn: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.Error: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at warnID (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160336:5)
+    at parseType (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273017:11)
+    at preprocessAttrs (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273122:11)
+    at declareProperties (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141456:7)
+    at CCClass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141485:5)
+    at eval (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:270947:21)
+    at ccclass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:271955:16)
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6a/file:/D:/WorkSpace/slxxx/assets/script/game/item/Item_ElimLoc.ts:23:2)
+    at doExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:517:30)
+    at postOrderExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:508:21)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:440:12
+    at file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:8:13
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:4:1)
+    at Executor._importPrerequisiteModules (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:358:13)
+    at Executor.reload (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:235:13)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1787
+    at GlobalEnv.processQueue (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:2184)
+    at GlobalEnv.record (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1955)
+2025-7-18 17:49:36 - warn: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.Error: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at warnID (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160336:5)
+    at parseType (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273017:11)
+    at preprocessAttrs (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273122:11)
+    at declareProperties (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141456:7)
+    at CCClass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141485:5)
+    at eval (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:270947:21)
+    at ccclass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:271955:16)
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6a/file:/D:/WorkSpace/slxxx/assets/script/game/item/Item_ElimLoc.ts:23:2)
+    at doExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:517:30)
+    at postOrderExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:508:21)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:440:12
+    at file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:8:13
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:4:1)
+    at Executor._importPrerequisiteModules (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:358:13)
+    at Executor.reload (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:235:13)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1787
+    at GlobalEnv.processQueue (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:2184)
+    at GlobalEnv.record (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1955)
+2025-7-18 17:51:18 - warn: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.Error: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at warnID (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160336:5)
+    at parseType (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273017:11)
+    at preprocessAttrs (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273122:11)
+    at declareProperties (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141456:7)
+    at CCClass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141485:5)
+    at eval (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:270947:21)
+    at ccclass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:271955:16)
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6a/file:/D:/WorkSpace/slxxx/assets/script/game/item/Item_ElimLoc.ts:23:2)
+    at doExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:517:30)
+    at postOrderExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:508:21)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:440:12
+    at file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:8:13
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:4:1)
+    at Executor._importPrerequisiteModules (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:358:13)
+    at Executor.reload (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:235:13)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1787
+    at GlobalEnv.processQueue (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:2184)
+    at GlobalEnv.record (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1955)
+2025-7-18 17:51:20 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 17:53:34 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 17:53:35 - warn: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.Error: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at warnID (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160336:5)
+    at parseType (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273017:11)
+    at preprocessAttrs (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273122:11)
+    at declareProperties (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141456:7)
+    at CCClass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141485:5)
+    at eval (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:270947:21)
+    at ccclass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:271955:16)
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6a/file:/D:/WorkSpace/slxxx/assets/script/game/item/Item_ElimLoc.ts:23:2)
+    at doExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:517:30)
+    at postOrderExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:508:21)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:440:12
+    at file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:8:13
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:4:1)
+    at Executor._importPrerequisiteModules (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:358:13)
+    at Executor.reload (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:235:13)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1787
+    at GlobalEnv.processQueue (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:2184)
+    at GlobalEnv.record (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1955)
+2025-7-18 17:53:36 - log: Use preview template {link(D:\WorkSpace\slxxx\preview-template\index.ejs)}
+2025-7-18 18:24:54 - warn: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.Error: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at warnID (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160336:5)
+    at parseType (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273017:11)
+    at preprocessAttrs (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273122:11)
+    at declareProperties (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141456:7)
+    at CCClass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141485:5)
+    at eval (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:270947:21)
+    at ccclass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:271955:16)
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6a/file:/D:/WorkSpace/slxxx/assets/script/game/item/Item_ElimLoc.ts:23:2)
+    at doExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:517:30)
+    at postOrderExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:508:21)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:440:12
+    at file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:8:13
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:4:1)
+    at Executor._importPrerequisiteModules (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:358:13)
+    at Executor.reload (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:235:13)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1787
+    at GlobalEnv.processQueue (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:2184)
+    at GlobalEnv.record (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1955)
+2025-7-18 18:25:27 - warn: [Assets] 为更好地打开脚本，请在 {preferences} -> {program} -> {scriptEditor} 里配置打开脚本的应用程序Warn: [Assets] 为更好地打开脚本，请在 {preferences} -> {program} -> {scriptEditor} 里配置打开脚本的应用程序
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at NewConsole.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1510)
+    at findVsCode (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\engine-extensions\extensions\engine-extends\dist\handler\utils.ccc:1:3546)
+    at Object.openCode [as open] (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\modules\engine-extensions\extensions\engine-extends\dist\handler\utils.ccc:1:3282)
+    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\asset-db\dist\worker\ipc.ccc:1:530)
+2025-7-18 18:25:58 - warn: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.Error: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at warnID (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160336:5)
+    at parseType (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273017:11)
+    at preprocessAttrs (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273122:11)
+    at declareProperties (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141456:7)
+    at CCClass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141485:5)
+    at eval (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:270947:21)
+    at ccclass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:271955:16)
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6a/file:/D:/WorkSpace/slxxx/assets/script/game/item/Item_ElimLoc.ts:23:2)
+    at doExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:517:30)
+    at postOrderExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:508:21)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:440:12
+    at file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:8:13
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:4:1)
+    at Executor._importPrerequisiteModules (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:358:13)
+    at Executor.reload (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:235:13)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1787
+    at GlobalEnv.processQueue (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:2184)
+    at GlobalEnv.record (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1955)
+2025-7-18 18:26:56 - warn: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.Error: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at warnID (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160336:5)
+    at parseType (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273017:11)
+    at preprocessAttrs (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273122:11)
+    at declareProperties (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141456:7)
+    at CCClass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141485:5)
+    at eval (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:270947:21)
+    at ccclass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:271955:16)
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6a/file:/D:/WorkSpace/slxxx/assets/script/game/item/Item_ElimLoc.ts:23:2)
+    at doExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:517:30)
+    at postOrderExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:508:21)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:440:12
+    at file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:8:13
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:4:1)
+    at Executor._importPrerequisiteModules (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:358:13)
+    at Executor.reload (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:235:13)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1787
+    at GlobalEnv.processQueue (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:2184)
+    at GlobalEnv.record (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1955)
+2025-7-18 18:27:10 - warn: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.Error: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at warnID (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160336:5)
+    at parseType (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273017:11)
+    at preprocessAttrs (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273122:11)
+    at declareProperties (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141456:7)
+    at CCClass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141485:5)
+    at eval (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:270947:21)
+    at ccclass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:271955:16)
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6a/file:/D:/WorkSpace/slxxx/assets/script/game/item/Item_ElimLoc.ts:23:2)
+    at doExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:517:30)
+    at postOrderExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:508:21)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:440:12
+    at file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:8:13
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:4:1)
+    at Executor._importPrerequisiteModules (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:358:13)
+    at Executor.reload (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:235:13)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1787
+    at GlobalEnv.processQueue (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:2184)
+    at GlobalEnv.record (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1955)
+2025-7-18 18:27:20 - warn: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.Error: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at warnID (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160336:5)
+    at parseType (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273017:11)
+    at preprocessAttrs (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273122:11)
+    at declareProperties (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141456:7)
+    at CCClass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141485:5)
+    at eval (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:270947:21)
+    at ccclass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:271955:16)
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6a/file:/D:/WorkSpace/slxxx/assets/script/game/item/Item_ElimLoc.ts:23:2)
+    at doExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:517:30)
+    at postOrderExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:508:21)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:440:12
+    at file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:8:13
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:4:1)
+    at Executor._importPrerequisiteModules (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:358:13)
+    at Executor.reload (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:235:13)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1787
+    at GlobalEnv.processQueue (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:2184)
+    at GlobalEnv.record (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1955)
+2025-7-18 18:30:58 - warn: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.Error: [Scene] The type of "Item_ElimLoc.m_index" must be CCFloat or CCInteger, not Number.
+    at console.warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@sentry\src\instrument\console.ts:40:20)
+    at warn (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160148:12)
+    at warnID (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:160336:5)
+    at parseType (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273017:11)
+    at preprocessAttrs (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:273122:11)
+    at declareProperties (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141456:7)
+    at CCClass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:141485:5)
+    at eval (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:270947:21)
+    at ccclass (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:271955:16)
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6a/file:/D:/WorkSpace/slxxx/assets/script/game/item/Item_ElimLoc.ts:23:2)
+    at doExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:517:30)
+    at postOrderExec (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:508:21)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:440:12
+    at file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:8:13
+    at Object.execute (file:///D:/WorkSpace/slxxx/temp/programming/packer-driver/targets/editor/chunks/6d/cce:/internal/x/prerequisite-imports:4:1)
+    at Executor._importPrerequisiteModules (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:358:13)
+    at Executor.reload (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:235:13)
+    at C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1787
+    at GlobalEnv.processQueue (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:2184)
+    at GlobalEnv.record (C:\ProgramData\cocos\editors\Creator\3.8.5\resources\app.asar\builtin\scene\dist\script\3d\manager\scripts.ccc:1:1955)

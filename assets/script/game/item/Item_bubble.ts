@@ -76,6 +76,7 @@ export default class Item_bubble extends Component {
     private _refreshLayer(){
         let bTop = Logic_Game.getCurLayerIndex() == this.layer
         this.NodeMask.color = bTop ? Color.GREEN : Color.RED;
+        this.node.opacity = bTop ? 255 : 0.5 * 255;
     }
 
     // update (dt) {}
