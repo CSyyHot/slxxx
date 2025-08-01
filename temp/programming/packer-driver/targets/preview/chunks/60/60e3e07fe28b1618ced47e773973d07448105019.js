@@ -48,6 +48,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
           _initializerDefineProperty(this, "node_BubbleRoot", _descriptor, this);
 
           this._totalLayer = 0;
+          //只显示当前层级以下的泡泡
+          this._currentShowLayer = 3;
         }
 
         get totalLayer() {
@@ -85,6 +87,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
             }), Item_bubble) : Item_bubble);
             cmp && (cmp.layer = layer);
           });
+          var show = layer < this._currentShowLayer;
+          layerRoot.active = show;
         }
         /**
          * 检测当前层级是否还有泡泡
@@ -114,6 +118,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
             return index;
           } else {
             if (index + 1 < this.totalLayer) {
+              var layerRoot = this.node_BubbleRoot.getChildByName("" + (index + 1));
+              layerRoot.active = true;
               return index + 1;
             } else {
               return 999;

@@ -67,8 +67,8 @@ export default class Item_ElimLoc extends GameComponent {
         this.root.addChild(i_sp.node);
         i_sp.node.setPosition(location);
         if (this.root.children.length >= 2) {
-
-            this._playCollision();
+            this._playCollision(this.m_colorList[0]);
+            this.m_colorList = []; //清空
         }
     }
 
@@ -121,7 +121,7 @@ export default class Item_ElimLoc extends GameComponent {
 
     private readonly colisiontime = 0.3;
     //播放两个精灵相撞
-    private _playCollision(): void {
+    private _playCollision(color: ElimLocColor): void {
         console.log('playCollision');
         //寻找两个精灵的中心点
         //播放动画 
@@ -134,10 +134,10 @@ export default class Item_ElimLoc extends GameComponent {
         tween(sp2).delay(1).to(this.colisiontime, { position: center }).start();
         this.scheduleOnce(() => {
             //消除一个
-            oops.message.dispatchEvent(EventName.GAME_BUBBLE_REMOVE, this.m_colorList[0]);
+            oops.message.dispatchEvent(EventName.GAME_BUBBLE_REMOVE, color);
             oops.pool.put(sp1);
             oops.pool.put(sp2);
-            this.m_colorList = []; //清空
+
         }, 1 + this.colisiontime);
     }
 }

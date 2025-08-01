@@ -1,7 +1,7 @@
 System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5", "__unresolved_6", "__unresolved_7", "__unresolved_8", "__unresolved_9", "__unresolved_10", "__unresolved_11"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Prefab, EventName, Item_ElimLoc, Item_Sprite, Item_bubble, tween, v3, Node, oops, PoolType, GameComponent, Logic_Game, LevelBase, PhysicsSystem2D, EPhysics2DDrawFlags, Item_ShowBall, UIID, _dec, _dec2, _dec3, _dec4, _dec5, _dec6, _class, _class2, _descriptor, _descriptor2, _descriptor3, _descriptor4, _descriptor5, _descriptor6, _crd, ccclass, property, inspector, UI_Game;
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Prefab, EventName, Item_ElimLoc, Item_Sprite, Item_bubble, v2, tween, v3, Node, oops, PoolType, GameComponent, Logic_Game, LevelBase, PhysicsSystem2D, EPhysics2DDrawFlags, Item_ShowBall, UIID, bezier, _dec, _dec2, _dec3, _dec4, _dec5, _dec6, _class, _class2, _descriptor, _descriptor2, _descriptor3, _descriptor4, _descriptor5, _descriptor6, _crd, ccclass, property, inspector, UI_Game;
 
   function _initializerDefineProperty(target, property, descriptor, context) { if (!descriptor) return; Object.defineProperty(target, property, { enumerable: descriptor.enumerable, configurable: descriptor.configurable, writable: descriptor.writable, value: descriptor.initializer ? descriptor.initializer.call(context) : void 0 }); }
 
@@ -66,11 +66,13 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       __checkObsoleteInNamespace__ = _cc.__checkObsoleteInNamespace__;
       _decorator = _cc._decorator;
       Prefab = _cc.Prefab;
+      v2 = _cc.v2;
       tween = _cc.tween;
       v3 = _cc.v3;
       Node = _cc.Node;
       PhysicsSystem2D = _cc.PhysicsSystem2D;
       EPhysics2DDrawFlags = _cc.EPhysics2DDrawFlags;
+      bezier = _cc.bezier;
     }, function (_unresolved_2) {
       EventName = _unresolved_2.default;
     }, function (_unresolved_3) {
@@ -112,6 +114,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       __checkObsolete__(['PhysicsSystem2D']);
 
       __checkObsolete__(['EPhysics2DDrawFlags']);
+
+      __checkObsolete__(['Vec2']);
+
+      __checkObsolete__(['bezier']);
 
       ({
         ccclass,
@@ -273,6 +279,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           let bubble = (_sp$node$parent = sp.node.parent) == null ? void 0 : _sp$node$parent.getComponent(_crd && Item_bubble === void 0 ? (_reportPossibleCrUseOfItem_bubble({
             error: Error()
           }), Item_bubble) : Item_bubble);
+          let startPos = node.position;
+          let controlPoint = this.getBezierControlPoint(v2(startPos.x, startPos.y), v2(aimPoslc.x, aimPoslc.y), 'left', 25);
           tween(node).to(1, {
             position: aimPos
           }).call(() => {
@@ -340,6 +348,84 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
             error: Error()
           }), Item_ShowBall) : Item_ShowBall);
           src == null || src.init(color);
+        }
+        /**
+         * 获取贝塞尔曲线控制点
+         */
+
+
+        getBezierControlPoint(start, end, curveDirection = 'left', angle = 25) {
+          // 确保角度在20-30度范围内
+          const clampedAngle = Math.max(20, Math.min(30, angle));
+          const angleRadians = clampedAngle * Math.PI / 180; // 计算起点到终点的距离
+
+          const dx = end.x - start.x;
+          const dy = end.y - start.y;
+          const distance = Math.sqrt(dx * dx + dy * dy); // 计算中点
+
+          const midPoint = v2((start.x + end.x) / 2, (start.y + end.y) / 2); // 计算垂直于起点到终点方向的单位向量
+
+          const length = Math.sqrt(dx * dx + dy * dy);
+          let normalVectorX = -dy / length;
+          let normalVectorY = dx / length; // 根据曲线方向调整法向量方向
+
+          if (curveDirection === 'right') {
+            normalVectorX = -normalVectorX;
+            normalVectorY = -normalVectorY;
+          } // 根据角度计算控制点距离中点的距离
+          // 推导公式：distance = (L/2) / tan(angle/2)，其中L是起点到终点的距离
+
+
+          const controlPointDistance = distance / 2 / Math.tan(angleRadians / 2); // 计算控制点坐标
+
+          const controlPoint = v2(midPoint.x + normalVectorX * controlPointDistance, midPoint.y + normalVectorY * controlPointDistance);
+          return controlPoint;
+        }
+
+        playfruitsTween() {
+          var fruit = this.node;
+          var startPos = fruit.position;
+          var startAngle = fruit.eulerAngles;
+          var fruitTween = tween(startPos);
+          const mixY = 6;
+          const maxY = 12;
+          const mixX = 0;
+          const maxX = 0;
+
+          var progressX = (start, end, current, t) => {
+            current = bezier(start, mixX, maxX, end, t);
+            return current;
+          };
+
+          var progressY = (start, end, current, t) => {
+            current = bezier(start, mixY, maxY, end, t);
+            return current;
+          };
+
+          fruitTween.parallel(tween().to(this.playTime, {
+            x: -fruit.position.x
+          }, {
+            progress: progressX,
+            easing: "smooth",
+            onUpdate: () => {
+              fruit.setPosition(startPos);
+            }
+          }), tween().to(this.playTime, {
+            y: 0
+          }, {
+            progress: progressY,
+            easing: "smooth",
+            onUpdate: () => {
+              fruit.setPosition(startPos);
+            }
+          })).start();
+          tween(startAngle).to(this.playTime, {
+            z: 360
+          }, {
+            onUpdate: () => {
+              fruit.eulerAngles = startAngle;
+            }
+          }).start();
         }
 
       }, (_descriptor = _applyDecoratedDescriptor(_class2.prototype, "levelNode", [_dec], {

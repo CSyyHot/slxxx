@@ -724,7 +724,7 @@
       ]
     },
     "cce:/internal/x/prerequisite-imports": {
-      "mTimestamp": 261717892.9382,
+      "mTimestamp": 863267156.4284,
       "chunkId": "6d8fd2b0177941b032ddc0733af48a561fb60657",
       "imports": [
         {
@@ -22687,7 +22687,7 @@
     },
     "file:///D:/WorkSpace/slxxx/assets/script/common/GameConfig.ts": {
       "mTimestamp": {
-        "mtime": 1752544106827.9192,
+        "mtime": 1753424634320.7205,
         "uuid": "f991c2c7-8d58-4e21-9b59-cfde47752362"
       },
       "chunkId": "971af626c6f3f77db9061eccbb590d85e1414d2e",
@@ -24713,7 +24713,7 @@
     },
     "file:///D:/WorkSpace/slxxx/assets/script/game/item/Item_ElimLoc.ts": {
       "mTimestamp": {
-        "mtime": 1752832411315.2197,
+        "mtime": 1753426303909.295,
         "uuid": "043ba4a7-241a-47dd-9ab8-51c46c141c99"
       },
       "chunkId": "6a18e5734006b05fa02cd38a644e056b5fd261f3",
@@ -27487,7 +27487,7 @@
     },
     "file:///D:/WorkSpace/slxxx/assets/script/game/ui/LevelBase.ts": {
       "mTimestamp": {
-        "mtime": 1752486805838.9644,
+        "mtime": 1753430813568.2126,
         "uuid": "f5f1d92b-f4fe-4cb6-aeb3-65f9c37195a4"
       },
       "chunkId": "60e3e07fe28b1618ced47e773973d07448105019",
@@ -27591,7 +27591,7 @@
     },
     "file:///D:/WorkSpace/slxxx/assets/script/game/ui/UI_Game.ts": {
       "mTimestamp": {
-        "mtime": 1752831970475.866,
+        "mtime": 1753435651122.9302,
         "uuid": "b81eead2-4f0b-44d5-80c9-68c99150e925"
       },
       "chunkId": "0c3343808ae0f2a0393c1741b422d1de140cf0c3",
@@ -27837,6 +27837,19 @@
               "column": 52
             }
           }
+        },
+        {
+          "value": "cc",
+          "loc": {
+            "start": {
+              "line": 22,
+              "column": 23
+            },
+            "end": {
+              "line": 22,
+              "column": 27
+            }
+          }
         }
       ],
       "type": "esm",
@@ -27978,6 +27991,13 @@
           "resolved": {
             "type": "module",
             "url": "file:///D:/WorkSpace/slxxx/assets/script/game/common/config/GameUIConfig.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
           },
           "messages": []
         }
@@ -39077,7 +39097,7 @@
     },
     "file:///D:/WorkSpace/slxxx/assets/script/commonscript/UI_Setting.ts": {
       "mTimestamp": {
-        "mtime": 1752834446369.3955,
+        "mtime": 1753425159002.7944,
         "uuid": "61a46962-46a6-4ee4-acc8-42d844961faf"
       },
       "chunkId": "3a29f6490872d36f080b504096611a8b24cf1c1a",
@@ -39096,6 +39116,19 @@
           "value": "cc",
           "loc": {
             "start": {
+              "line": 1,
+              "column": 23
+            },
+            "end": {
+              "line": 1,
+              "column": 27
+            }
+          }
+        },
+        {
+          "value": "cc",
+          "loc": {
+            "start": {
               "line": 2,
               "column": 44
             },
@@ -39106,16 +39139,44 @@
           }
         },
         {
-          "value": "db://oops-framework/module/common/GameComponent",
+          "value": "db://oops-framework/core/Oops",
           "resolved": "__unresolved_1",
           "loc": {
             "start": {
               "line": 3,
-              "column": 30
+              "column": 21
             },
             "end": {
               "line": 3,
+              "column": 52
+            }
+          }
+        },
+        {
+          "value": "db://oops-framework/module/common/GameComponent",
+          "resolved": "__unresolved_2",
+          "loc": {
+            "start": {
+              "line": 4,
+              "column": 30
+            },
+            "end": {
+              "line": 4,
               "column": 79
+            }
+          }
+        },
+        {
+          "value": "../common/GameConfig",
+          "resolved": "__unresolved_3",
+          "loc": {
+            "start": {
+              "line": 5,
+              "column": 26
+            },
+            "end": {
+              "line": 5,
+              "column": 48
             }
           }
         }
@@ -39153,7 +39214,28 @@
         {
           "resolved": {
             "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/core/Oops.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
             "url": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/module/common/GameComponent.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///D:/WorkSpace/slxxx/assets/script/common/GameConfig.ts"
           },
           "messages": []
         }

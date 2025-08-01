@@ -19,6 +19,9 @@ export default class LevelBase extends Component {
         this._totalLayer = value;
     }
 
+    //只显示当前层级以下的泡泡
+    private _currentShowLayer: number = 3;
+
     protected onLoad(): void {
         this._initlayer();
     }
@@ -41,12 +44,14 @@ export default class LevelBase extends Component {
     }
 
     private _initBubble(layer: number) {
-        let layerRoot = this.node_BubbleRoot.getChildByName(`${layer}`);
+        let layerRoot = this.node_BubbleRoot.getChildByName(`${layer}`)!;
         let children = layerRoot?.children;
         children?.forEach((child, index) => {
             let cmp = child.getComponent(Item_bubble);
             cmp && (cmp.layer = layer);
         })
+        let show = layer < this._currentShowLayer;
+        layerRoot.active = show;
     }
 
     /**
@@ -73,6 +78,8 @@ export default class LevelBase extends Component {
         }
         else {
             if (index + 1 < this.totalLayer) {
+                let layerRoot = this.node_BubbleRoot.getChildByName(`${index + 1}`)!;
+                layerRoot.active = true;
                 return index + 1;
             }
             else {

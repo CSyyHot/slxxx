@@ -274,7 +274,7 @@
       "uuid": "23eaed58-a981-498e-8254-30c37241d8a8"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\common\\GameConfig.ts": {
-      "time": 1752544106827.9192,
+      "time": 1753424634320.7205,
       "uuid": "f991c2c7-8d58-4e21-9b59-cfde47752362"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\common\\PoolType.ts": {
@@ -298,7 +298,7 @@
       "uuid": "62262119-952c-4d0b-8a9f-c9048b3de399"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item\\Item_ElimLoc.ts": {
-      "time": 1752832411315.2197,
+      "time": 1753426303909.295,
       "uuid": "043ba4a7-241a-47dd-9ab8-51c46c141c99"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item\\Item_Sprite.ts": {
@@ -326,11 +326,11 @@
       "uuid": "a2e7abd7-21aa-4dfc-ab5c-6dd0dfba2a7c"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\ui\\LevelBase.ts": {
-      "time": 1752486805838.9644,
+      "time": 1753430813568.2126,
       "uuid": "f5f1d92b-f4fe-4cb6-aeb3-65f9c37195a4"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\ui\\UI_Game.ts": {
-      "time": 1752831970475.866,
+      "time": 1753435651122.9302,
       "uuid": "b81eead2-4f0b-44d5-80c9-68c99150e925"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\account\\bll\\AccountNetData.ts": {
@@ -1846,7 +1846,7 @@
       "time": 1752832688438.868
     },
     "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\prefab\\UI_Setting.prefab": {
-      "time": 1752834658488.9507,
+      "time": 1753425547344.1519,
       "uuid": "2ba740af-8ad1-407b-8f10-b86fe1b61db6"
     },
     "D:\\WorkSpace\\slxxx\\assets\\resources\\common\\texture\\bgBoard.png.meta": {
@@ -1902,7 +1902,7 @@
       "time": 1752834294077.7935
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\commonscript\\UI_Setting.ts": {
-      "time": 1752834446369.3955,
+      "time": 1753425159002.7944,
       "uuid": "61a46962-46a6-4ee4-acc8-42d844961faf"
     }
   },
