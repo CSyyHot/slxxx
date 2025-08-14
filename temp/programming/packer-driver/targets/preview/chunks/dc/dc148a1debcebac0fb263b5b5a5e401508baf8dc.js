@@ -155,6 +155,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
             error: Error()
           }), Logic_Game) : Logic_Game).getCurLayerIndex() == this.layer;
           this.NodeMask.color = bTop ? Color.GREEN : Color.RED;
+          this.node.opacity = bTop ? 255 : 0.5 * 255;
         } // update (dt) {}
 
 
