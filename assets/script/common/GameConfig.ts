@@ -11,15 +11,8 @@ export enum ElimLocColor {
     Brown = '褐色',
     //金色
     Gold = '金色',
-    // Red = 1,
-    // Blue = 2,
-    // Green = 3,
-    // Yellow = 4,
-    // Purple = 5,
-    // Orange = 6,
-    // Cyan = 7,
-    // White = 8,
-    // Black = 9,
-    // Gray = 10,
-    // Max = 11,
+}
+
+export enum Local_Key{
+    bLocal_Shake = 'bLocal_Shake', //是否震动开关
 }

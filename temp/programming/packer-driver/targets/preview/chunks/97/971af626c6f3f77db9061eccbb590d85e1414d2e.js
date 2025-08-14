@@ -1,7 +1,7 @@
 System.register(["cc"], function (_export, _context) {
   "use strict";
 
-  var _cclegacy, _crd, ElimLocColor;
+  var _cclegacy, _crd, ElimLocColor, Local_Key;
 
   return {
     setters: [function (_cc) {
@@ -24,6 +24,11 @@ System.register(["cc"], function (_export, _context) {
         ElimLocColor["Brown"] = "\u8910\u8272";
         ElimLocColor["Gold"] = "\u91D1\u8272";
         return ElimLocColor;
+      }({}));
+
+      _export("Local_Key", Local_Key = /*#__PURE__*/function (Local_Key) {
+        Local_Key["bLocal_Shake"] = "bLocal_Shake";
+        return Local_Key;
       }({}));
 
       _cclegacy._RF.pop();

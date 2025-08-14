@@ -138,7 +138,9 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           i_sp.node.setPosition(location);
 
           if (this.root.children.length >= 2) {
-            this._playCollision();
+            this._playCollision(this.m_colorList[0]);
+
+            this.m_colorList = []; //清空
           }
         }
 
@@ -189,7 +191,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
         setNodeColor(color) {}
 
         //播放两个精灵相撞
-        _playCollision() {
+        _playCollision(color) {
           console.log('playCollision'); //寻找两个精灵的中心点
           //播放动画 
 
@@ -211,14 +213,13 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
               error: Error()
             }), oops) : oops).message.dispatchEvent((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
               error: Error()
-            }), EventName) : EventName).GAME_BUBBLE_REMOVE, this.m_colorList[0]);
+            }), EventName) : EventName).GAME_BUBBLE_REMOVE, color);
             (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
               error: Error()
             }), oops) : oops).pool.put(sp1);
             (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
               error: Error()
             }), oops) : oops).pool.put(sp2);
-            this.m_colorList = []; //清空
           }, 1 + this.colisiontime);
         }
 
