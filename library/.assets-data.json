@@ -4070,5 +4070,10 @@
     "url": "db://assets/script/commonscript/UI_Setting.ts",
     "value": {},
     "versionCode": 1
+  },
+  "a93148e6-f2f6-4b5e-8750-48b6fff1c1f4": {
+    "url": "db://assets/script/common/UtilMgr.ts",
+    "value": {},
+    "versionCode": 1
   }
 }

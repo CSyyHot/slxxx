@@ -54,7 +54,7 @@
       "uuid": "c2392cff-8a0b-4baa-95de-e3bfe2999f3c"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\common": {
-      "time": 1751953204359.7437,
+      "time": 1754039556569.9724,
       "uuid": "b6d82f42-54e8-40a7-b01a-fea16904cfce"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game": {
@@ -294,7 +294,7 @@
       "uuid": "ffbce42c-e99f-48a0-8e73-ea6b756af330"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item\\Item_bubble.ts": {
-      "time": 1752634480072.5645,
+      "time": 1755051885489.2104,
       "uuid": "62262119-952c-4d0b-8a9f-c9048b3de399"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\item\\Item_ElimLoc.ts": {
@@ -326,11 +326,11 @@
       "uuid": "a2e7abd7-21aa-4dfc-ab5c-6dd0dfba2a7c"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\ui\\LevelBase.ts": {
-      "time": 1753430813568.2126,
+      "time": 1755051463649.5398,
       "uuid": "f5f1d92b-f4fe-4cb6-aeb3-65f9c37195a4"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\ui\\UI_Game.ts": {
-      "time": 1753435651122.9302,
+      "time": 1755055757921.5017,
       "uuid": "b81eead2-4f0b-44d5-80c9-68c99150e925"
     },
     "D:\\WorkSpace\\slxxx\\assets\\script\\game\\account\\bll\\AccountNetData.ts": {
@@ -852,11 +852,11 @@
       "uuid": "d0d4d969-8db9-4024-86e4-527d8b354ead"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\item\\Item_Bubble.prefab": {
-      "time": 1751940275493.0366,
+      "time": 1755053247693.7102,
       "uuid": "676638cb-c994-4357-8225-3fd047e75c9d"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\item\\Item_Bubble2.prefab": {
-      "time": 1751940275493.0366,
+      "time": 1755055767411.5205,
       "uuid": "d60292a8-42a5-4061-8ba1-792f519bc1a5"
     },
     "D:\\WorkSpace\\slxxx\\assets\\res\\game\\item\\Item_ElimLoc.prefab": {
@@ -1904,6 +1904,13 @@
     "D:\\WorkSpace\\slxxx\\assets\\script\\commonscript\\UI_Setting.ts": {
       "time": 1753425159002.7944,
       "uuid": "61a46962-46a6-4ee4-acc8-42d844961faf"
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\script\\common\\UtilMgr.ts.meta": {
+      "time": 1754039556572.4844
+    },
+    "D:\\WorkSpace\\slxxx\\assets\\script\\common\\UtilMgr.ts": {
+      "time": 1755054801033.114,
+      "uuid": "a93148e6-f2f6-4b5e-8750-48b6fff1c1f4"
     }
   },
   "missing": {

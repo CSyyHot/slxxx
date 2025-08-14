@@ -1,4 +1,4 @@
-import { tween } from 'cc';
+import { Sprite, tween, UIOpacity } from 'cc';
 import { _decorator, Component, Node, Color } from 'cc';
 import { ElimLocColor } from '../../common/GameConfig';
 import { v3 } from 'cc';
@@ -56,11 +56,15 @@ export default class Item_bubble extends Component {
     //点击泡泡事件
     private _onClickBubble() {
         if (Logic_Game.getCurLayerIndex() != this.layer) return;
+        let opc = this.NodeMask.getComponent(UIOpacity);
         tween(this.NodeMask)
-            .to(0.2, { opacity: 0, scale: v3(1.5, 1.5, 1.5) })
+            .to(0.2, { scale: v3(1.5, 1.5, 1.5) })
             .call(() => {
                 oops.message.dispatchEvent(EventName.GAME_BUBBLE_BOOM, this);
             })
+            .start();
+        tween(opc)
+            .to(0.2, { opacity: 0 })
             .start();
     }
 
@@ -73,10 +77,12 @@ export default class Item_bubble extends Component {
         this.node.removeFromParent();
     }
 
-    private _refreshLayer(){
+    private _refreshLayer() {
+        let opc = this.node.getComponent(UIOpacity);
+
         let bTop = Logic_Game.getCurLayerIndex() == this.layer
-        this.NodeMask.color = bTop ? Color.GREEN : Color.RED;
-        this.node.opacity = bTop ? 255 : 0.5 * 255;
+        this.NodeMask.getComponent(Sprite).color = bTop ? Color.GREEN : Color.RED;
+        opc.opacity = bTop ? 255 : 0.5 * 255;
     }
 
     // update (dt) {}

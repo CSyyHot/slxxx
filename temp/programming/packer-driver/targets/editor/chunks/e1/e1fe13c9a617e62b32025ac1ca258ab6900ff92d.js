@@ -1,7 +1,7 @@
 System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, tween, _decorator, Component, Node, Color, ElimLocColor, v3, EventName, oops, Logic_Game, _dec, _dec2, _class, _class2, _descriptor, _descriptor2, _crd, ccclass, property, inspector, Item_bubble;
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, Sprite, tween, UIOpacity, _decorator, Component, Node, Color, ElimLocColor, v3, EventName, oops, Logic_Game, _dec, _dec2, _class, _class2, _descriptor, _descriptor2, _crd, ccclass, property, inspector, Item_bubble;
 
   function _initializerDefineProperty(target, property, descriptor, context) { if (!descriptor) return; Object.defineProperty(target, property, { enumerable: descriptor.enumerable, configurable: descriptor.configurable, writable: descriptor.writable, value: descriptor.initializer ? descriptor.initializer.call(context) : void 0 }); }
 
@@ -32,7 +32,9 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       _cclegacy = _cc.cclegacy;
       __checkObsolete__ = _cc.__checkObsolete__;
       __checkObsoleteInNamespace__ = _cc.__checkObsoleteInNamespace__;
+      Sprite = _cc.Sprite;
       tween = _cc.tween;
+      UIOpacity = _cc.UIOpacity;
       _decorator = _cc._decorator;
       Component = _cc.Component;
       Node = _cc.Node;
@@ -52,7 +54,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
       _cclegacy._RF.push({}, "62262EZlSxNC4qfyQSLPeOZ", "Item_bubble", undefined);
 
-      __checkObsolete__(['tween']);
+      __checkObsolete__(['Sprite', 'tween', 'UIOpacity']);
 
       __checkObsolete__(['_decorator', 'Component', 'Node', 'Color']);
 
@@ -129,8 +131,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           if ((_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
             error: Error()
           }), Logic_Game) : Logic_Game).getCurLayerIndex() != this.layer) return;
+          let opc = this.NodeMask.getComponent(UIOpacity);
           tween(this.NodeMask).to(0.2, {
-            opacity: 0,
             scale: v3(1.5, 1.5, 1.5)
           }).call(() => {
             (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
@@ -138,6 +140,9 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
             }), oops) : oops).message.dispatchEvent((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
               error: Error()
             }), EventName) : EventName).GAME_BUBBLE_BOOM, this);
+          }).start();
+          tween(opc).to(0.2, {
+            opacity: 0
           }).start();
         } //获取泡泡根节点
 
@@ -151,11 +156,12 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
         }
 
         _refreshLayer() {
+          let opc = this.node.getComponent(UIOpacity);
           let bTop = (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
             error: Error()
           }), Logic_Game) : Logic_Game).getCurLayerIndex() == this.layer;
-          this.NodeMask.color = bTop ? Color.GREEN : Color.RED;
-          this.node.opacity = bTop ? 255 : 0.5 * 255;
+          this.NodeMask.getComponent(Sprite).color = bTop ? Color.GREEN : Color.RED;
+          opc.opacity = bTop ? 255 : 0.5 * 255;
         } // update (dt) {}
 
 

@@ -1,4 +1,4 @@
-import { _decorator, Component, Prefab } from "cc";
+import { _decorator, Component, Prefab, UITransform } from "cc";
 import EventName from "../../common/EventName";
 import Item_ElimLoc from "../item/Item_ElimLoc";
 import Item_Sprite from "../item/Item_Sprite";
@@ -20,6 +20,7 @@ import { Item_ShowBall } from "../item/Item_ShowBall";
 import { UIID } from "../common/config/GameUIConfig";
 import { Vec2 } from "cc";
 import { bezier } from "cc";
+import { UtilMgr } from "../../common/UtilMgr";
 
 const { ccclass, property, inspector } = _decorator;
 
@@ -126,17 +127,18 @@ export default class UI_Game extends GameComponent {
 
         tree.pushCorlor(sp.color);
         let node = sp.node;
-        let spPos = node.uiTransform.convertToWorldSpaceAR(v3(0, 0));
-        let spWPos = tree.node.uiTransform.convertToNodeSpaceAR(spPos);
+        let spPos = node.getComponent(UITransform).convertToWorldSpaceAR(v3(0, 0));
+        
+        let spWPos = tree.node.getComponent(UITransform).convertToNodeSpaceAR(spPos);
         let aimPoslc = tree.getNowLocation();
-        let aimPosWd = tree.node.uiTransform.convertToWorldSpaceAR(aimPoslc);
-        let aimPos = node.parent?.uiTransform.convertToNodeSpaceAR(aimPosWd);
+        let aimPosWd = tree.node.getComponent(UITransform).convertToWorldSpaceAR(aimPoslc);
+        let aimPos = node.parent?.getComponent(UITransform).convertToNodeSpaceAR(aimPosWd);
         let bubble = sp.node.parent?.getComponent(Item_bubble);
 
-        let startPos = node.position;
+        let startPos = node.position.clone();
         let controlPoint = this.getBezierControlPoint(v2(startPos.x, startPos.y), v2(aimPoslc.x, aimPoslc.y), 'left', 25);
-        
-        tween(node).to(1, { position: aimPos }).call(() => {
+
+        let callBackSp = () => {
             let color = sp.color
             let item = oops.pool.show(PoolType.Item_Sprite);
             item.setScale(v3(0.5, 0.5, 0.5))
@@ -147,7 +149,22 @@ export default class UI_Game extends GameComponent {
                 cmp.init(color);
                 callback && callback();
             }
-        }).start();
+        }
+        let bezier = [v2(startPos.x, startPos.y), controlPoint, v2(aimPos.x, aimPos.y)];
+        UtilMgr.playBezierTween(node, bezier, 1,callBackSp);
+
+        // tween(node).to(1, { position: aimPos }).call(() => {
+        //     let color = sp.color
+        //     let item = oops.pool.show(PoolType.Item_Sprite);
+        //     item.setScale(v3(0.5, 0.5, 0.5))
+        //     let cmp = item.getComponent(Item_Sprite);
+        //     if (cmp) {
+        //         tree.pushToRoot(cmp, aimPoslc);
+        //         console.log(color);
+        //         cmp.init(color);
+        //         callback && callback();
+        //     }
+        // }).start();
     }
 
     private afterMove() {

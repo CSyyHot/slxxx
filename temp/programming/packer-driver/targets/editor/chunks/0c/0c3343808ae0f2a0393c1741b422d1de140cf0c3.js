@@ -1,7 +1,7 @@
-System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5", "__unresolved_6", "__unresolved_7", "__unresolved_8", "__unresolved_9", "__unresolved_10", "__unresolved_11"], function (_export, _context) {
+System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5", "__unresolved_6", "__unresolved_7", "__unresolved_8", "__unresolved_9", "__unresolved_10", "__unresolved_11", "__unresolved_12"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Prefab, EventName, Item_ElimLoc, Item_Sprite, Item_bubble, v2, tween, v3, Node, oops, PoolType, GameComponent, Logic_Game, LevelBase, PhysicsSystem2D, EPhysics2DDrawFlags, Item_ShowBall, UIID, bezier, _dec, _dec2, _dec3, _dec4, _dec5, _dec6, _class, _class2, _descriptor, _descriptor2, _descriptor3, _descriptor4, _descriptor5, _descriptor6, _crd, ccclass, property, inspector, UI_Game;
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Prefab, UITransform, EventName, Item_ElimLoc, Item_Sprite, Item_bubble, v2, v3, Node, oops, PoolType, GameComponent, Logic_Game, LevelBase, PhysicsSystem2D, EPhysics2DDrawFlags, Item_ShowBall, UIID, UtilMgr, _dec, _dec2, _dec3, _dec4, _dec5, _dec6, _class, _class2, _descriptor, _descriptor2, _descriptor3, _descriptor4, _descriptor5, _descriptor6, _crd, ccclass, property, inspector, UI_Game;
 
   function _initializerDefineProperty(target, property, descriptor, context) { if (!descriptor) return; Object.defineProperty(target, property, { enumerable: descriptor.enumerable, configurable: descriptor.configurable, writable: descriptor.writable, value: descriptor.initializer ? descriptor.initializer.call(context) : void 0 }); }
 
@@ -57,6 +57,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
     _reporterNs.report("UIID", "../common/config/GameUIConfig", _context.meta, extras);
   }
 
+  function _reportPossibleCrUseOfUtilMgr(extras) {
+    _reporterNs.report("UtilMgr", "../../common/UtilMgr", _context.meta, extras);
+  }
+
   return {
     setters: [function (_unresolved_) {
       _reporterNs = _unresolved_;
@@ -66,13 +70,12 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       __checkObsoleteInNamespace__ = _cc.__checkObsoleteInNamespace__;
       _decorator = _cc._decorator;
       Prefab = _cc.Prefab;
+      UITransform = _cc.UITransform;
       v2 = _cc.v2;
-      tween = _cc.tween;
       v3 = _cc.v3;
       Node = _cc.Node;
       PhysicsSystem2D = _cc.PhysicsSystem2D;
       EPhysics2DDrawFlags = _cc.EPhysics2DDrawFlags;
-      bezier = _cc.bezier;
     }, function (_unresolved_2) {
       EventName = _unresolved_2.default;
     }, function (_unresolved_3) {
@@ -95,13 +98,15 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       Item_ShowBall = _unresolved_11.Item_ShowBall;
     }, function (_unresolved_12) {
       UIID = _unresolved_12.UIID;
+    }, function (_unresolved_13) {
+      UtilMgr = _unresolved_13.UtilMgr;
     }],
     execute: function () {
       _crd = true;
 
       _cclegacy._RF.push({}, "b81eerSTwtE1YDJaMmRUOkl", "UI_Game", undefined);
 
-      __checkObsolete__(['_decorator', 'Component', 'Prefab']);
+      __checkObsolete__(['_decorator', 'Component', 'Prefab', 'UITransform']);
 
       __checkObsolete__(['v2', 'tween']);
 
@@ -271,19 +276,18 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           // let items = instantiate(this.prefabSprite);
           tree.pushCorlor(sp.color);
           let node = sp.node;
-          let spPos = node.uiTransform.convertToWorldSpaceAR(v3(0, 0));
-          let spWPos = tree.node.uiTransform.convertToNodeSpaceAR(spPos);
+          let spPos = node.getComponent(UITransform).convertToWorldSpaceAR(v3(0, 0));
+          let spWPos = tree.node.getComponent(UITransform).convertToNodeSpaceAR(spPos);
           let aimPoslc = tree.getNowLocation();
-          let aimPosWd = tree.node.uiTransform.convertToWorldSpaceAR(aimPoslc);
-          let aimPos = (_node$parent = node.parent) == null ? void 0 : _node$parent.uiTransform.convertToNodeSpaceAR(aimPosWd);
+          let aimPosWd = tree.node.getComponent(UITransform).convertToWorldSpaceAR(aimPoslc);
+          let aimPos = (_node$parent = node.parent) == null ? void 0 : _node$parent.getComponent(UITransform).convertToNodeSpaceAR(aimPosWd);
           let bubble = (_sp$node$parent = sp.node.parent) == null ? void 0 : _sp$node$parent.getComponent(_crd && Item_bubble === void 0 ? (_reportPossibleCrUseOfItem_bubble({
             error: Error()
           }), Item_bubble) : Item_bubble);
-          let startPos = node.position;
+          let startPos = node.position.clone();
           let controlPoint = this.getBezierControlPoint(v2(startPos.x, startPos.y), v2(aimPoslc.x, aimPoslc.y), 'left', 25);
-          tween(node).to(1, {
-            position: aimPos
-          }).call(() => {
+
+          let callBackSp = () => {
             let color = sp.color;
             let item = (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
               error: Error()
@@ -301,7 +305,23 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
               cmp.init(color);
               callback && callback();
             }
-          }).start();
+          };
+
+          let bezier = [v2(startPos.x, startPos.y), controlPoint, v2(aimPos.x, aimPos.y)];
+          (_crd && UtilMgr === void 0 ? (_reportPossibleCrUseOfUtilMgr({
+            error: Error()
+          }), UtilMgr) : UtilMgr).playBezierTween(node, bezier, 1, callBackSp); // tween(node).to(1, { position: aimPos }).call(() => {
+          //     let color = sp.color
+          //     let item = oops.pool.show(PoolType.Item_Sprite);
+          //     item.setScale(v3(0.5, 0.5, 0.5))
+          //     let cmp = item.getComponent(Item_Sprite);
+          //     if (cmp) {
+          //         tree.pushToRoot(cmp, aimPoslc);
+          //         console.log(color);
+          //         cmp.init(color);
+          //         callback && callback();
+          //     }
+          // }).start();
         }
 
         afterMove() {
@@ -380,53 +400,42 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
           const controlPoint = v2(midPoint.x + normalVectorX * controlPointDistance, midPoint.y + normalVectorY * controlPointDistance);
           return controlPoint;
-        }
+        } // playfruitsTween() {
+        //     var fruit = this.node;
+        //     var startPos = fruit.position;
+        //     var startAngle = fruit.eulerAngles;
+        //     var fruitTween = tween(startPos);
+        //     const mixY = 6;
+        //     const maxY = 12;
+        //     const mixX = 0;
+        //     const maxX = 0;
+        //     var progressX = (start: number, end: number, current: number, t: number) => {
+        //         current = bezier(start, mixX, maxX, end, t)
+        //         return current;
+        //     };
+        //     var progressY = (start: number, end: number, current: number, t: number) => {
+        //         current = bezier(start, mixY, maxY, end, t);
+        //         return current;
+        //     };
+        //     fruitTween.parallel(
+        //         tween().to(this.playTime, { x: -fruit.position.x }, {
+        //             progress: progressX, easing: "smooth", onUpdate: () => {
+        //                 fruit.setPosition(startPos);
+        //             }
+        //         }),
+        //         tween().to(this.playTime, { y: 0 }, {
+        //             progress: progressY, easing: "smooth", onUpdate: () => {
+        //                 fruit.setPosition(startPos);
+        //             }
+        //         }),
+        //     ).start();
+        //     tween(startAngle).to(this.playTime, { z: 360 }, {
+        //         onUpdate: () => {
+        //             fruit.eulerAngles = startAngle;
+        //         }
+        //     }).start();
+        // }
 
-        playfruitsTween() {
-          var fruit = this.node;
-          var startPos = fruit.position;
-          var startAngle = fruit.eulerAngles;
-          var fruitTween = tween(startPos);
-          const mixY = 6;
-          const maxY = 12;
-          const mixX = 0;
-          const maxX = 0;
-
-          var progressX = (start, end, current, t) => {
-            current = bezier(start, mixX, maxX, end, t);
-            return current;
-          };
-
-          var progressY = (start, end, current, t) => {
-            current = bezier(start, mixY, maxY, end, t);
-            return current;
-          };
-
-          fruitTween.parallel(tween().to(this.playTime, {
-            x: -fruit.position.x
-          }, {
-            progress: progressX,
-            easing: "smooth",
-            onUpdate: () => {
-              fruit.setPosition(startPos);
-            }
-          }), tween().to(this.playTime, {
-            y: 0
-          }, {
-            progress: progressY,
-            easing: "smooth",
-            onUpdate: () => {
-              fruit.setPosition(startPos);
-            }
-          })).start();
-          tween(startAngle).to(this.playTime, {
-            z: 360
-          }, {
-            onUpdate: () => {
-              fruit.eulerAngles = startAngle;
-            }
-          }).start();
-        }
 
       }, (_descriptor = _applyDecoratedDescriptor(_class2.prototype, "levelNode", [_dec], {
         configurable: true,
