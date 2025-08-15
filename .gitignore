@@ -18,31 +18,31 @@ temp/
 # should NOT be excluded as they contain compiler settings and other important
 # information for Eclipse / Flash Builder.
 
-#///////////////////////////
-# Cocos Creator 3D Project
-#///////////////////////////
-oops-plugin-bundle/
-oops-plugin-framework/
-oops-plugin-hot-update/
-oops-plugin-excel-to-json/
-oops_framework_remote/
-library/
-temp/
-local/
-build/
-profiles/
-native
-#//////////////////////////
-# NPM
-#//////////////////////////
-# node_modules/
+# #///////////////////////////
+# # Cocos Creator 3D Project
+# #///////////////////////////
+# oops-plugin-bundle/
+# oops-plugin-framework/
+# oops-plugin-hot-update/
+# oops-plugin-excel-to-json/
+# oops_framework_remote/
+# library/
+# temp/
+# local/
+# build/
+# profiles/
+# native
+# #//////////////////////////
+# # NPM
+# #//////////////////////////
+# # node_modules/
 
-#//////////////////////////
-# VSCode
-#//////////////////////////
-.vscode/
+# #//////////////////////////
+# # VSCode
+# #//////////////////////////
+# .vscode/
 
-#//////////////////////////
-# WebStorm
-#//////////////////////////
-.idea/
+# #//////////////////////////
+# # WebStorm
+# #//////////////////////////
+# .idea/
