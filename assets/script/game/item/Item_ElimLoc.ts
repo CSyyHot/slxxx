@@ -1,4 +1,4 @@
-import { _decorator } from "cc";
+import { _decorator, Tween } from "cc";
 import { ElimLocColor } from "../../common/GameConfig";
 import { Component } from "cc";
 import { Enum } from "cc";
@@ -32,6 +32,8 @@ export default class Item_ElimLoc extends GameComponent {
 
     private m_colorList: ElimLocColor[] = [];
 
+    private m_Tween: Tween = null;
+
     @property({
         type: Number,
         displayName: "序号",
@@ -63,11 +65,12 @@ export default class Item_ElimLoc extends GameComponent {
     }
 
     pushToRoot(i_sp: Item_Sprite, location: Vec3) {
-
+        this.m_Tween && this.m_Tween.stop();
         this.root.addChild(i_sp.node);
         i_sp.node.setPosition(location);
         if (this.root.children.length >= 2) {
             this._playCollision(this.m_colorList[0]);
+            console.log(`清空 ${this.m_index}消除点`);
             this.m_colorList = []; //清空
         }
     }
@@ -104,6 +107,7 @@ export default class Item_ElimLoc extends GameComponent {
 
     public getNowLocation(): Vec3 {
         let num = this.m_colorList.length;
+        console.log(`获取${this.m_index}位置 ${num}`)
         let node = this.locationNode.getChildByName(num.toString());
         let location = new Vec3();
         if (node) {
@@ -130,14 +134,21 @@ export default class Item_ElimLoc extends GameComponent {
         let center1 = sp1.getPosition();
         let center2 = sp2.getPosition();
         let center = center1.add(center2).divide3f(2, 2, 1); //divideScalar(2);
-        tween(sp1).delay(1).to(this.colisiontime, { position: center }).start();
-        tween(sp2).delay(1).to(this.colisiontime, { position: center }).start();
-        this.scheduleOnce(() => {
-            //消除一个
+        this.m_Tween = tween(this.node).parallel(
+            tween(sp1).delay(1).to(this.colisiontime, { position: center }).start(),
+            tween(sp2).delay(1).to(this.colisiontime, { position: center }).start()
+        ).call(() => {
             oops.message.dispatchEvent(EventName.GAME_BUBBLE_REMOVE, color);
             oops.pool.put(sp1);
             oops.pool.put(sp2);
+        }).start();
 
-        }, 1 + this.colisiontime);
+        // this.scheduleOnce(() => {
+        //     //消除一个
+        //     oops.message.dispatchEvent(EventName.GAME_BUBBLE_REMOVE, color);
+        //     oops.pool.put(sp1);
+        //     oops.pool.put(sp2);
+
+        // }, 1 + this.colisiontime);
     }
 }

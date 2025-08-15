@@ -131,7 +131,6 @@ export class UtilMgr {
         // ).start();
         nodeTween.to(duration, endPos, {
             onUpdate(target, ratio) {
-                console.log(node.position);
                 node.position = UtilMgr.quadraticBezier(ratio, startPos, CotrPos, endPos);
             }
         }).start();
