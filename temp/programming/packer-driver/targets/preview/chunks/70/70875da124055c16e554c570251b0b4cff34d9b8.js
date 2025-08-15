@@ -1,0 +1,261 @@
+System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4"], function (_export, _context) {
+  "use strict";
+
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, ElimLocColor, Enum, Node, Vec3, GameComponent, tween, oops, EventName, _dec, _dec2, _dec3, _dec4, _class, _class2, _descriptor, _descriptor2, _descriptor3, _descriptor4, _crd, ccclass, property, inspector, ElimLocType, Item_ElimLoc;
+
+  function _initializerDefineProperty(target, property, descriptor, context) { if (!descriptor) return; Object.defineProperty(target, property, { enumerable: descriptor.enumerable, configurable: descriptor.configurable, writable: descriptor.writable, value: descriptor.initializer ? descriptor.initializer.call(context) : void 0 }); }
+
+  function _applyDecoratedDescriptor(target, property, decorators, descriptor, context) { var desc = {}; Object.keys(descriptor).forEach(function (key) { desc[key] = descriptor[key]; }); desc.enumerable = !!desc.enumerable; desc.configurable = !!desc.configurable; if ('value' in desc || desc.initializer) { desc.writable = true; } desc = decorators.slice().reverse().reduce(function (desc, decorator) { return decorator(target, property, desc) || desc; }, desc); if (context && desc.initializer !== void 0) { desc.value = desc.initializer ? desc.initializer.call(context) : void 0; desc.initializer = undefined; } if (desc.initializer === void 0) { Object.defineProperty(target, property, desc); desc = null; } return desc; }
+
+  function _initializerWarningHelper(descriptor, context) { throw new Error('Decorating class property failed. Please ensure that ' + 'transform-class-properties is enabled and runs after the decorators transform.'); }
+
+  function _reportPossibleCrUseOfElimLocColor(extras) {
+    _reporterNs.report("ElimLocColor", "../../common/GameConfig", _context.meta, extras);
+  }
+
+  function _reportPossibleCrUseOfGameComponent(extras) {
+    _reporterNs.report("GameComponent", "../../../../extensions/oops-plugin-framework/assets/module/common/GameComponent", _context.meta, extras);
+  }
+
+  function _reportPossibleCrUseOfItem_Sprite(extras) {
+    _reporterNs.report("Item_Sprite", "./Item_Sprite", _context.meta, extras);
+  }
+
+  function _reportPossibleCrUseOfoops(extras) {
+    _reporterNs.report("oops", "db://oops-framework/core/Oops", _context.meta, extras);
+  }
+
+  function _reportPossibleCrUseOfEventName(extras) {
+    _reporterNs.report("EventName", "../../common/EventName", _context.meta, extras);
+  }
+
+  return {
+    setters: [function (_unresolved_) {
+      _reporterNs = _unresolved_;
+    }, function (_cc) {
+      _cclegacy = _cc.cclegacy;
+      __checkObsolete__ = _cc.__checkObsolete__;
+      __checkObsoleteInNamespace__ = _cc.__checkObsoleteInNamespace__;
+      _decorator = _cc._decorator;
+      Enum = _cc.Enum;
+      Node = _cc.Node;
+      Vec3 = _cc.Vec3;
+      tween = _cc.tween;
+    }, function (_unresolved_2) {
+      ElimLocColor = _unresolved_2.ElimLocColor;
+    }, function (_unresolved_3) {
+      GameComponent = _unresolved_3.GameComponent;
+    }, function (_unresolved_4) {
+      oops = _unresolved_4.oops;
+    }, function (_unresolved_5) {
+      EventName = _unresolved_5.default;
+    }],
+    execute: function () {
+      _crd = true;
+
+      _cclegacy._RF.push({}, "043baSnJBpH3Zq4UcRsFByZ", "Item_ElimLoc", undefined);
+
+      __checkObsolete__(['_decorator']);
+
+      __checkObsolete__(['Component']);
+
+      __checkObsolete__(['Enum']);
+
+      __checkObsolete__(['Vec2']);
+
+      __checkObsolete__(['v2', 'Node', 'Color']);
+
+      __checkObsolete__(['Vec3']);
+
+      __checkObsolete__(['v3']);
+
+      __checkObsolete__(['tween']);
+
+      ({
+        ccclass,
+        property,
+        inspector
+      } = _decorator);
+
+      _export("ElimLocType", ElimLocType = /*#__PURE__*/function (ElimLocType) {
+        ElimLocType[ElimLocType["lock"] = 0] = "lock";
+        ElimLocType[ElimLocType["unlock"] = 1] = "unlock";
+        ElimLocType[ElimLocType["common"] = 2] = "common";
+        return ElimLocType;
+      }({}));
+
+      _export("default", Item_ElimLoc = (_dec = property({
+        type: Number,
+        displayName: "序号"
+      }), _dec2 = property({
+        type: Enum(ElimLocType),
+        displayName: "消除类型",
+        tooltip: "消除类型"
+      }), _dec3 = property(Node), _dec4 = property(Node), ccclass(_class = (_class2 = class Item_ElimLoc extends (_crd && GameComponent === void 0 ? (_reportPossibleCrUseOfGameComponent({
+        error: Error()
+      }), GameComponent) : GameComponent) {
+        constructor() {
+          super(...arguments);
+          this.m_color = (_crd && ElimLocColor === void 0 ? (_reportPossibleCrUseOfElimLocColor({
+            error: Error()
+          }), ElimLocColor) : ElimLocColor).None;
+          this.m_colorList = [];
+
+          _initializerDefineProperty(this, "m_index", _descriptor, this);
+
+          _initializerDefineProperty(this, "type", _descriptor2, this);
+
+          //消除点
+          _initializerDefineProperty(this, "root", _descriptor3, this);
+
+          //收集点
+          _initializerDefineProperty(this, "locationNode", _descriptor4, this);
+
+          this.colisiontime = 0.3;
+        }
+
+        get color() {
+          return this.m_color;
+        }
+
+        set color(value) {
+          this.m_color = value;
+        }
+
+        init() {
+          this.m_colorList = [];
+        }
+
+        onLoad() {
+          var enumValue = Object.values(_crd && ElimLocColor === void 0 ? (_reportPossibleCrUseOfElimLocColor({
+            error: Error()
+          }), ElimLocColor) : ElimLocColor);
+          this.color = enumValue[Math.floor(Math.random() * enumValue.length)]; // this.setNodeColor(color);
+        }
+
+        pushToRoot(i_sp, location) {
+          this.root.addChild(i_sp.node);
+          i_sp.node.setPosition(location);
+
+          if (this.root.children.length >= 2) {
+            this._playCollision();
+          }
+        }
+
+        pushCorlor(color) {
+          this.m_colorList.push(color);
+        }
+
+        checkCanMove(sp) {
+          if (this.m_colorList.length <= 0) {
+            console.log("\u68C0\u67E5" + this.m_index + "\u65E0\u7CBE\u7075\uFF0C\u53EF\u4EE5\u8D77\u98DE\u3002\u76EE\u6807\u989C\u8272\u4F4D" + sp.color);
+            return true;
+          }
+
+          var color = this.m_colorList[0];
+
+          if (this.type == ElimLocType.unlock) {
+            if (this.root.children.length >= this.locationNode.children.length) {
+              console.log("\u68C0\u67E5" + this.m_index + "\u5DF2\u6EE1\uFF0C\u4E0D\u53EF\u4EE5\u8D77\u98DE\u3002\u76EE\u6807\u989C\u8272\u4F4D" + sp.color);
+              return false;
+            }
+
+            if (color == sp.color) {
+              console.log("\u68C0\u67E5" + this.m_index + "\u53EF\u4EE5\u8D77\u98DE\u3002\u76EE\u6807\u989C\u8272\u4F4D" + sp.color);
+              return true;
+            }
+          } else if (this.type == ElimLocType.common && this.root.children.length < this.locationNode.children.length) {
+            console.log("\u68C0\u67E5" + this.m_index + "\u516C\u5171\u7ED3\u70B9\u3002\u76EE\u6807\u989C\u8272\u4F4D" + sp.color + "\uFF0C\u53EF\u4EE5\u8D77\u98DE");
+            return true;
+          }
+
+          return false;
+        }
+
+        getNowLocation() {
+          var num = this.m_colorList.length;
+          var node = this.locationNode.getChildByName(num.toString());
+          var location = new Vec3();
+
+          if (node) {
+            location = node.position;
+          } else {
+            location = Vec3.ZERO;
+          }
+
+          return location;
+        }
+
+        setNodeColor(color) {}
+
+        //播放两个精灵相撞
+        _playCollision() {
+          console.log('playCollision'); //寻找两个精灵的中心点
+          //播放动画 
+
+          var sp1 = this.root.children[0];
+          var sp2 = this.root.children[1];
+          var center1 = sp1.getPosition();
+          var center2 = sp2.getPosition();
+          var center = center1.add(center2).divide3f(2, 2, 1); //divideScalar(2);
+
+          tween(sp1).delay(1).to(this.colisiontime, {
+            position: center
+          }).start();
+          tween(sp2).delay(1).to(this.colisiontime, {
+            position: center
+          }).start();
+          this.scheduleOnce(() => {
+            //消除一个
+            (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+              error: Error()
+            }), oops) : oops).message.dispatchEvent((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
+              error: Error()
+            }), EventName) : EventName).GAME_BUBBLE_REMOVE, this.m_colorList[0]);
+            (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+              error: Error()
+            }), oops) : oops).pool.put(sp1);
+            (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+              error: Error()
+            }), oops) : oops).pool.put(sp2);
+            this.m_colorList = []; //清空
+          }, 1 + this.colisiontime);
+        }
+
+      }, (_descriptor = _applyDecoratedDescriptor(_class2.prototype, "m_index", [_dec], {
+        configurable: true,
+        enumerable: true,
+        writable: true,
+        initializer: function initializer() {
+          return 0;
+        }
+      }), _descriptor2 = _applyDecoratedDescriptor(_class2.prototype, "type", [_dec2], {
+        configurable: true,
+        enumerable: true,
+        writable: true,
+        initializer: function initializer() {
+          return ElimLocType.common;
+        }
+      }), _descriptor3 = _applyDecoratedDescriptor(_class2.prototype, "root", [_dec3], {
+        configurable: true,
+        enumerable: true,
+        writable: true,
+        initializer: function initializer() {
+          return new Node();
+        }
+      }), _descriptor4 = _applyDecoratedDescriptor(_class2.prototype, "locationNode", [_dec4], {
+        configurable: true,
+        enumerable: true,
+        writable: true,
+        initializer: function initializer() {
+          return new Node();
+        }
+      })), _class2)) || _class));
+
+      _cclegacy._RF.pop();
+
+      _crd = false;
+    }
+  };
+});
+//# sourceMappingURL=70875da124055c16e554c570251b0b4cff34d9b8.js.map

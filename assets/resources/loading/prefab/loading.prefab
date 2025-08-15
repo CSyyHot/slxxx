@@ -226,7 +226,7 @@
       "__id__": 1
     },
     "_children": [],
-    "_active": false,
+    "_active": true,
     "_components": [
       {
         "__id__": 9
@@ -1033,6 +1033,8 @@
       "__id__": 0
     },
     "fileId": "3dI6CU5MVPS4+WmiQzY0D3",
+    "instance": null,
+    "targetOverrides": null,
     "nestedPrefabInstanceRoots": null
   },
   {
@@ -1413,6 +1415,8 @@
       "__id__": 0
     },
     "fileId": "ecgn8y3TJCyrNvvrmyHnya",
+    "instance": null,
+    "targetOverrides": null,
     "nestedPrefabInstanceRoots": null
   },
   {
@@ -1429,7 +1433,7 @@
     },
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 750,
+      "width": 749.9999999999999,
       "height": 1334
     },
     "_anchorPoint": {
