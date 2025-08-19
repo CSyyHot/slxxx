@@ -914,3 +914,27 @@
 2025-8-14 21:14:09-debug: asset-db:refresh-all-database (1186ms)
 2025-8-14 21:14:09-debug: asset-db:worker-effect-data-processing (3ms)
 2025-8-14 21:14:09-debug: asset-db-hook-engine-extends-afterRefresh (4ms)
+2025-8-14 21:17:56-debug: refresh db internal success
+2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/common/UtilMgr.tsbackground: #aaff85; color: #000;color: #000;
+2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/commonbackground: #aaff85; color: #000;color: #000;
+2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/commonscriptbackground: #aaff85; color: #000;color: #000;
+2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/itembackground: #aaff85; color: #000;color: #000;
+2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/prefabbackground: #aaff85; color: #000;color: #000;
+2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/common/GameConfig.tsbackground: #aaff85; color: #000;color: #000;
+2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/itembackground: #aaff85; color: #000;color: #000;
+2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/commonscript/UI_Setting.tsbackground: #aaff85; color: #000;color: #000;
+2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/uibackground: #aaff85; color: #000;color: #000;
+2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble2.prefabbackground: #aaff85; color: #000;color: #000;
+2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble.prefabbackground: #aaff85; color: #000;color: #000;
+2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/UI_Setting.prefabbackground: #aaff85; color: #000;color: #000;
+2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_ElimLoc.tsbackground: #aaff85; color: #000;color: #000;
+2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_bubble.tsbackground: #aaff85; color: #000;color: #000;
+2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/ui/LevelBase.tsbackground: #aaff85; color: #000;color: #000;
+2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Game.tsbackground: #aaff85; color: #000;color: #000;
+2025-8-14 21:17:56-debug: refresh db assets success
+2025-8-14 21:17:56-debug: refresh db oops-framework success
+2025-8-14 21:17:56-debug: Run asset db hook engine-extends:afterRefresh ...
+2025-8-14 21:17:56-debug: Run asset db hook engine-extends:afterRefresh success!
+2025-8-14 21:17:56-debug: asset-db:refresh-all-database (160ms)
+2025-8-14 21:17:56-debug: asset-db:worker-effect-data-processing (1ms)
+2025-8-14 21:17:56-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
