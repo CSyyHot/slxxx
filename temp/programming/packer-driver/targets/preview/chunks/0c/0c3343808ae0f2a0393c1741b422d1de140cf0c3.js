@@ -308,7 +308,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
             if (cmp) {
               tree.pushToRoot(cmp, aimPoslc);
-              console.log(color);
+              console.log("color: " + color + " aimPoslc " + aimPoslc);
               cmp.init(color);
               callback && callback();
             }

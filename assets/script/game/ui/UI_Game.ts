@@ -145,7 +145,7 @@ export default class UI_Game extends GameComponent {
             let cmp = item.getComponent(Item_Sprite);
             if (cmp) {
                 tree.pushToRoot(cmp, aimPoslc);
-                console.log(color);
+                console.log(`color: ${color} aimPoslc ${aimPoslc}` )
                 cmp.init(color);
                 callback && callback();
             }
