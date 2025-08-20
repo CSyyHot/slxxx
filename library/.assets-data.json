@@ -1028,12 +1028,15 @@
     "value": {
       "depends": [
         "5265b7e8-d91e-4e82-86ec-79a570bc7b3e@f9941",
+        "2de28043-18d2-4ab8-85fa-2607b4f39f5f@f9941",
         "061aaec6-48cd-4b79-ac6d-48ec54f4ed90@f9941",
         "55d691b6-7d76-4dbd-9def-0963d24c3156@f9941",
         "8a7b1fbc-70b8-4533-92bc-7a347c7c4d8c@f9941",
         "411828d7-e849-428a-a8b4-831701d50818@f9941",
         "fbeca3b7-60bf-4937-afc3-788f0a5114c3@f9941",
         "6313fa18-19bc-43dc-8823-f99663602e41@f9941",
+        "dcce5dc8-3964-4480-98a5-2e3554ef50dd@f9941",
+        "a6498506-3427-4cf4-ad9b-0e0977ce43d9@f9941",
         "8ce6a251-6b90-48fb-8111-7cdcc2430090@f9941",
         "bd0f072f-a0ce-4128-9b23-74c9b9616a57@f9941"
       ],
@@ -3573,9 +3576,7 @@
   },
   "8dd73b34-1eb8-4902-b2a1-79f5775ec837": {
     "url": "db://assets/res/home/res/hall/主界面.jpg",
-    "value": {
-      "depends": []
-    },
+    "value": {},
     "versionCode": 1
   },
   "8dd73b34-1eb8-4902-b2a1-79f5775ec837@6c48a": {
@@ -4046,6 +4047,106 @@
   "a93148e6-f2f6-4b5e-8750-48b6fff1c1f4": {
     "url": "db://assets/script/common/UtilMgr.ts",
     "value": {},
+    "versionCode": 1
+  },
+  "c368799d-9caa-4178-905e-4214d37aeca3": {
+    "url": "db://assets/res/home/res/hall/收集精灵1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c368799d-9caa-4178-905e-4214d37aeca3@6c48a": {
+    "url": "db://assets/res/home/res/hall/收集精灵1.png@6c48a",
+    "value": {
+      "depends": [
+        "c368799d-9caa-4178-905e-4214d37aeca3"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c368799d-9caa-4178-905e-4214d37aeca3@f9941": {
+    "url": "db://assets/res/home/res/hall/收集精灵1.png@f9941",
+    "value": {
+      "depends": [
+        "c368799d-9caa-4178-905e-4214d37aeca3@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "dcce5dc8-3964-4480-98a5-2e3554ef50dd": {
+    "url": "db://assets/res/home/res/hall/关卡图标.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "dcce5dc8-3964-4480-98a5-2e3554ef50dd@6c48a": {
+    "url": "db://assets/res/home/res/hall/关卡图标.png@6c48a",
+    "value": {
+      "depends": [
+        "dcce5dc8-3964-4480-98a5-2e3554ef50dd"
+      ]
+    },
+    "versionCode": 1
+  },
+  "dcce5dc8-3964-4480-98a5-2e3554ef50dd@f9941": {
+    "url": "db://assets/res/home/res/hall/关卡图标.png@f9941",
+    "value": {
+      "depends": [
+        "dcce5dc8-3964-4480-98a5-2e3554ef50dd@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2de28043-18d2-4ab8-85fa-2607b4f39f5f": {
+    "url": "db://assets/res/home/res/hall/主界面效果.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "2de28043-18d2-4ab8-85fa-2607b4f39f5f@6c48a": {
+    "url": "db://assets/res/home/res/hall/主界面效果.jpg@6c48a",
+    "value": {
+      "depends": [
+        "2de28043-18d2-4ab8-85fa-2607b4f39f5f"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2de28043-18d2-4ab8-85fa-2607b4f39f5f@f9941": {
+    "url": "db://assets/res/home/res/hall/主界面效果.jpg@f9941",
+    "value": {
+      "depends": [
+        "2de28043-18d2-4ab8-85fa-2607b4f39f5f@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a6498506-3427-4cf4-ad9b-0e0977ce43d9": {
+    "url": "db://assets/res/home/res/hall/顶部云.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a6498506-3427-4cf4-ad9b-0e0977ce43d9@6c48a": {
+    "url": "db://assets/res/home/res/hall/顶部云.png@6c48a",
+    "value": {
+      "depends": [
+        "a6498506-3427-4cf4-ad9b-0e0977ce43d9"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a6498506-3427-4cf4-ad9b-0e0977ce43d9@f9941": {
+    "url": "db://assets/res/home/res/hall/顶部云.png@f9941",
+    "value": {
+      "depends": [
+        "a6498506-3427-4cf4-ad9b-0e0977ce43d9@6c48a"
+      ]
+    },
     "versionCode": 1
   }
 }

@@ -6,19 +6,19 @@
     "strict": true,
     "types": [
       "./temp/declarations/cc.custom-macro",
-      "./temp/declarations/jsb",
       "./temp/declarations/cc",
+      "./temp/declarations/jsb",
       "./temp/declarations/cc.env"
     ],
     "paths": {
       "db://internal/*": [
-        "/Applications/Cocos/Creator/3.8.5/CocosCreator.app/Contents/Resources/resources/3d/engine/editor/assets/*"
+        "C:\\ProgramData\\cocos\\editors\\Creator\\3.8.5\\resources\\resources\\3d\\engine\\editor\\assets\\*"
       ],
       "db://assets/*": [
-        "/Users/coco/Documents/creator/slxxx/assets/*"
+        "D:\\WorkSpace\\slxxx\\assets\\*"
       ],
       "db://oops-framework/*": [
-        "/Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/*"
+        "D:\\WorkSpace\\slxxx\\extensions\\oops-plugin-framework\\assets\\*"
       ]
     },
     "experimentalDecorators": true,

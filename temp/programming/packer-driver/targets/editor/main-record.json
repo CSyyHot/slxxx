@@ -1,7 +1,7 @@
 {
   "modules": {
     "cce:/internal/x/cc": {
-      "mTimestamp": 6734.8714,
+      "mTimestamp": 7087.9413,
       "chunkId": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b",
       "imports": [
         {
@@ -724,7 +724,7 @@
       ]
     },
     "cce:/internal/x/prerequisite-imports": {
-      "mTimestamp": 186551117.0424,
+      "mTimestamp": 10820.948,
       "chunkId": "6d8fd2b0177941b032ddc0733af48a561fb60657",
       "imports": [
         {
@@ -9974,7 +9974,7 @@
       ]
     },
     "cce:/internal/code-quality/cr.mjs": {
-      "mTimestamp": 1755051625182,
+      "mTimestamp": 1755659880149,
       "chunkId": "6a5019a719a9014c047e67aa1cf34453ab8392ce",
       "imports": [],
       "type": "esm",
@@ -24734,7 +24734,7 @@
     },
     "file:///D:/WorkSpace/slxxx/assets/script/game/item/Item_ElimLoc.ts": {
       "mTimestamp": {
-        "mtime": 1755236480336.5876,
+        "mtime": 1755659330508.7502,
         "uuid": "043ba4a7-241a-47dd-9ab8-51c46c141c99"
       },
       "chunkId": "6a18e5734006b05fa02cd38a644e056b5fd261f3",
@@ -24830,6 +24830,20 @@
           }
         },
         {
+          "value": "./Item_Sprite",
+          "resolved": "__unresolved_3",
+          "loc": {
+            "start": {
+              "line": 10,
+              "column": 24
+            },
+            "end": {
+              "line": 10,
+              "column": 39
+            }
+          }
+        },
+        {
           "value": "cc",
           "loc": {
             "start": {
@@ -24844,7 +24858,7 @@
         },
         {
           "value": "db://oops-framework/core/Oops",
-          "resolved": "__unresolved_3",
+          "resolved": "__unresolved_4",
           "loc": {
             "start": {
               "line": 12,
@@ -24858,7 +24872,7 @@
         },
         {
           "value": "../../common/EventName",
-          "resolved": "__unresolved_4",
+          "resolved": "__unresolved_5",
           "loc": {
             "start": {
               "line": 13,
@@ -24933,6 +24947,13 @@
           "resolved": {
             "type": "module",
             "url": "file:///D:/WorkSpace/slxxx/extensions/oops-plugin-framework/assets/module/common/GameComponent.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///D:/WorkSpace/slxxx/assets/script/game/item/Item_Sprite.ts"
           },
           "messages": []
         },
