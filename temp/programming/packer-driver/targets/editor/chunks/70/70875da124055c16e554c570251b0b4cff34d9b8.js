@@ -55,7 +55,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
       _cclegacy._RF.push({}, "043baSnJBpH3Zq4UcRsFByZ", "Item_ElimLoc", undefined);
 
-      __checkObsolete__(['_decorator']);
+      __checkObsolete__(['_decorator', 'Tween']);
 
       __checkObsolete__(['Component']);
 
@@ -100,6 +100,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
             error: Error()
           }), ElimLocColor) : ElimLocColor).None;
           this.m_colorList = [];
+          this.m_Tween = null;
 
           _initializerDefineProperty(this, "m_index", _descriptor, this);
 
@@ -134,11 +135,15 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
         }
 
         pushToRoot(i_sp, location) {
+          this.m_Tween && this.m_Tween.stop();
           this.root.addChild(i_sp.node);
           i_sp.node.setPosition(location);
 
           if (this.root.children.length >= 2) {
-            this._playCollision();
+            this._playCollision(this.m_colorList[0]);
+
+            console.log(`清空 ${this.m_index}消除点`);
+            this.m_colorList = []; //清空
           }
         }
 
@@ -174,6 +179,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
         getNowLocation() {
           let num = this.m_colorList.length;
+          console.log(`获取${this.m_index}位置 ${num}`);
           let node = this.locationNode.getChildByName(num.toString());
           let location = new Vec3();
 
@@ -189,7 +195,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
         setNodeColor(color) {}
 
         //播放两个精灵相撞
-        _playCollision() {
+        _playCollision(color) {
           console.log('playCollision'); //寻找两个精灵的中心点
           //播放动画 
 
@@ -199,27 +205,28 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           let center2 = sp2.getPosition();
           let center = center1.add(center2).divide3f(2, 2, 1); //divideScalar(2);
 
-          tween(sp1).delay(1).to(this.colisiontime, {
+          this.m_Tween = tween(this.node).parallel(tween(sp1).delay(1).to(this.colisiontime, {
             position: center
-          }).start();
-          tween(sp2).delay(1).to(this.colisiontime, {
+          }).start(), tween(sp2).delay(1).to(this.colisiontime, {
             position: center
-          }).start();
-          this.scheduleOnce(() => {
-            //消除一个
+          }).start()).call(() => {
             (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
               error: Error()
             }), oops) : oops).message.dispatchEvent((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
               error: Error()
-            }), EventName) : EventName).GAME_BUBBLE_REMOVE, this.m_colorList[0]);
+            }), EventName) : EventName).GAME_BUBBLE_REMOVE, color);
             (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
               error: Error()
             }), oops) : oops).pool.put(sp1);
             (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
               error: Error()
             }), oops) : oops).pool.put(sp2);
-            this.m_colorList = []; //清空
-          }, 1 + this.colisiontime);
+          }).start(); // this.scheduleOnce(() => {
+          //     //消除一个
+          //     oops.message.dispatchEvent(EventName.GAME_BUBBLE_REMOVE, color);
+          //     oops.pool.put(sp1);
+          //     oops.pool.put(sp2);
+          // }, 1 + this.colisiontime);
         }
 
       }, (_descriptor = _applyDecoratedDescriptor(_class2.prototype, "m_index", [_dec], {
