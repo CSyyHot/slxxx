@@ -2,22 +2,22 @@
   "ver": "1.0.27",
   "importer": "image",
   "imported": true,
-  "uuid": "8dd73b34-1eb8-4902-b2a1-79f5775ec837",
+  "uuid": "a6498506-3427-4cf4-ad9b-0e0977ce43d9",
   "files": [
-    ".jpg",
-    ".json"
+    ".json",
+    ".png"
   ],
   "subMetas": {
     "6c48a": {
       "importer": "texture",
-      "uuid": "8dd73b34-1eb8-4902-b2a1-79f5775ec837@6c48a",
-      "displayName": "主界面",
+      "uuid": "a6498506-3427-4cf4-ad9b-0e0977ce43d9@6c48a",
+      "displayName": "顶部云",
       "id": "6c48a",
       "name": "texture",
       "userData": {
         "wrapModeS": "clamp-to-edge",
         "wrapModeT": "clamp-to-edge",
-        "imageUuidOrDatabaseUri": "8dd73b34-1eb8-4902-b2a1-79f5775ec837",
+        "imageUuidOrDatabaseUri": "a6498506-3427-4cf4-ad9b-0e0977ce43d9",
         "isUuid": true,
         "visible": false,
         "minfilter": "linear",
@@ -34,8 +34,8 @@
     },
     "f9941": {
       "importer": "sprite-frame",
-      "uuid": "8dd73b34-1eb8-4902-b2a1-79f5775ec837@f9941",
-      "displayName": "主界面",
+      "uuid": "a6498506-3427-4cf4-ad9b-0e0977ce43d9@f9941",
+      "displayName": "顶部云",
       "id": "f9941",
       "name": "spriteFrame",
       "userData": {
@@ -46,10 +46,10 @@
         "offsetY": 0,
         "trimX": 0,
         "trimY": 0,
-        "width": 2200,
-        "height": 3400,
-        "rawWidth": 2200,
-        "rawHeight": 3400,
+        "width": 1100,
+        "height": 448,
+        "rawWidth": 1100,
+        "rawHeight": 448,
         "borderTop": 0,
         "borderBottom": 0,
         "borderLeft": 0,
@@ -61,17 +61,17 @@
         "meshType": 0,
         "vertices": {
           "rawPosition": [
-            -1100,
-            -1700,
+            -550,
+            -224,
             0,
-            1100,
-            -1700,
+            550,
+            -224,
             0,
-            -1100,
-            1700,
+            -550,
+            224,
             0,
-            1100,
-            1700,
+            550,
+            224,
             0
           ],
           "indexes": [
@@ -84,12 +84,12 @@
           ],
           "uv": [
             0,
-            3400,
-            2200,
-            3400,
+            448,
+            1100,
+            448,
             0,
             0,
-            2200,
+            1100,
             0
           ],
           "nuv": [
@@ -103,18 +103,18 @@
             1
           ],
           "minPos": [
-            -1100,
-            -1700,
+            -550,
+            -224,
             0
           ],
           "maxPos": [
-            1100,
-            1700,
+            550,
+            224,
             0
           ]
         },
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "8dd73b34-1eb8-4902-b2a1-79f5775ec837@6c48a",
+        "imageUuidOrDatabaseUri": "a6498506-3427-4cf4-ad9b-0e0977ce43d9@6c48a",
         "atlasUuid": ""
       },
       "ver": "1.0.12",
@@ -127,8 +127,8 @@
   },
   "userData": {
     "type": "sprite-frame",
-    "hasAlpha": false,
+    "hasAlpha": true,
     "fixAlphaTransparencyArtifacts": false,
-    "redirect": "8dd73b34-1eb8-4902-b2a1-79f5775ec837@6c48a"
+    "redirect": "a6498506-3427-4cf4-ad9b-0e0977ce43d9@6c48a"
   }
 }

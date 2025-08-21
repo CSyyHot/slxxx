@@ -68,7 +68,10 @@ export default class Item_ElimLoc extends GameComponent {
         this.m_Tween && this.m_Tween.stop();
         this.root.addChild(i_sp.node);
         i_sp.node.setPosition(location);
-        if (this.root.children.length >= 2) {
+        if (this.type == ElimLocType.common) {
+            this._playCommonCollision();
+        }
+        else if (this.root.children.length >= 2) {
             this._playCollision(this.m_colorList[0]);
             console.log(`清空 ${this.m_index}消除点`);
             this.m_colorList = []; //清空
@@ -150,5 +153,58 @@ export default class Item_ElimLoc extends GameComponent {
         //     oops.pool.put(sp2);
 
         // }, 1 + this.colisiontime);
+    }
+
+    private _playCommonCollision(): void {
+        //找到两个相同颜色的子结点相撞
+        let pairs = this._findSameColor();
+        if (pairs.length > 0) {
+            pairs.forEach(([item1, item2]) => {
+                let color = item1.color;
+                let index1 = this.m_colorList.indexOf(color);
+                let index2 = this.m_colorList.indexOf(color, -1);
+                if (index1 != -1 && index2 != -1) {
+                    this.m_colorList.splice(index1, 1);
+                    this.m_colorList.splice(index2, 1);
+                }
+                let sp1 = item1.node
+                let sp2 = item2.node;
+                let center1 = sp1.getPosition();
+                let center2 = sp2.getPosition();
+                let center = center1.add(center2).divide3f(2, 2, 1); //divideScalar(2);
+                this.m_Tween = tween(this.node).parallel(
+                    tween(sp1).delay(1).to(this.colisiontime, { position: center }).start(),
+                    tween(sp2).delay(1).to(this.colisiontime, { position: center }).start()
+                ).call(() => {
+                    oops.message.dispatchEvent(EventName.GAME_BUBBLE_REMOVE, color);
+                    oops.pool.put(sp1);
+                    oops.pool.put(sp2);
+                }).start();
+            })
+        }
+    }
+
+    private _findSameColor() {
+        let all = this.root.getComponentsInChildren(Item_Sprite);
+        const colorGroups = all.reduce((groups, item) => {
+            const color = item.color;
+            if (!groups[color]) {
+                groups[color] = [];
+            }
+            groups[color].push(item);
+            return groups;
+        }, {} as Record<ElimLocColor, Item_Sprite[]>);
+
+        const result: [Item_Sprite, Item_Sprite][] = [];
+        Object.values(colorGroups).forEach((group) => {
+            if (group.length >= 2) {
+                for (let i = 0; i < group.length; i++) {
+                    for (let j = i + 1; j < group.length; j++) {
+                        result.push([group[i], group[j]]);
+                    }
+                }
+            }
+        });
+        return result;
     }
 }
