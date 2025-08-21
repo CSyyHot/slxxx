@@ -1,7 +1,7 @@
-System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4"], function (_export, _context) {
+System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, ElimLocColor, Enum, Node, Vec3, GameComponent, tween, oops, EventName, _dec, _dec2, _dec3, _dec4, _class, _class2, _descriptor, _descriptor2, _descriptor3, _descriptor4, _crd, ccclass, property, inspector, ElimLocType, Item_ElimLoc;
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, ElimLocColor, Enum, Node, Vec3, GameComponent, Item_Sprite, tween, oops, EventName, _dec, _dec2, _dec3, _dec4, _class, _class2, _descriptor, _descriptor2, _descriptor3, _descriptor4, _crd, ccclass, property, inspector, ElimLocType, Item_ElimLoc;
 
   function _initializerDefineProperty(target, property, descriptor, context) { if (!descriptor) return; Object.defineProperty(target, property, { enumerable: descriptor.enumerable, configurable: descriptor.configurable, writable: descriptor.writable, value: descriptor.initializer ? descriptor.initializer.call(context) : void 0 }); }
 
@@ -46,9 +46,11 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
     }, function (_unresolved_3) {
       GameComponent = _unresolved_3.GameComponent;
     }, function (_unresolved_4) {
-      oops = _unresolved_4.oops;
+      Item_Sprite = _unresolved_4.default;
     }, function (_unresolved_5) {
-      EventName = _unresolved_5.default;
+      oops = _unresolved_5.oops;
+    }, function (_unresolved_6) {
+      EventName = _unresolved_6.default;
     }],
     execute: function () {
       _crd = true;
@@ -135,11 +137,13 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
         }
 
         pushToRoot(i_sp, location) {
-          this.m_Tween && this.m_Tween.stop();
+          // this.m_Tween && this.m_Tween.stop();
           this.root.addChild(i_sp.node);
           i_sp.node.setPosition(location);
 
-          if (this.root.children.length >= 2) {
+          if (this.type == ElimLocType.common) {
+            this._playCommonCollision();
+          } else if (this.root.children.length >= 2) {
             this._playCollision(this.m_colorList[0]);
 
             console.log(`清空 ${this.m_index}消除点`);
@@ -148,10 +152,27 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
         }
 
         pushCorlor(color) {
-          this.m_colorList.push(color);
+          let noneIndex = this.m_colorList.indexOf((_crd && ElimLocColor === void 0 ? (_reportPossibleCrUseOfElimLocColor({
+            error: Error()
+          }), ElimLocColor) : ElimLocColor).None);
+
+          if (noneIndex != -1) {
+            this.m_colorList[noneIndex] = color;
+            return noneIndex + 1;
+          } else {
+            this.m_colorList.push(color);
+            return this.m_colorList.length;
+          }
         }
 
         checkCanMove(sp) {
+          let sublist = this.m_colorList.filter(value => {
+            return value != (_crd && ElimLocColor === void 0 ? (_reportPossibleCrUseOfElimLocColor({
+              error: Error()
+            }), ElimLocColor) : ElimLocColor).None;
+          });
+          let isFull = sublist.length >= this.locationNode.children.length;
+
           if (this.m_colorList.length <= 0) {
             console.log(`检查${this.m_index}无精灵，可以起飞。目标颜色位${sp.color}`);
             return true;
@@ -160,7 +181,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           let color = this.m_colorList[0];
 
           if (this.type == ElimLocType.unlock) {
-            if (this.root.children.length >= this.locationNode.children.length) {
+            if (this.root.children.length >= this.locationNode.children.length || isFull) {
               console.log(`检查${this.m_index}已满，不可以起飞。目标颜色位${sp.color}`);
               return false;
             }
@@ -169,7 +190,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
               console.log(`检查${this.m_index}可以起飞。目标颜色位${sp.color}`);
               return true;
             }
-          } else if (this.type == ElimLocType.common && this.root.children.length < this.locationNode.children.length) {
+          } else if (this.type == ElimLocType.common && !isFull) {
             console.log(`检查${this.m_index}公共结点。目标颜色位${sp.color}，可以起飞`);
             return true;
           }
@@ -178,9 +199,33 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
         }
 
         getNowLocation() {
-          let num = this.m_colorList.length;
+          let num = this.m_colorList.length; //公共结点先判断有没有消除掉的空位
+
+          if (this.type == ElimLocType.common) {
+            let noneIndex = this.m_colorList.indexOf((_crd && ElimLocColor === void 0 ? (_reportPossibleCrUseOfElimLocColor({
+              error: Error()
+            }), ElimLocColor) : ElimLocColor).None);
+
+            if (noneIndex != -1) {
+              num = noneIndex + 1;
+            }
+          }
+
           console.log(`获取${this.m_index}位置 ${num}`);
           let node = this.locationNode.getChildByName(num.toString());
+          let location = new Vec3();
+
+          if (node) {
+            location = node.position;
+          } else {
+            location = Vec3.ZERO;
+          }
+
+          return location;
+        }
+
+        getLocationForIndex(index) {
+          let node = this.locationNode.getChildByName(index.toString());
           let location = new Vec3();
 
           if (node) {
@@ -227,6 +272,79 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           //     oops.pool.put(sp1);
           //     oops.pool.put(sp2);
           // }, 1 + this.colisiontime);
+        }
+
+        _playCommonCollision() {
+          //找到两个相同颜色的子结点相撞
+          let pairs = this._findSameColor();
+
+          if (pairs.length > 0) {
+            pairs.forEach(([item1, item2]) => {
+              let color = item1.color;
+              let index1 = this.m_colorList.indexOf(color);
+              let index2 = this.m_colorList.indexOf(color, index1 + 1);
+
+              if (index1 != -1 && index2 != -1) {
+                this.m_colorList[index1] = (_crd && ElimLocColor === void 0 ? (_reportPossibleCrUseOfElimLocColor({
+                  error: Error()
+                }), ElimLocColor) : ElimLocColor).None;
+                this.m_colorList[index2] = (_crd && ElimLocColor === void 0 ? (_reportPossibleCrUseOfElimLocColor({
+                  error: Error()
+                }), ElimLocColor) : ElimLocColor).None;
+                let sp1 = item1.node;
+                let sp2 = item2.node;
+                let center1 = sp1.getPosition();
+                let center2 = sp2.getPosition();
+                let center = center1.add(center2).divide3f(2, 2, 1); //divideScalar(2);
+
+                this.m_Tween = tween(sp1).parallel(tween(sp1).delay(1).to(this.colisiontime, {
+                  position: center
+                }).start(), tween(sp2).delay(1).to(this.colisiontime, {
+                  position: center
+                }).start()).call(() => {
+                  (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+                    error: Error()
+                  }), oops) : oops).message.dispatchEvent((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
+                    error: Error()
+                  }), EventName) : EventName).GAME_BUBBLE_REMOVE, color);
+                  (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+                    error: Error()
+                  }), oops) : oops).pool.put(sp1);
+                  (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+                    error: Error()
+                  }), oops) : oops).pool.put(sp2);
+                }).start(); // this.m_colorList.splice(index1, 1);
+                // this.m_colorList.splice(index2, 1);
+              }
+            });
+          }
+        }
+
+        _findSameColor() {
+          let all = this.root.getComponentsInChildren(_crd && Item_Sprite === void 0 ? (_reportPossibleCrUseOfItem_Sprite({
+            error: Error()
+          }), Item_Sprite) : Item_Sprite);
+          const colorGroups = all.reduce((groups, item) => {
+            const color = item.color;
+
+            if (!groups[color]) {
+              groups[color] = [];
+            }
+
+            groups[color].push(item);
+            return groups;
+          }, {});
+          const result = [];
+          Object.values(colorGroups).forEach(group => {
+            if (group.length >= 2) {
+              for (let i = 0; i < group.length; i++) {
+                for (let j = i + 1; j < group.length; j++) {
+                  result.push([group[i], group[j]]);
+                }
+              }
+            }
+          });
+          return result;
         }
 
       }, (_descriptor = _applyDecoratedDescriptor(_class2.prototype, "m_index", [_dec], {

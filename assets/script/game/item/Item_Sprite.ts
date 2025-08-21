@@ -23,9 +23,10 @@ export default class Item_Sprite extends GameComponent {
     }
 
     protected onLoad(): void {
-        let enumValue = Object.values(ElimLocColor);
-        this.color = enumValue[Math.floor(Math.random() * enumValue.length)];
-        this.setSprite(this.sp_Img,`img/sprites/${this.color}/spriteFrame`,'game')
+        // let enumValue = Object.values(ElimLocColor);
+        // enumValue.splice(0,1);
+        // this.color = enumValue[Math.floor(Math.random() * enumValue.length)];
+        // this.setSprite(this.sp_Img,`img/sprites/${this.color}/spriteFrame`,'game')
     }
 
     start(){

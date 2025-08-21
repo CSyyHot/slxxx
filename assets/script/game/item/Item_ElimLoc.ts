@@ -65,7 +65,7 @@ export default class Item_ElimLoc extends GameComponent {
     }
 
     pushToRoot(i_sp: Item_Sprite, location: Vec3) {
-        this.m_Tween && this.m_Tween.stop();
+        // this.m_Tween && this.m_Tween.stop();
         this.root.addChild(i_sp.node);
         i_sp.node.setPosition(location);
         if (this.type == ElimLocType.common) {
@@ -79,19 +79,30 @@ export default class Item_ElimLoc extends GameComponent {
     }
 
     pushCorlor(color: ElimLocColor) {
-        this.m_colorList.push(color);
+        let noneIndex = this.m_colorList.indexOf(ElimLocColor.None);
+        if (noneIndex != -1) {
+            this.m_colorList[noneIndex] = color;
+            return noneIndex + 1;
+        } else {
+            this.m_colorList.push(color);
+            return this.m_colorList.length;
+        }
     }
 
 
     public checkCanMove(sp: Item_Sprite): boolean {
-
+        let sublist = this.m_colorList.filter((value) => {
+            return value != ElimLocColor.None
+        })
+        let isFull = sublist.length >= this.locationNode.children.length;
         if (this.m_colorList.length <= 0) {
             console.log(`检查${this.m_index}无精灵，可以起飞。目标颜色位${sp.color}`)
             return true;
         }
         let color = this.m_colorList[0];
         if (this.type == ElimLocType.unlock) {
-            if (this.root.children.length >= this.locationNode.children.length) {
+            if (this.root.children.length >= this.locationNode.children.length
+                || isFull) {
                 console.log(`检查${this.m_index}已满，不可以起飞。目标颜色位${sp.color}`)
                 return false;
             }
@@ -100,7 +111,7 @@ export default class Item_ElimLoc extends GameComponent {
                 return true;
             }
         }
-        else if (this.type == ElimLocType.common && this.root.children.length < this.locationNode.children.length) {
+        else if (this.type == ElimLocType.common && !isFull) {
             console.log(`检查${this.m_index}公共结点。目标颜色位${sp.color}，可以起飞`)
             return true;
         }
@@ -110,6 +121,13 @@ export default class Item_ElimLoc extends GameComponent {
 
     public getNowLocation(): Vec3 {
         let num = this.m_colorList.length;
+        //公共结点先判断有没有消除掉的空位
+        if (this.type == ElimLocType.common) {
+            let noneIndex = this.m_colorList.indexOf(ElimLocColor.None);
+            if (noneIndex != -1) {
+                num = noneIndex + 1;
+            }
+        }
         console.log(`获取${this.m_index}位置 ${num}`)
         let node = this.locationNode.getChildByName(num.toString());
         let location = new Vec3();
@@ -120,6 +138,18 @@ export default class Item_ElimLoc extends GameComponent {
             location = Vec3.ZERO;
         }
 
+        return location;
+    }
+
+    public getLocationForIndex(index: number) {
+        let node = this.locationNode.getChildByName(index.toString());
+        let location = new Vec3();
+        if (node) {
+            location = node.position
+        }
+        else {
+            location = Vec3.ZERO;
+        }
         return location;
     }
 
@@ -162,24 +192,27 @@ export default class Item_ElimLoc extends GameComponent {
             pairs.forEach(([item1, item2]) => {
                 let color = item1.color;
                 let index1 = this.m_colorList.indexOf(color);
-                let index2 = this.m_colorList.indexOf(color, -1);
+                let index2 = this.m_colorList.indexOf(color, index1 + 1);
                 if (index1 != -1 && index2 != -1) {
-                    this.m_colorList.splice(index1, 1);
-                    this.m_colorList.splice(index2, 1);
+                    this.m_colorList[index1] = ElimLocColor.None;
+                    this.m_colorList[index2] = ElimLocColor.None;
+                    let sp1 = item1.node
+                    let sp2 = item2.node;
+                    let center1 = sp1.getPosition();
+                    let center2 = sp2.getPosition();
+                    let center = center1.add(center2).divide3f(2, 2, 1); //divideScalar(2);
+                    this.m_Tween = tween(this.node).parallel(
+                        tween(sp1).delay(1).to(this.colisiontime, { position: center }).start(),
+                        tween(sp2).delay(1).to(this.colisiontime, { position: center }).start()
+                    ).call(() => {
+                        oops.message.dispatchEvent(EventName.GAME_BUBBLE_REMOVE, color);
+                        oops.pool.put(sp1);
+                        oops.pool.put(sp2);
+                    }).start();
+                    // this.m_colorList.splice(index1, 1);
+                    // this.m_colorList.splice(index2, 1);
                 }
-                let sp1 = item1.node
-                let sp2 = item2.node;
-                let center1 = sp1.getPosition();
-                let center2 = sp2.getPosition();
-                let center = center1.add(center2).divide3f(2, 2, 1); //divideScalar(2);
-                this.m_Tween = tween(this.node).parallel(
-                    tween(sp1).delay(1).to(this.colisiontime, { position: center }).start(),
-                    tween(sp2).delay(1).to(this.colisiontime, { position: center }).start()
-                ).call(() => {
-                    oops.message.dispatchEvent(EventName.GAME_BUBBLE_REMOVE, color);
-                    oops.pool.put(sp1);
-                    oops.pool.put(sp2);
-                }).start();
+
             })
         }
     }

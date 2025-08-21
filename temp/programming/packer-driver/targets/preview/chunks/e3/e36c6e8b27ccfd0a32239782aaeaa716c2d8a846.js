@@ -13,7 +13,7 @@ System.register(["cc"], function (_export, _context) {
       _cclegacy._RF.push({}, "f991cLHjVhOIZtZz95HdSNi", "GameConfig", undefined);
 
       _export("ElimLocColor", ElimLocColor = /*#__PURE__*/function (ElimLocColor) {
-        ElimLocColor["None"] = "\u6A59\u8272";
+        ElimLocColor["None"] = "\u7A7A\u8272";
         ElimLocColor["Orange"] = "\u6A59\u8272";
         ElimLocColor["Pink"] = "\u7C89\u8272";
         ElimLocColor["Purple"] = "\u7D2B\u8272";

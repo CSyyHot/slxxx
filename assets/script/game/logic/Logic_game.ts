@@ -32,5 +32,14 @@ export default class Logic_Game extends SingletonMgr<Logic_Game> {
     }
 
     
+    public static shuffleColors(colors:any[]):any[]{
+        for (let i = colors.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [colors[i], colors[j]] = [colors[j], colors[i]];
+        }
+        return colors;
+    }
+
+    
 }
 

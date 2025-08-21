@@ -1740,10 +1740,6 @@
     "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\主界面.jpg.meta": {
       "time": 1752573958119.735
     },
-    "D:\\WorkSpace\\slxxx\\assets\\res\\home\\res\\hall\\主界面.jpg": {
-      "time": 1752573521627.734,
-      "uuid": "8dd73b34-1eb8-4902-b2a1-79f5775ec837"
-    },
     "/Users/coco/Documents/creator/slxxx/assets/res": {
       "time": 1751902030667.424,
       "uuid": "8f8cb9ea-ea57-4880-b425-66224645dae9"
@@ -1817,11 +1813,11 @@
       "uuid": "12e83b14-90dd-4aeb-906c-8a1d5e1d74b1"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/prefabs": {
-      "time": 1753194088707.4146,
+      "time": 1755786145415.3306,
       "uuid": "970e0928-cb9e-4a2e-90f2-6f5ea29ed925"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/prefabs": {
-      "time": 1752578945142.2188,
+      "time": 1755785782470.5645,
       "uuid": "baa0eb59-697f-45e1-9aba-cbb0c3179d1e"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res": {
@@ -1897,7 +1893,7 @@
       "uuid": "b005e8c9-418f-4529-8b5c-862aeb5977b1"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/item": {
-      "time": 1755612485266.0144,
+      "time": 1755785782482.5532,
       "uuid": "232fb343-cd82-4a46-b507-309c55a5333d"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/level": {
@@ -1933,7 +1929,7 @@
       "uuid": "6221a002-fd78-4dbd-aaad-f291cc9d8672"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall": {
-      "time": 1752578945165.0376,
+      "time": 1755785782482.1228,
       "uuid": "aca0a106-e4a4-46da-8c7f-5223e044b6c7"
     },
     "/Users/coco/Documents/creator/slxxx/assets/resources/game/battle/animator": {
@@ -2017,7 +2013,7 @@
       "uuid": "23eaed58-a981-498e-8254-30c37241d8a8"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/common/GameConfig.ts": {
-      "time": 1755177293215.0286,
+      "time": 1755788314973.43,
       "uuid": "f991c2c7-8d58-4e21-9b59-cfde47752362"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/common/PoolType.ts": {
@@ -2041,11 +2037,11 @@
       "uuid": "ffbce42c-e99f-48a0-8e73-ea6b756af330"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_ElimLoc.ts": {
-      "time": 1755612485266.6206,
+      "time": 1755792042490.8457,
       "uuid": "043ba4a7-241a-47dd-9ab8-51c46c141c99"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_Sprite.ts": {
-      "time": 1752578945176.3098,
+      "time": 1755791530630.6348,
       "uuid": "5b919527-f728-46b9-b749-393dbf5913a7"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_bubble.ts": {
@@ -2061,7 +2057,7 @@
       "uuid": "07ec5e0b-4f88-4cce-a301-c86fe73cbb5e"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/logic/Logic_game.ts": {
-      "time": 1752578945177.0044,
+      "time": 1755791226993.1758,
       "uuid": "4b229cad-b183-4a27-bf39-56faa427b099"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/role/Role.ts": {
@@ -2073,11 +2069,11 @@
       "uuid": "a2e7abd7-21aa-4dfc-ab5c-6dd0dfba2a7c"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/ui/LevelBase.ts": {
-      "time": 1755177293217.5237,
+      "time": 1755791254629.3206,
       "uuid": "f5f1d92b-f4fe-4cb6-aeb3-65f9c37195a4"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Game.ts": {
-      "time": 1755615653409.8118,
+      "time": 1755790901843.3088,
       "uuid": "b81eead2-4f0b-44d5-80c9-68c99150e925"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/account/bll/AccountNetData.ts": {
@@ -2618,15 +2614,15 @@
       "uuid": "07fcd790-0e57-428e-8e81-2c0e43ee5e02"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/level/level1.prefab": {
-      "time": 1752578945141.4272,
+      "time": 1755792046631.466,
       "uuid": "f3c1a152-5d73-4a05-9a74-6d2c7e6e6a92"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/prefabs/UI_Game.prefab": {
-      "time": 1755785706680.1338,
+      "time": 1755786918862.4368,
       "uuid": "f7cacafc-a860-4b44-97e3-713c6f11b70f"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/prefabs/UI_Hall.prefab": {
-      "time": 1752578945142.3538,
+      "time": 1755785782470.776,
       "uuid": "8d21798c-ac22-478f-8f1d-b28b91248187"
     },
     "/Users/coco/Documents/creator/slxxx/assets/resources/common/anim/button_scale_end.anim": {
@@ -2905,10 +2901,6 @@
       "time": 1751901513617.5896,
       "uuid": "087776d6-a9dc-4552-9a17-d92932abd1a4"
     },
-    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面.jpg": {
-      "time": 1752578945146.1448,
-      "uuid": "8dd73b34-1eb8-4902-b2a1-79f5775ec837"
-    },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面背景.png": {
       "time": 1752578945148.5332,
       "uuid": "5265b7e8-d91e-4e82-86ec-79a570bc7b3e"
@@ -2922,7 +2914,7 @@
       "uuid": "56b5fd9e-3fca-4d6d-9a39-176cb9bc11bd"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/分享.png": {
-      "time": 1752578945150.1016,
+      "time": 1755785782474.4395,
       "uuid": "8a7b1fbc-70b8-4533-92bc-7a347c7c4d8c"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/刷新按钮.png": {
@@ -2946,11 +2938,11 @@
       "uuid": "cee92033-35d8-4c6c-be9a-7b2257004d45"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/开始游戏.png": {
-      "time": 1752578945152.8672,
+      "time": 1755785782475.7534,
       "uuid": "8ce6a251-6b90-48fb-8111-7cdcc2430090"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜.png": {
-      "time": 1752578945153.246,
+      "time": 1755785782476.395,
       "uuid": "411828d7-e849-428a-a8b4-831701d50818"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜三以后.png": {
@@ -2978,7 +2970,7 @@
       "uuid": "1bfecaca-b20f-436b-85a2-268f4b571fe3"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏有礼.png": {
-      "time": 1752578945156.4836,
+      "time": 1755785782477.5662,
       "uuid": "55d691b6-7d76-4dbd-9def-0963d24c3156"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏示意图.png": {
@@ -2990,11 +2982,11 @@
       "uuid": "fbeca3b7-60bf-4937-afc3-788f0a5114c3"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/更多玩法.png": {
-      "time": 1752578945158.4407,
+      "time": 1755785782478.8796,
       "uuid": "6313fa18-19bc-43dc-8823-f99663602e41"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/游戏圈.png": {
-      "time": 1752578945159.0981,
+      "time": 1755785782479.4478,
       "uuid": "061aaec6-48cd-4b79-ac6d-48ec54f4ed90"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/炫耀一下按钮.png": {
@@ -3010,7 +3002,7 @@
       "uuid": "be07fa78-dec8-42f5-8f81-d341297d24c2"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置.png": {
-      "time": 1752578945161.6072,
+      "time": 1755785782480.596,
       "uuid": "bd0f072f-a0ce-4128-9b23-74c9b9616a57"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置图标.png": {
@@ -3353,7 +3345,7 @@
       "time": 1752578945148.9048
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/分享.png.meta": {
-      "time": 1752578945150.2812
+      "time": 1755785782474.8213
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面.jpg.meta": {
       "time": 1752578945147.4004
@@ -3374,10 +3366,10 @@
       "time": 1752578945152.6497
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/开始游戏.png.meta": {
-      "time": 1752578945153.0415
+      "time": 1755785782476.1067
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜.png.meta": {
-      "time": 1752578945153.4487
+      "time": 1755785782476.6782
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜三以后.png.meta": {
       "time": 1752578945153.989
@@ -3398,7 +3390,7 @@
       "time": 1752578945156.1973
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏有礼.png.meta": {
-      "time": 1752578945156.6655
+      "time": 1755785782477.8254
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏示意图.png.meta": {
       "time": 1752578945157.2483
@@ -3407,10 +3399,10 @@
       "time": 1752578945158.0435
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/更多玩法.png.meta": {
-      "time": 1752578945158.749
+      "time": 1755785782479.1743
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/游戏圈.png.meta": {
-      "time": 1752578945159.3894
+      "time": 1755785782480.1392
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/炫耀一下按钮.png.meta": {
       "time": 1752578945159.9807
@@ -3422,7 +3414,7 @@
       "time": 1752578945161.2515
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置.png.meta": {
-      "time": 1752578945161.8772
+      "time": 1755785782480.9387
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置图标.png.meta": {
       "time": 1752578945162.399
@@ -3511,7 +3503,7 @@
       "uuid": "2388224a-beb2-4fc9-af85-36398e6368e7"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/commonscript/UI_Setting.ts": {
-      "time": 1755616589588.881,
+      "time": 1755785902217.4158,
       "uuid": "61a46962-46a6-4ee4-acc8-42d844961faf"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_ShowBall.ts": {
@@ -3717,6 +3709,34 @@
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/强选.png": {
       "time": 1755615184270.3977,
       "uuid": "b37ea1ce-3de5-4590-9f09-aabf21e39fb0"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面效果.jpg": {
+      "time": 1755785782472.6882,
+      "uuid": "2de28043-18d2-4ab8-85fa-2607b4f39f5f"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/关卡图标.png": {
+      "time": 1755785782473.1343,
+      "uuid": "dcce5dc8-3964-4480-98a5-2e3554ef50dd"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收集精灵1.png": {
+      "time": 1755785782478.0378,
+      "uuid": "c368799d-9caa-4178-905e-4214d37aeca3"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/顶部云.png": {
+      "time": 1755785782481.8662,
+      "uuid": "a6498506-3427-4cf4-ad9b-0e0977ce43d9"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/关卡图标.png.meta": {
+      "time": 1755785782473.3342
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收集精灵1.png.meta": {
+      "time": 1755785782478.2344
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面效果.jpg.meta": {
+      "time": 1755785782472.9436
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/顶部云.png.meta": {
+      "time": 1755785782482.278
     }
   },
   "missing": {
@@ -4879,6 +4899,11 @@
       "path": "D:\\WorkSpace\\slxxx\\assets\\resources\\loading\\loading\\texture\\载入条背景.png",
       "time": 1752544606948.2346,
       "removeTime": 1752544851429
+    },
+    "8dd73b34-1eb8-4902-b2a1-79f5775ec837": {
+      "path": "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面.jpg",
+      "time": 1752578945146.1448,
+      "removeTime": 1755785868543
     }
   }
 }

@@ -71,12 +71,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2"], fu
           this._color = value;
         }
 
-        onLoad() {
-          var enumValue = Object.values(_crd && ElimLocColor === void 0 ? (_reportPossibleCrUseOfElimLocColor({
-            error: Error()
-          }), ElimLocColor) : ElimLocColor);
-          this.color = enumValue[Math.floor(Math.random() * enumValue.length)];
-          this.setSprite(this.sp_Img, "img/sprites/" + this.color + "/spriteFrame", 'game');
+        onLoad() {// let enumValue = Object.values(ElimLocColor);
+          // enumValue.splice(0,1);
+          // this.color = enumValue[Math.floor(Math.random() * enumValue.length)];
+          // this.setSprite(this.sp_Img,`img/sprites/${this.color}/spriteFrame`,'game')
         }
 
         start() {// let res = this.getRes(`img/sprites/${this.color}`,SpriteFrame,'game');

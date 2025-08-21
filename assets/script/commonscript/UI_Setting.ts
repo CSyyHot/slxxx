@@ -38,14 +38,16 @@ export class UI_Setting extends GameComponent {
         oops.audio.save();
     }
 
-    private btnEffect(btn: Button) {
+    private btnEffect(event: EventTouch) {
+        let btn = event.currentTarget.getComponent(Button);
         this._openEffect = !this._openEffect;
         oops.audio.switchEffect = this._openEffect;
         this.setBtnSwith(btn, this._openEffect);
         oops.audio.save();
     }
 
-    private btnShake(btn: Button) {
+    private btnShake(event: EventTouch) {
+        let btn = event.currentTarget.getComponent(Button);
         this._openShake = !this._openShake;
         oops.storage.set(Local_Key.bLocal_Shake, this._openShake);
         this.setBtnSwith(btn, this._openShake);

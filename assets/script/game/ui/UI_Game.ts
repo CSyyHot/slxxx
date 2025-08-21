@@ -61,6 +61,8 @@ export default class UI_Game extends GameComponent {
         oops.pool.preload(30, PoolType.Item_ShowBall, 'game');
         this.createPrefabNodeAsync(`level/level${1}`, 'game').then((node) => {
             this.levelNode.addChild(node);
+            let src = node.getComponent(LevelBase);
+            src.init();
         });
         //初始化数据
         Logic_Game.setCurLayerIndex(0);
@@ -123,15 +125,20 @@ export default class UI_Game extends GameComponent {
 
     }
 
+    private moveType2(tree: Item_ElimLoc, sp: Item_Sprite, callback: Function) {
+
+    }
+
     private move(tree: Item_ElimLoc, sp: Item_Sprite, callback: Function) {
         // let items = instantiate(this.prefabSprite);
 
-        tree.pushCorlor(sp.color);
+        let index = tree.pushCorlor(sp.color);
         let node = sp.node;
         let spPos = node.getComponent(UITransform).convertToWorldSpaceAR(v3(0, 0));
-        
+
         let spWPos = tree.node.getComponent(UITransform).convertToNodeSpaceAR(spPos);
-        let aimPoslc = tree.getNowLocation();
+        // let aimPoslc = tree.getNowLocation();
+        let aimPoslc = tree.getLocationForIndex(index);
         let aimPosWd = tree.node.getComponent(UITransform).convertToWorldSpaceAR(aimPoslc);
         let aimPos = node.parent?.getComponent(UITransform).convertToNodeSpaceAR(aimPosWd);
         let bubble = sp.node.parent?.getComponent(Item_bubble);
@@ -146,13 +153,13 @@ export default class UI_Game extends GameComponent {
             let cmp = item.getComponent(Item_Sprite);
             if (cmp) {
                 tree.pushToRoot(cmp, aimPoslc);
-                console.log(`color: ${color} aimPoslc ${aimPoslc}` )
+                console.log(`color: ${color} aimPoslc ${aimPoslc}`)
                 cmp.init(color);
                 callback && callback();
             }
         }
         let bezier = [v2(startPos.x, startPos.y), controlPoint, v2(aimPos.x, aimPos.y)];
-        UtilMgr.playBezierTween(node, bezier, 1,callBackSp);
+        UtilMgr.playBezierTween(node, bezier, 1, callBackSp);
 
         // tween(node).to(1, { position: aimPos }).call(() => {
         //     let color = sp.color
@@ -239,10 +246,10 @@ export default class UI_Game extends GameComponent {
     }
 
     /**设置 */
-    private btnsetting(){
+    private btnsetting() {
         oops.gui.open(UIID.UI_Setting);
     }
 
-    
+
 
 }

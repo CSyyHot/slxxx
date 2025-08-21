@@ -1,5 +1,5 @@
 export enum ElimLocColor {
-    None =  '橙色',
+    None =  '空色',
     Orange = '橙色',
     Pink = '粉色',
     Purple = '紫色',

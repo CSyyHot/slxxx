@@ -1,7 +1,7 @@
 {
   "modules": {
     "cce:/internal/x/cc": {
-      "mTimestamp": 10957.523941,
+      "mTimestamp": 8745.721215,
       "chunkId": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b",
       "imports": [
         {
@@ -388,7 +388,7 @@
       ]
     },
     "cce:/internal/x/prerequisite-imports": {
-      "mTimestamp": 171965668.73845,
+      "mTimestamp": 5969610.84182,
       "chunkId": "6d8fd2b0177941b032ddc0733af48a561fb60657",
       "imports": [
         {
@@ -9638,7 +9638,7 @@
       ]
     },
     "cce:/internal/code-quality/cr.mjs": {
-      "mTimestamp": 1755613453976,
+      "mTimestamp": 1755786075136,
       "chunkId": "6a5019a719a9014c047e67aa1cf34453ab8392ce",
       "imports": [],
       "type": "esm",
@@ -38732,7 +38732,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/common/GameConfig.ts": {
       "mTimestamp": {
-        "mtime": 1755177293215.0286,
+        "mtime": 1755788314973.43,
         "uuid": "f991c2c7-8d58-4e21-9b59-cfde47752362"
       },
       "chunkId": "e36c6e8b27ccfd0a32239782aaeaa716c2d8a846",
@@ -40810,7 +40810,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_ElimLoc.ts": {
       "mTimestamp": {
-        "mtime": 1755612485266.6206,
+        "mtime": 1755792042490.8457,
         "uuid": "043ba4a7-241a-47dd-9ab8-51c46c141c99"
       },
       "chunkId": "70875da124055c16e554c570251b0b4cff34d9b8",
@@ -40906,6 +40906,20 @@
           }
         },
         {
+          "value": "./Item_Sprite",
+          "resolved": "__unresolved_3",
+          "loc": {
+            "start": {
+              "line": 10,
+              "column": 24
+            },
+            "end": {
+              "line": 10,
+              "column": 39
+            }
+          }
+        },
+        {
           "value": "cc",
           "loc": {
             "start": {
@@ -40920,7 +40934,7 @@
         },
         {
           "value": "db://oops-framework/core/Oops",
-          "resolved": "__unresolved_3",
+          "resolved": "__unresolved_4",
           "loc": {
             "start": {
               "line": 12,
@@ -40934,7 +40948,7 @@
         },
         {
           "value": "../../common/EventName",
-          "resolved": "__unresolved_4",
+          "resolved": "__unresolved_5",
           "loc": {
             "start": {
               "line": 13,
@@ -41015,6 +41029,13 @@
         {
           "resolved": {
             "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_Sprite.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
             "url": "cce:/internal/x/cc"
           },
           "messages": []
@@ -41037,7 +41058,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_Sprite.ts": {
       "mTimestamp": {
-        "mtime": 1752578945176.3098,
+        "mtime": 1755791530630.6348,
         "uuid": "5b919527-f728-46b9-b749-393dbf5913a7"
       },
       "chunkId": "4c76c30df8f7081f17a3cbae0da655805006693f",
@@ -41485,7 +41506,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/game/logic/Logic_game.ts": {
       "mTimestamp": {
-        "mtime": 1752578945177.0044,
+        "mtime": 1755791226993.1758,
         "uuid": "4b229cad-b183-4a27-bf39-56faa427b099"
       },
       "chunkId": "fed61a183d1c75bcf767c7eeac8969b73c49bc6b",
@@ -43584,7 +43605,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/game/ui/LevelBase.ts": {
       "mTimestamp": {
-        "mtime": 1755177293217.5237,
+        "mtime": 1755791254629.3206,
         "uuid": "f5f1d92b-f4fe-4cb6-aeb3-65f9c37195a4"
       },
       "chunkId": "84934a7c56f6011decd4affb97ca6ddd1016ac07",
@@ -43638,6 +43659,62 @@
               "column": 45
             }
           }
+        },
+        {
+          "value": "../item/Item_Sprite",
+          "resolved": "__unresolved_2",
+          "loc": {
+            "start": {
+              "line": 4,
+              "column": 24
+            },
+            "end": {
+              "line": 4,
+              "column": 45
+            }
+          }
+        },
+        {
+          "value": "db://oops-framework/core/Oops",
+          "resolved": "__unresolved_3",
+          "loc": {
+            "start": {
+              "line": 5,
+              "column": 21
+            },
+            "end": {
+              "line": 5,
+              "column": 52
+            }
+          }
+        },
+        {
+          "value": "../../common/GameConfig",
+          "resolved": "__unresolved_4",
+          "loc": {
+            "start": {
+              "line": 6,
+              "column": 29
+            },
+            "end": {
+              "line": 6,
+              "column": 54
+            }
+          }
+        },
+        {
+          "value": "../logic/Logic_game",
+          "resolved": "__unresolved_5",
+          "loc": {
+            "start": {
+              "line": 7,
+              "column": 23
+            },
+            "end": {
+              "line": 7,
+              "column": 44
+            }
+          }
         }
       ],
       "type": "esm",
@@ -43683,12 +43760,40 @@
             "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_bubble.ts"
           },
           "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_Sprite.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/Oops.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/common/GameConfig.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/logic/Logic_game.ts"
+          },
+          "messages": []
         }
       ]
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Game.ts": {
       "mTimestamp": {
-        "mtime": 1755615653409.8118,
+        "mtime": 1755790901843.3088,
         "uuid": "b81eead2-4f0b-44d5-80c9-68c99150e925"
       },
       "chunkId": "58c8749e9ce0b277eaf8c15481605010c307a5da",
@@ -54903,7 +55008,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/commonscript/UI_Setting.ts": {
       "mTimestamp": {
-        "mtime": 1755616589588.881,
+        "mtime": 1755785902217.4158,
         "uuid": "61a46962-46a6-4ee4-acc8-42d844961faf"
       },
       "chunkId": "6c44043ee21bc078d79c4716513274a90cf6a74f",

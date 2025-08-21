@@ -1,940 +1,0 @@
-2025-7-15 20:22:43-debug: start **** info
-2025-7-15 20:22:44-log: Cannot access game frame or container.
-2025-7-15 20:22:45-debug: asset-db:require-engine-code (1717ms)
-2025-7-15 20:22:45-log: meshopt wasm decoder initialized
-2025-7-15 20:22:45-log: [box2d]:box2d wasm lib loaded.
-2025-7-15 20:22:45-log: [bullet]:bullet wasm lib loaded.
-2025-7-15 20:22:45-log: Cocos Creator v3.8.5
-2025-7-15 20:22:45-debug: [Assets Memory track]: asset-db-plugin-register: programming start:80.24MB, end 87.94MB, increase: 7.70MB
-2025-7-15 20:22:47-debug: [Assets Memory track]: asset-db-plugin-register: builder start:87.96MB, end 177.71MB, increase: 89.75MB
-2025-7-15 20:22:45-log: Forward render pipeline initialized.
-2025-7-15 20:22:47-debug: [Assets Memory track]: asset-db:worker-init: initPlugin start:79.43MB, end 174.73MB, increase: 95.30MB
-2025-7-15 20:22:47-debug: [Assets Memory track]: asset-db-plugin-register: project start:80.12MB, end 174.70MB, increase: 94.59MB
-2025-7-15 20:22:45-debug: [Assets Memory track]: asset-db:worker-init: initEngine start:29.27MB, end 79.40MB, increase: 50.13MB
-2025-7-15 20:22:45-log: Using legacy pipeline
-2025-7-15 20:22:47-debug: asset-db:worker-init: initPlugin (2407ms)
-2025-7-15 20:22:47-debug: [Assets Memory track]: asset-db:worker-init start:29.27MB, end 174.84MB, increase: 145.57MB
-2025-7-15 20:22:47-debug: Run asset db hook programming:beforePreStart ...
-2025-7-15 20:22:47-debug: Run asset db hook programming:beforePreStart success!
-2025-7-15 20:22:47-debug: Run asset db hook engine-extends:beforePreStart ...
-2025-7-15 20:22:47-debug: Run asset db hook engine-extends:beforePreStart success!
-2025-7-15 20:22:48-debug: asset-db:worker-init (4412ms)
-2025-7-15 20:22:48-debug: asset-db-hook-programming-beforePreStart (124ms)
-2025-7-15 20:22:48-debug: asset-db-hook-engine-extends-beforePreStart (124ms)
-2025-7-15 20:22:48-debug: Preimport db internal success
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/scriptbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resourcesbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/gamebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/homebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/audiosbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/configbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/contentbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/gamebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/commonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/guibackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/languagebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loadingbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/commonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/gamebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/imgbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/prefabsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/itembackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/levelbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/prefabsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/resbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/animbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texturebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/config/gamebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/content/rolebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/battlebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/productbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/gui/prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/language/jsonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/language/spinebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/language/texturebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loadingbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/accountbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/commonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/demobackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/initializebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/itembackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/levelbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/logicbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/rolebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/uibackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/bgbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/boardbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameviewbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/spritesbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hallbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/battle/animatorbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/language/texture/enbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/language/texture/zhbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texturebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/account/bllbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/account/modelbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/configbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/ecsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/initialize/bllbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/initialize/viewbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/tablebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/promptbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/bllbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/model/attributebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/modelbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/viewbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/positionbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animatorbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/Main.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/common/EventName.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/common/GameConfig.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/common/PoolType.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/common/SingletonMgr.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/account/Account.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/demo/Demo.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_ElimLoc.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_Sprite.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/initialize/Initialize.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_bubble.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/item/NewComponent.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/level/Level1.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/Role.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/logic/Logic_game.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/RoleEvent.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/ui/LevelBase.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Game.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/account/bll/AccountNetData.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/account/model/AccountModelComp.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameEvent.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameResPath.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameUIConfig.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/SingletonModuleComp.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/prompt/TipsManager.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TableLanguage.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TablePromptWindow.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TableRoleJob.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TableRoleLevelUp.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/initialize/bll/InitRes.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/initialize/view/Hot.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/initialize/view/HotUpdate.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/initialize/view/LoadingViewComp.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/bll/RoleUpgrade.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleEnum.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/bll/RoleChangeJob.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleModelBaseComp.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleModelComp.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleModelJobComp.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleModelLevelComp.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewAnimator.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewComp.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewController.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewInfoComp.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewLoader.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/position/EcsPositionSystem.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/position/MoveTo.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/model/attribute/RoleNumeric.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/model/attribute/RoleNumericMap.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator/AnimationEventHandler.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator/RoleStateAttack.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator/RoleStateDead.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator/RoleStateHit.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: Preimport db assets success
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/corebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gamebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/modulebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/commonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/guibackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effectbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animatorbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-movebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utilsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-treebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/camerabackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/extensionbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/collectionbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/guibackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-viewbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/networkbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/render-texturebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/commonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/configbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/audiobackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/eventbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/logbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/loaderbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/randombackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/storagebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/timerbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layerbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/promptbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/corebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/languagebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/buttonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/labelbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/2dbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/uibackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/Root.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/Oops.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/game/GameManager.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/network/protocolbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/GuiEnum.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/ArrayUtil.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/CameraUtil.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/DeviceUtil.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/EncryptUtil.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/ImageUtil.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/JsonUtil.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/LayerUtil.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/MathUtil.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/ObjectUtil.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/PhysicsUtil.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/PlatformUtil.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/RegexUtil.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/RotateUtil.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/StringUtil.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/TimeUtils.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/Vec3Util.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/ViewUtil.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorAnimation.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorCustomization.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorDragonBones.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorSkeletal.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorSpine.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorSpineSecondary.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/Effect2DFollow3D.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/EffectDelayRelease.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/EffectEvent.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/EffectFinishedRelease.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/EffectSingleCase.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-move/MoveRigidBody.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-move/MoveTo.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-move/MoveTranslate.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/BTreeNode.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/BehaviorTree.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/BranchNode.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/Decorator.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/IControl.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/Priority.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/Selector.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/Sequence.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/Task.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/index.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/camera/FreeFlightCamera.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/camera/OrbitCamera.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/collection/AsyncQueue.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/collection/List.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/collection/Collection.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECS.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSComp.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSEntity.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSGroup.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSMask.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSMatcher.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSModel.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSSystem.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/extension/DateExt.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/extension/ArrayExt.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/extension/DirectorExt.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/extension/NodeDragExt.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/extension/NodeExt.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/JsonOb.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/StringFormat.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMBase.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMCompsEdit.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMCustom.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMEnv.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMEvent.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMLabel.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMModify.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMParent.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMProgress.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMState.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/ViewModel.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/network/HttpRequest.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/network/NetInterface.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/network/NetManager.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/network/NetNode.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/network/NetProtocolPako.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/network/WebSock.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/render-texture/RtToModel.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/render-texture/RtToSprite.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/common/CCComp.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/common/CCVMParentComp.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/common/GameCollision.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/common/GameComponent.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/common/ModuleUtil.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/config/BuildTimeConstants.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/config/Config.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/config/GameConfig.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/config/GameQueryConfig.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/audio/AudioEffect.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/audio/AudioEffectPool.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/audio/AudioManager.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/audio/AudioMusic.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/event/EventDispatcher.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/event/EventMessage.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/event/MessageManager.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/loader/ResLoader.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/log/Logger.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/random/RandomManager.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/random/SeedRandom.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/storage/StorageManager.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/storage/StorageSecurityCrypto.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/storage/StorageSecuritySimple.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/timer/Timer.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/timer/TimerManager.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/Defines.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/DelegateComponent.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerDialog.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerEnum.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerManager.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerNotify.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerPopup.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerUI.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/UIConfig.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/prompt/CommonPrompt.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/prompt/LoadingIndicator.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/prompt/Notify.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorBase.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorCondition.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorController.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorParams.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorState.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorStateLogic.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorTransition.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/2d/Ambilight.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/2d/FlashSpine.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/2d/FlashSprite.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/2d/SpineFinishedRelease.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/button/ButtonEffect.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/button/ButtonSimple.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/button/ButtonTouchLong.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/button/UIButton.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/label/LabelChange.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/label/LabelNumber.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/label/LabelTime.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/Language.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/LanguageData.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/LanguageLabel.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/LanguagePack.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/LanguageSpine.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/LanguageSprite.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/ui/BhvButtonGroup.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/ui/BhvFrameIndex.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/ui/BhvRollNumber.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/ui/BhvSwitchPage.tsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:48-debug: Preimport db oops-framework success
-2025-7-15 20:22:48-debug: Run asset db hook programming:afterPreStart ...
-2025-7-15 20:22:48-debug: starting packer-driver...
-2025-7-15 20:22:57-debug: initialize scripting environment...
-2025-7-15 20:22:57-debug: [[Executor]] prepare before lock
-2025-7-15 20:22:57-debug: Set detail map pack:///resolution-detail-map.json: {}
-2025-7-15 20:22:57-debug: [[Executor]] prepare after unlock
-2025-7-15 20:22:57-debug: [Assets Memory track]: asset-db:worker-init: preStart start:174.85MB, end 178.94MB, increase: 4.09MB
-2025-7-15 20:22:57-debug: Start up the 'internal' database...
-2025-7-15 20:22:57-debug: Run asset db hook engine-extends:afterPreStart success!
-2025-7-15 20:22:57-debug: Run asset db hook programming:afterPreStart success!
-2025-7-15 20:22:57-debug: Run asset db hook engine-extends:afterPreStart ...
-2025-7-15 20:22:57-debug: asset-db-hook-programming-afterPreStart (9246ms)
-2025-7-15 20:22:57-debug: asset-db:worker-effect-data-processing (432ms)
-2025-7-15 20:22:57-debug: asset-db-hook-engine-extends-afterPreStart (432ms)
-2025-7-15 20:22:57-debug: Start up the 'assets' database...
-2025-7-15 20:22:57-debug: asset-db:worker-startup-database[internal] (9794ms)
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/config.jsonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/main.scenebackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/audios/Gravel.mp3background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/project.manifestbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/version.manifestbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/audios/nocturne.mp3background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble2.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_ElimLoc.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Sprite.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/prefabs/UI_Game.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/level/level1.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/prefabs/UI_Hall.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/anim/button_scale_end.animbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/anim/button_scale_start.animbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/anim/notify.animbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/confirm.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/alert.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/mask.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/notify.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/wait.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/auto-atlas.pacbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/bg_window.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/config/game/Language.jsonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/btn_ok.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/loading.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/toast.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/config/game/NetCode.jsonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/bg_window.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/bg_window.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/btn_ok.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/loading.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/toast.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/config/game/PromptWindow.jsonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/btn_ok.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/loading.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/toast.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/config/game/RoleJob.jsonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/config/game/RoleLevelUp.jsonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/content/role/model1.jsonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/content/role/model1.atlasbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/content/role/model1.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/battle/role.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-log: UUID is initialized for /Users/coco/Documents/creator/slxxx/assets/resources/content/role/model1.png.
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-guide.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/content/role/model1.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-hot-update.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/content/role/model1.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-moba.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-net.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-guide.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-guide.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-hot-update.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-moba.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-hot-update.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-net.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-moba.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-net.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-rpg-player2d.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-rpg-player3d.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-tiledmap.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-rpg-player3d.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-turn-battle.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-rpg-player2d.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-rpg-player3d.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-rpg-player2d.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-tutorial.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-tiledmap.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-turn-battle.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-tiledmap.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-turn-battle.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-tutorial.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-tutorial.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/gui/prefab/demo.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-war-chess.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/gui/prefab/role_info.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/gui/prefab/role_info_base.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/language/json/en.jsonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/language/json/zh.jsonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/prefab/loading.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-war-chess.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/product/oops-war-chess.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/bg/背景.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/bg/玩法界面.jpgbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/三角 .pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/五边形.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/bg/背景.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/bg/玩法界面.jpg@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/三角 .png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/bg/背景.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/bg/玩法界面.jpg@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/三角 .png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/五边形.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/五边形.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/六边形.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/十字.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/叶形.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:57-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/六边形.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/六边形.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/十字.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/圆三角.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/叶形.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/大圆.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/十字.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/叶形.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/圆三角.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/大圆.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/大方.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/圆三角.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/大圆.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小六边形 .pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小圆.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/大方.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小六边形 .png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/大方.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小六边形 .png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小圆.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小圆.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小方.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小矩形.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/短条.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/等边三角.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小矩形.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小方.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/长条.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小矩形.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小方.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/短条.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/等边三角.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/短条.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/长条.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/等边三角.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/长条.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/骨头.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/downleave.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/upleave.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/中间树枝.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/骨头.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/小树枝.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/downleave.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/board/骨头.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/upleave.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/downleave.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/upleave.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/中间树枝.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/小树枝.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/中间树枝.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/小树枝.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/橙色.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/粉色.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/紫色.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/红色.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/绿色.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/橙色.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/粉色.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/紫色.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/粉色.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/橙色.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/紫色.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/红色.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/绿色.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/红色.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/绿色.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/蓝紫.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/蓝色.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/褐色.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/金色.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/蓝紫.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面.jpgbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/蓝色.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/蓝紫.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/蓝色.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/褐色.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/褐色.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/金色.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/金色.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面.jpg@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面背景.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/关闭按钮.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面.jpg@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/再邀请   个新人可获得奖励.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/分享.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面背景.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/关闭按钮.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/再邀请   个新人可获得奖励.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面背景.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/关闭按钮.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/再邀请   个新人可获得奖励.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/分享.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/分享.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/刷新按钮.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/前往收藏 按钮.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/好友排行榜背景.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/刷新按钮.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/小界面背景板.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/前往收藏 按钮.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/刷新按钮.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/前往收藏 按钮.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/好友排行榜背景.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/广告跳过券x3.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/好友排行榜背景.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/小界面背景板.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/小界面背景板.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/开始游戏.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/广告跳过券x3.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/广告跳过券x3.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜三以后.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/开始游戏.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜小框.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/开始游戏.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜三以后.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜第一.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜三以后.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜小框.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜小框.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜第一.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜第三.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜第一.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏有奖 字.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜第二.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜第三.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏有礼.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜第三.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏示意图.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜第二.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏有奖 字.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/排行榜第二.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏有奖 字.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏有礼.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏有礼.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏示意图.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收集精灵.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收藏示意图.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/更多玩法.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/游戏圈.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/炫耀一下按钮.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收集精灵.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/更多玩法.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/收集精灵.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/游戏圈.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置 圆点.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/更多玩法.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/游戏圈.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/炫耀一下按钮.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/炫耀一下按钮.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置 字.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置 圆点.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置 圆点.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置图标.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置条关闭.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置 字.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置 字.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置图标.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置图标.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置条开启.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置条关闭.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置条关闭.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/邀请奖励小框.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置条开启.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/邀请好友按钮.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/battle/animator/role.jsonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/设置条开启.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/邀请有礼 字.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/邀请奖励小框.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/game/battle/animator/role_edit.jsonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/邀请好友按钮.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/邀请奖励小框.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/邀请有礼 字.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/邀请好友按钮.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/language/texture/en/image.jpgbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/邀请有礼 字.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/language/texture/zh/image.jpgbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bar.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/language/texture/en/image.jpg@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/language/texture/en/image.jpg@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bar0.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bar1.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/language/texture/zh/image.jpg@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bar.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/language/texture/zh/image.jpg@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bar.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bar0.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bar1.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bar0.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bar1.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/barbg.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/barin.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bg.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/barbg.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/icon_loading_bar.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/fj.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/barin.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/barbg.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/barin.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bg.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/fj.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/icon_loading_bar.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/bg.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/fj.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/icon_loading_bar.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/panel_loading_bottom_frame.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/tittle.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/zg.pngbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/panel_loading_bottom_frame.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/tittle.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/panel_loading_bottom_frame.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/tittle.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/zg.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/loading/texture/zg.png@f9941background: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/content/role/model1.jsonbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-log: UUID is initialized for /Users/coco/Documents/creator/slxxx/assets/resources/content/role/model1.png.
-2025-7-15 20:22:58-debug: Start up the 'oops-framework' database...
-2025-7-15 20:22:58-debug: asset-db:worker-startup-database[assets] (10480ms)
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/README.mdbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/network/protocol/pako.min.jsbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:22:58-debug: lazy register asset handler *
-2025-7-15 20:22:58-debug: lazy register asset handler directory
-2025-7-15 20:22:58-debug: lazy register asset handler text
-2025-7-15 20:22:58-debug: lazy register asset handler json
-2025-7-15 20:22:58-debug: lazy register asset handler spine-data
-2025-7-15 20:22:58-debug: lazy register asset handler dragonbones
-2025-7-15 20:22:58-debug: lazy register asset handler typescript
-2025-7-15 20:22:58-debug: lazy register asset handler scene
-2025-7-15 20:22:58-debug: lazy register asset handler prefab
-2025-7-15 20:22:58-debug: lazy register asset handler sprite-frame
-2025-7-15 20:22:58-debug: lazy register asset handler tiled-map
-2025-7-15 20:22:58-debug: lazy register asset handler buffer
-2025-7-15 20:22:58-debug: lazy register asset handler image
-2025-7-15 20:22:58-debug: lazy register asset handler sign-image
-2025-7-15 20:22:58-debug: lazy register asset handler alpha-image
-2025-7-15 20:22:58-debug: lazy register asset handler texture
-2025-7-15 20:22:58-debug: lazy register asset handler texture-cube
-2025-7-15 20:22:58-debug: lazy register asset handler erp-texture-cube
-2025-7-15 20:22:58-debug: lazy register asset handler render-texture
-2025-7-15 20:22:58-debug: lazy register asset handler texture-cube-face
-2025-7-15 20:22:58-debug: lazy register asset handler rt-sprite-frame
-2025-7-15 20:22:58-debug: lazy register asset handler gltf
-2025-7-15 20:22:58-debug: lazy register asset handler gltf-mesh
-2025-7-15 20:22:58-debug: lazy register asset handler gltf-animation
-2025-7-15 20:22:58-debug: lazy register asset handler gltf-skeleton
-2025-7-15 20:22:58-debug: lazy register asset handler gltf-material
-2025-7-15 20:22:58-debug: lazy register asset handler gltf-scene
-2025-7-15 20:22:58-debug: lazy register asset handler gltf-embeded-image
-2025-7-15 20:22:58-debug: lazy register asset handler fbx
-2025-7-15 20:22:58-debug: lazy register asset handler material
-2025-7-15 20:22:58-debug: lazy register asset handler physics-material
-2025-7-15 20:22:58-debug: lazy register asset handler effect
-2025-7-15 20:22:58-debug: lazy register asset handler effect-header
-2025-7-15 20:22:58-debug: lazy register asset handler audio-clip
-2025-7-15 20:22:58-debug: lazy register asset handler animation-clip
-2025-7-15 20:22:58-debug: lazy register asset handler animation-graph
-2025-7-15 20:22:58-debug: lazy register asset handler animation-graph-variant
-2025-7-15 20:22:58-debug: lazy register asset handler animation-mask
-2025-7-15 20:22:58-debug: lazy register asset handler ttf-font
-2025-7-15 20:22:58-debug: lazy register asset handler bitmap-font
-2025-7-15 20:22:58-debug: lazy register asset handler particle
-2025-7-15 20:22:58-debug: lazy register asset handler sprite-atlas
-2025-7-15 20:22:58-debug: lazy register asset handler auto-atlas
-2025-7-15 20:22:58-debug: lazy register asset handler label-atlas
-2025-7-15 20:22:58-debug: lazy register asset handler render-pipeline
-2025-7-15 20:22:58-debug: lazy register asset handler render-stage
-2025-7-15 20:22:58-debug: lazy register asset handler render-flow
-2025-7-15 20:22:58-debug: lazy register asset handler instantiation-material
-2025-7-15 20:22:58-debug: lazy register asset handler instantiation-mesh
-2025-7-15 20:22:58-debug: lazy register asset handler instantiation-skeleton
-2025-7-15 20:22:58-debug: lazy register asset handler instantiation-animation
-2025-7-15 20:22:58-debug: lazy register asset handler video-clip
-2025-7-15 20:22:58-debug: lazy register asset handler javascript
-2025-7-15 20:22:58-debug: lazy register asset handler dragonbones-atlas
-2025-7-15 20:22:58-debug: lazy register asset handler terrain
-2025-7-15 20:22:58-debug: asset-db:start-database (10935ms)
-2025-7-15 20:22:58-debug: asset-db:worker-startup-database[oops-framework] (10637ms)
-2025-7-15 20:22:58-debug: asset-db:ready (18916ms)
-2025-7-15 20:22:58-debug: init worker message success
-2025-7-15 20:22:58-debug: programming:execute-script (1ms)
-2025-7-15 20:22:59-debug: [Build Memory track]: builder:worker-init start:180.00MB, end 191.14MB, increase: 11.14MB
-2025-7-15 20:22:59-debug: builder:worker-init (683ms)
-2025-7-15 20:23:33-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/prefab/loading.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:23:33-debug: asset-db:reimport-assetb3142304-c27f-4492-b94f-551d154a2bf4 (7ms)
-2025-7-15 20:23:33-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/prefab/loading.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:23:33-debug: asset-db:reimport-assetb3142304-c27f-4492-b94f-551d154a2bf4 (6ms)
-2025-7-15 20:23:33-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/loading/prefab/loading.prefabbackground: #aaff85; color: #000;color: #000;
-2025-7-15 20:23:33-debug: asset-db:reimport-assetb3142304-c27f-4492-b94f-551d154a2bf4 (8ms)
-2025-7-15 20:23:46-debug: Query all assets info in project
-2025-7-15 20:23:46-debug: init custom config: keepNodeUuid: false, useCache: true
-2025-7-15 20:23:46-debug: 查询 Asset Bundle start, progress: 0%
-2025-7-15 20:23:46-debug: // ---- build task 查询 Asset Bundle ----
-2025-7-15 20:23:46-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1
-2025-7-15 20:23:46-debug:   Number of all scenes: 1
-2025-7-15 20:23:46-debug:   Number of all scripts: 209
-2025-7-15 20:23:46-debug:   Number of other assets: 624
-2025-7-15 20:23:46-debug: // ---- build task 查询 Asset Bundle ---- (23ms)
-2025-7-15 20:23:46-debug: run build task 查询 Asset Bundle success in 23 ms√, progress: 5%
-2025-7-15 20:23:46-debug: [Build Memory track]: 查询 Asset Bundle start:170.86MB, end 171.30MB, increase: 448.16KB
-2025-7-15 20:23:46-debug: 查询 Asset Bundle start, progress: 5%
-2025-7-15 20:23:46-debug: // ---- build task 查询 Asset Bundle ----
-2025-7-15 20:23:46-debug: // ---- build task 查询 Asset Bundle ---- (3ms)
-2025-7-15 20:23:46-debug: run build task 查询 Asset Bundle success in 3 ms√, progress: 10%
-2025-7-15 20:23:46-debug: [Build Memory track]: 查询 Asset Bundle start:171.32MB, end 171.50MB, increase: 177.93KB
-2025-7-15 20:23:46-debug: 整理部分构建选项内数据到 settings.json start, progress: 10%
-2025-7-15 20:23:46-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
-2025-7-15 20:23:46-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (1ms)
-2025-7-15 20:23:46-debug: run build task 整理部分构建选项内数据到 settings.json success in 1 ms√, progress: 12%
-2025-7-15 20:23:46-debug: // ---- build task 填充脚本数据到 settings.json ----
-2025-7-15 20:23:46-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:171.52MB, end 171.55MB, increase: 22.58KB
-2025-7-15 20:23:46-debug: 填充脚本数据到 settings.json start, progress: 12%
-2025-7-15 20:23:46-debug: run build task 填充脚本数据到 settings.json success in √, progress: 13%
-2025-7-15 20:23:46-debug: [Build Memory track]: 填充脚本数据到 settings.json start:171.57MB, end 170.85MB, increase: -736.08KB
-2025-7-15 20:23:46-debug: 整理部分构建选项内数据到 settings.json start, progress: 13%
-2025-7-15 20:23:46-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
-2025-7-15 20:23:46-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (7ms)
-2025-7-15 20:23:46-debug: run build task 整理部分构建选项内数据到 settings.json success in 7 ms√, progress: 15%
-2025-7-15 20:23:46-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:170.88MB, end 171.03MB, increase: 156.27KB
-2025-7-15 20:26:03-debug: refresh db internal success
-2025-7-15 20:26:04-debug: refresh db assets success
-2025-7-15 20:26:04-debug: refresh db oops-framework success
-2025-7-15 20:26:04-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-7-15 20:26:04-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-7-15 20:26:04-debug: asset-db:refresh-all-database (117ms)
-2025-7-15 20:26:04-debug: asset-db:worker-effect-data-processing (2ms)
-2025-7-15 20:26:04-debug: asset-db-hook-engine-extends-afterRefresh (2ms)
-2025-7-15 20:32:18-debug: refresh db internal success
-2025-7-15 20:32:19-debug: refresh db assets success
-2025-7-15 20:32:19-debug: refresh db oops-framework success
-2025-7-15 20:32:19-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-7-15 20:32:19-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-7-15 20:32:19-debug: asset-db:refresh-all-database (275ms)
-2025-7-15 20:32:19-debug: asset-db:worker-effect-data-processing (1ms)
-2025-7-15 20:32:19-debug: asset-db-hook-engine-extends-afterRefresh (3ms)
-2025-7-15 20:32:47-debug: Query all assets info in project
-2025-7-15 20:32:47-debug: init custom config: keepNodeUuid: false, useCache: true
-2025-7-15 20:32:47-debug: 查询 Asset Bundle start, progress: 0%
-2025-7-15 20:32:47-debug: // ---- build task 查询 Asset Bundle ----
-2025-7-15 20:32:47-debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,871c3b6c-7379-419d-bda3-794b239ab90d,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1
-2025-7-15 20:32:47-debug:   Number of all scenes: 1
-2025-7-15 20:32:47-debug:   Number of all scripts: 209
-2025-7-15 20:32:47-debug:   Number of other assets: 624
-2025-7-15 20:32:47-debug: // ---- build task 查询 Asset Bundle ---- (17ms)
-2025-7-15 20:32:47-debug: run build task 查询 Asset Bundle success in 17 ms√, progress: 5%
-2025-7-15 20:32:47-debug: [Build Memory track]: 查询 Asset Bundle start:176.23MB, end 175.93MB, increase: -311.62KB
-2025-7-15 20:32:47-debug: 查询 Asset Bundle start, progress: 5%
-2025-7-15 20:32:47-debug: // ---- build task 查询 Asset Bundle ----
-2025-7-15 20:32:47-debug: // ---- build task 查询 Asset Bundle ---- (8ms)
-2025-7-15 20:32:47-debug: run build task 查询 Asset Bundle success in 8 ms√, progress: 10%
-2025-7-15 20:32:47-debug: [Build Memory track]: 查询 Asset Bundle start:175.95MB, end 176.13MB, increase: 179.23KB
-2025-7-15 20:32:47-debug: 整理部分构建选项内数据到 settings.json start, progress: 10%
-2025-7-15 20:32:47-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
-2025-7-15 20:32:47-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (2ms)
-2025-7-15 20:32:47-debug: run build task 整理部分构建选项内数据到 settings.json success in 2 ms√, progress: 12%
-2025-7-15 20:32:47-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:176.16MB, end 176.18MB, increase: 22.35KB
-2025-7-15 20:32:47-debug: 填充脚本数据到 settings.json start, progress: 12%
-2025-7-15 20:32:47-debug: // ---- build task 填充脚本数据到 settings.json ----
-2025-7-15 20:32:47-debug: // ---- build task 填充脚本数据到 settings.json ---- (1ms)
-2025-7-15 20:32:47-debug: run build task 填充脚本数据到 settings.json success in 1 ms√, progress: 13%
-2025-7-15 20:32:47-debug: [Build Memory track]: 填充脚本数据到 settings.json start:176.21MB, end 176.23MB, increase: 28.24KB
-2025-7-15 20:32:47-debug: 整理部分构建选项内数据到 settings.json start, progress: 13%
-2025-7-15 20:32:47-debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
-2025-7-15 20:32:47-debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (8ms)
-2025-7-15 20:32:47-debug: run build task 整理部分构建选项内数据到 settings.json success in 8 ms√, progress: 15%
-2025-7-15 20:32:47-debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:176.26MB, end 176.48MB, increase: 220.48KB
-2025-7-15 20:35:17-debug: refresh db internal success
-2025-7-15 20:35:17-debug: refresh db assets success
-2025-7-15 20:35:17-debug: refresh db oops-framework success
-2025-7-15 20:35:17-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-7-15 20:35:17-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-7-15 20:35:17-debug: asset-db:refresh-all-database (154ms)
-2025-7-15 20:35:17-debug: asset-db:worker-effect-data-processing (2ms)
-2025-7-15 20:35:17-debug: asset-db-hook-engine-extends-afterRefresh (4ms)
-2025-7-19 11:26:42-debug: refresh db internal success
-2025-7-19 11:26:42-debug: refresh db assets success
-2025-7-19 11:26:42-debug: refresh db oops-framework success
-2025-7-19 11:26:42-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-7-19 11:26:42-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-7-19 11:26:42-debug: asset-db:refresh-all-database (389ms)
-2025-7-19 11:26:42-debug: asset-db:worker-effect-data-processing (7ms)
-2025-7-19 11:26:42-debug: asset-db-hook-engine-extends-afterRefresh (10ms)
-2025-7-22 21:38:20-debug: refresh db internal success
-2025-7-22 21:38:20-debug: refresh db assets success
-2025-7-22 21:38:20-debug: refresh db oops-framework success
-2025-7-22 21:38:20-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-7-22 21:38:20-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-7-22 21:38:20-debug: asset-db:refresh-all-database (523ms)
-2025-7-22 21:38:20-debug: asset-db:worker-effect-data-processing (7ms)
-2025-7-22 21:38:20-debug: asset-db-hook-engine-extends-afterRefresh (9ms)
-2025-8-14 21:14:08-debug: refresh db internal success
-2025-8-14 21:14:08-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_ShowBall.tsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:08-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Result.tsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:08-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/commonscript/UI_Setting.tsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:08-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresultbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:08-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/commonscriptbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:08-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_ShowBall.prefabbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:08-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/UI_Setting.prefabbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:08-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/prefabs/UI_Result.prefabbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:08-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/bgBoard.pngbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:08-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/off.pngbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/point.pngbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/on.pngbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/settingicon.pngbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/bgBoard.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/point.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/on.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/settingicon.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/off.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/bgBoard.png@f9941background: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/point.png@f9941background: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/on.png@f9941background: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/settingicon.png@f9941background: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/off.png@f9941background: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/settingtittle.pngbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/玻璃瓶底层.pngbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/盖子.pngbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/玻璃瓶顶层.pngbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/home.pngbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/settingtittle.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/玻璃瓶底层.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/盖子.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/玻璃瓶顶层.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/玻璃瓶底层.png@f9941background: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texture/settingtittle.png@f9941background: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/盖子.png@f9941background: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/home.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/玻璃瓶顶层.png@f9941background: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/home.png@f9941background: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/lose.pngbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/next.pngbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/restart.pngbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/share.pngbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/win.pngbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/lose.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/next.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/share.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/restart.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/lose.png@f9941background: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/win.png@6c48abackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/next.png@f9941background: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/share.png@f9941background: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/restart.png@f9941background: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/win.png@f9941background: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/scriptbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/commonbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/prefabsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/itembackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/imgbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/common/EventName.tsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/common/PoolType.tsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/prefabbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/texturebackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/itembackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/uibackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/img/gameviewbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/prefabs/UI_Game.prefabbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/configbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_ElimLoc.tsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_bubble.tsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Game.tsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameUIConfig.tsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:14:09-debug: refresh db assets success
-2025-8-14 21:14:09-debug: refresh db oops-framework success
-2025-8-14 21:14:09-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-8-14 21:14:09-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-8-14 21:14:09-debug: asset-db:refresh-all-database (1186ms)
-2025-8-14 21:14:09-debug: asset-db:worker-effect-data-processing (3ms)
-2025-8-14 21:14:09-debug: asset-db-hook-engine-extends-afterRefresh (4ms)
-2025-8-14 21:17:56-debug: refresh db internal success
-2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/common/UtilMgr.tsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/commonbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/commonscriptbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/itembackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/prefabbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/common/GameConfig.tsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/itembackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/commonscript/UI_Setting.tsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/uibackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble2.prefabbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble.prefabbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/UI_Setting.prefabbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_ElimLoc.tsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_bubble.tsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/ui/LevelBase.tsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:17:56-debug: %cImport%c: /Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Game.tsbackground: #aaff85; color: #000;color: #000;
-2025-8-14 21:17:56-debug: refresh db assets success
-2025-8-14 21:17:56-debug: refresh db oops-framework success
-2025-8-14 21:17:56-debug: Run asset db hook engine-extends:afterRefresh ...
-2025-8-14 21:17:56-debug: Run asset db hook engine-extends:afterRefresh success!
-2025-8-14 21:17:56-debug: asset-db:refresh-all-database (160ms)
-2025-8-14 21:17:56-debug: asset-db:worker-effect-data-processing (1ms)
-2025-8-14 21:17:56-debug: asset-db-hook-engine-extends-afterRefresh (2ms)

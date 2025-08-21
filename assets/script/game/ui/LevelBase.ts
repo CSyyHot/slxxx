@@ -1,6 +1,10 @@
 import { _decorator } from "cc";
 import { Component, Node } from "cc";
 import Item_bubble from "../item/Item_bubble";
+import Item_Sprite from "../item/Item_Sprite";
+import { oops } from "db://oops-framework/core/Oops";
+import { ElimLocColor } from "../../common/GameConfig";
+import Logic_Game from "../logic/Logic_game";
 
 const { ccclass, property, inspector } = _decorator;
 
@@ -31,6 +35,22 @@ export default class LevelBase extends Component {
     }
 
     public init() {
+        let allSp = this.node.getComponentsInChildren(Item_Sprite);
+        let size = allSp.length;
+        if (size % 2 != 0) { oops.gui.toast('请设置整数个泡泡') }
+        let allColor = [];
+        for (let i = 0; i < size / 2; i++) {
+            let enumValue = Object.values(ElimLocColor);
+            enumValue.splice(0, 1);
+            let random = enumValue[Math.floor(Math.random() * enumValue.length)];
+            allColor.push(random);
+        }
+        //allcolor复制自身
+        allColor = allColor.concat(allColor);
+        allColor = Logic_Game.shuffleColors(allColor);
+        for (let i = 0; i < allSp.length; i++) {
+            allSp[i].init(allColor[i]);
+        }
 
     }
 

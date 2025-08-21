@@ -189,6 +189,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           }), PoolType) : PoolType).Item_ShowBall, 'game');
           this.createPrefabNodeAsync("level/level" + 1, 'game').then(node => {
             this.levelNode.addChild(node);
+            var src = node.getComponent(_crd && LevelBase === void 0 ? (_reportPossibleCrUseOfLevelBase({
+              error: Error()
+            }), LevelBase) : LevelBase);
+            src.init();
           }); //初始化数据
 
           (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
@@ -278,15 +282,18 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
         moveToElimLoc(bubble) {}
 
+        moveType2(tree, sp, callback) {}
+
         move(tree, sp, callback) {
           var _node$parent, _sp$node$parent;
 
           // let items = instantiate(this.prefabSprite);
-          tree.pushCorlor(sp.color);
+          var index = tree.pushCorlor(sp.color);
           var node = sp.node;
           var spPos = node.getComponent(UITransform).convertToWorldSpaceAR(v3(0, 0));
-          var spWPos = tree.node.getComponent(UITransform).convertToNodeSpaceAR(spPos);
-          var aimPoslc = tree.getNowLocation();
+          var spWPos = tree.node.getComponent(UITransform).convertToNodeSpaceAR(spPos); // let aimPoslc = tree.getNowLocation();
+
+          var aimPoslc = tree.getLocationForIndex(index);
           var aimPosWd = tree.node.getComponent(UITransform).convertToWorldSpaceAR(aimPoslc);
           var aimPos = (_node$parent = node.parent) == null ? void 0 : _node$parent.getComponent(UITransform).convertToNodeSpaceAR(aimPosWd);
           var bubble = (_sp$node$parent = sp.node.parent) == null ? void 0 : _sp$node$parent.getComponent(_crd && Item_bubble === void 0 ? (_reportPossibleCrUseOfItem_bubble({

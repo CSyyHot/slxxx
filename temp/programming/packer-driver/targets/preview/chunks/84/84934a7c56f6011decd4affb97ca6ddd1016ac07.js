@@ -1,7 +1,7 @@
-System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _context) {
+System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Component, Node, Item_bubble, _dec, _class, _class2, _descriptor, _crd, ccclass, property, inspector, LevelBase;
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Component, Node, Item_bubble, Item_Sprite, oops, ElimLocColor, Logic_Game, _dec, _class, _class2, _descriptor, _crd, ccclass, property, inspector, LevelBase;
 
   function _initializerDefineProperty(target, property, descriptor, context) { if (!descriptor) return; Object.defineProperty(target, property, { enumerable: descriptor.enumerable, configurable: descriptor.configurable, writable: descriptor.writable, value: descriptor.initializer ? descriptor.initializer.call(context) : void 0 }); }
 
@@ -11,6 +11,22 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
 
   function _reportPossibleCrUseOfItem_bubble(extras) {
     _reporterNs.report("Item_bubble", "../item/Item_bubble", _context.meta, extras);
+  }
+
+  function _reportPossibleCrUseOfItem_Sprite(extras) {
+    _reporterNs.report("Item_Sprite", "../item/Item_Sprite", _context.meta, extras);
+  }
+
+  function _reportPossibleCrUseOfoops(extras) {
+    _reporterNs.report("oops", "db://oops-framework/core/Oops", _context.meta, extras);
+  }
+
+  function _reportPossibleCrUseOfElimLocColor(extras) {
+    _reporterNs.report("ElimLocColor", "../../common/GameConfig", _context.meta, extras);
+  }
+
+  function _reportPossibleCrUseOfLogic_Game(extras) {
+    _reporterNs.report("Logic_Game", "../logic/Logic_game", _context.meta, extras);
   }
 
   return {
@@ -25,6 +41,14 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
       Node = _cc.Node;
     }, function (_unresolved_2) {
       Item_bubble = _unresolved_2.default;
+    }, function (_unresolved_3) {
+      Item_Sprite = _unresolved_3.default;
+    }, function (_unresolved_4) {
+      oops = _unresolved_4.oops;
+    }, function (_unresolved_5) {
+      ElimLocColor = _unresolved_5.ElimLocColor;
+    }, function (_unresolved_6) {
+      Logic_Game = _unresolved_6.default;
     }],
     execute: function () {
       _crd = true;
@@ -66,7 +90,39 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
 
         start() {}
 
-        init() {} // 初始化气泡层
+        init() {
+          var allSp = this.node.getComponentsInChildren(_crd && Item_Sprite === void 0 ? (_reportPossibleCrUseOfItem_Sprite({
+            error: Error()
+          }), Item_Sprite) : Item_Sprite);
+          var size = allSp.length;
+
+          if (size % 2 != 0) {
+            (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+              error: Error()
+            }), oops) : oops).gui.toast('请设置整数个泡泡');
+          }
+
+          var allColor = [];
+
+          for (var i = 0; i < size / 2; i++) {
+            var enumValue = Object.values(_crd && ElimLocColor === void 0 ? (_reportPossibleCrUseOfElimLocColor({
+              error: Error()
+            }), ElimLocColor) : ElimLocColor);
+            enumValue.splice(0, 1);
+            var random = enumValue[Math.floor(Math.random() * enumValue.length)];
+            allColor.push(random);
+          } //allcolor复制自身
+
+
+          allColor = allColor.concat(allColor);
+          allColor = (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game).shuffleColors(allColor);
+
+          for (var _i = 0; _i < allSp.length; _i++) {
+            allSp[_i].init(allColor[_i]);
+          }
+        } // 初始化气泡层
 
 
         _initlayer() {

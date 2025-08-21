@@ -58,6 +58,15 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
           this._level = level;
         }
 
+        static shuffleColors(colors) {
+          for (let i = colors.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [colors[i], colors[j]] = [colors[j], colors[i]];
+          }
+
+          return colors;
+        }
+
       }, _class2._layerIndex = 0, _class2._level = 0, _class2)) || _class);
 
       _cclegacy._RF.pop();
