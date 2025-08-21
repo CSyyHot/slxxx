@@ -1,4 +1,4 @@
-import { Button } from 'cc';
+import { Button, EventTouch } from 'cc';
 import { _decorator, Component, Node } from 'cc';
 import { oops } from 'db://oops-framework/core/Oops';
 import { GameComponent } from 'db://oops-framework/module/common/GameComponent';
@@ -30,7 +30,8 @@ export class UI_Setting extends GameComponent {
 
     }
 
-    private btnMusic(btn: Button) {
+    private btnMusic(event: EventTouch) {
+        let btn = event.currentTarget.getComponent(Button);
         this._openMusic = !this._openMusic;
         oops.audio.switchMusic = this._openMusic;
         this.setBtnSwith(btn, this._openMusic);

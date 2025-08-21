@@ -1917,7 +1917,7 @@
       "uuid": "05901ac1-4098-4855-8cbf-1e7ac60d6287"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/bg": {
-      "time": 1751901513575.3745,
+      "time": 1755614009874.2417,
       "uuid": "cf73f441-fb62-4f5d-9342-a7ae1807cb71"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board": {
@@ -1925,7 +1925,7 @@
       "uuid": "cda5845a-4987-47bb-983d-a19f9db01f95"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview": {
-      "time": 1753194088701.4338,
+      "time": 1755615184278.1409,
       "uuid": "b763db23-5254-4fc0-9850-4a850a267ad1"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites": {
@@ -2077,7 +2077,7 @@
       "uuid": "f5f1d92b-f4fe-4cb6-aeb3-65f9c37195a4"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Game.ts": {
-      "time": 1755612485267.688,
+      "time": 1755615653409.8118,
       "uuid": "b81eead2-4f0b-44d5-80c9-68c99150e925"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/account/bll/AccountNetData.ts": {
@@ -2097,7 +2097,7 @@
       "uuid": "da7c0e11-124d-41dc-8484-379e09c981b5"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameUIConfig.ts": {
-      "time": 1753194088717.0337,
+      "time": 1755616250796.2393,
       "uuid": "ffa5cdbb-3d85-42be-80bb-63b60eca5ffc"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/SingletonModuleComp.ts": {
@@ -2622,7 +2622,7 @@
       "uuid": "f3c1a152-5d73-4a05-9a74-6d2c7e6e6a92"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/prefabs/UI_Game.prefab": {
-      "time": 1753194088707.0195,
+      "time": 1755785706680.1338,
       "uuid": "f7cacafc-a860-4b44-97e3-713c6f11b70f"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/prefabs/UI_Hall.prefab": {
@@ -2782,7 +2782,7 @@
       "uuid": "b3142304-c27f-4492-b94f-551d154a2bf4"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/bg/玩法界面.jpg": {
-      "time": 1751901513572.5437,
+      "time": 1755614009874.8179,
       "uuid": "cc6091db-de4f-4b2f-9d5c-b93e54afa396"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/bg/背景.png": {
@@ -3511,7 +3511,7 @@
       "uuid": "2388224a-beb2-4fc9-af85-36398e6368e7"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/commonscript/UI_Setting.ts": {
-      "time": 1755177293216.0261,
+      "time": 1755616589588.881,
       "uuid": "61a46962-46a6-4ee4-acc8-42d844961faf"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_ShowBall.ts": {
@@ -3550,10 +3550,10 @@
       "time": 1753194088713.7388
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/玻璃瓶底层.png.meta": {
-      "time": 1753194088700.5542
+      "time": 1755613944721.9524
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/玻璃瓶顶层.png.meta": {
-      "time": 1753194088701.142
+      "time": 1755613944719.1885
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/盖子.png.meta": {
       "time": 1753194088701.5117
@@ -3581,7 +3581,7 @@
       "uuid": "38827d2f-ebbc-449b-b648-bf32efbf9238"
     },
     "/Users/coco/Documents/creator/slxxx/assets/resources/common/prefab/UI_Setting.prefab": {
-      "time": 1755177293213.8357,
+      "time": 1755616252727.5493,
       "uuid": "2ba740af-8ad1-407b-8f10-b86fe1b61db6"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/prefabs/UI_Result.prefab": {
@@ -3621,11 +3621,11 @@
       "uuid": "0e057f08-6d70-4106-b520-7d429cd705e7"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/玻璃瓶顶层.png": {
-      "time": 1753194088700.9395,
+      "time": 1755613944682.7163,
       "uuid": "f3aa9fda-7b93-47de-9c7e-76a35b546861"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/玻璃瓶底层.png": {
-      "time": 1753194088700.332,
+      "time": 1755613944682.6433,
       "uuid": "0d1ca28a-d8b7-4e13-8006-3e001a475501"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/uiresult/next.png": {
@@ -3654,6 +3654,69 @@
     "/Users/coco/Documents/creator/slxxx/assets/script/common/UtilMgr.ts": {
       "time": 1755177819376.4207,
       "uuid": "a93148e6-f2f6-4b5e-8750-48b6fff1c1f4"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/玻璃瓶塞.png.meta": {
+      "time": 1755613944715.6128
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/玻璃瓶塞.png": {
+      "time": 1755613944682.291,
+      "uuid": "83f2cb5b-c7c3-4f8a-a84d-47356d695422"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/设置.png.meta": {
+      "time": 1755614810913.6423
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/设置.png": {
+      "time": 1755614810902.2197,
+      "uuid": "186e7fb1-36a8-4181-bc48-fd8b7738142d"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/清空强选加格底板.png.meta": {
+      "time": 1755615004380.2163
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/清空强选加格底板.png": {
+      "time": 1755615004352.1462,
+      "uuid": "92e16a8a-3505-4cac-971b-ba97251f1aec"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/关卡.png.meta": {
+      "time": 1755615040395.7048
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/收藏.png.meta": {
+      "time": 1755615040409.4321
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/跳过.png.meta": {
+      "time": 1755615040421.5813
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/关卡.png": {
+      "time": 1755615040375.6746,
+      "uuid": "db88d305-3777-4aef-8111-99d7fd23ce86"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/收藏.png": {
+      "time": 1755615040375.6467,
+      "uuid": "ebf4a30c-8c33-4fa5-bec8-a70d89af859b"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/跳过.png": {
+      "time": 1755615040375.7314,
+      "uuid": "1c846e96-fe62-4b32-98ad-9adf3776c0f3"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/加格.png.meta": {
+      "time": 1755615184292.519
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/清空.png.meta": {
+      "time": 1755615184307.8564
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/强选.png.meta": {
+      "time": 1755615184343.4749
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/加格.png": {
+      "time": 1755615184270.328,
+      "uuid": "287c1bdd-edb4-4100-a832-2846413f4719"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/清空.png": {
+      "time": 1755615184270.3298,
+      "uuid": "7a460df5-65a4-409a-918b-8c5cec213fae"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/强选.png": {
+      "time": 1755615184270.3977,
+      "uuid": "b37ea1ce-3de5-4590-9f09-aabf21e39fb0"
     }
   },
   "missing": {

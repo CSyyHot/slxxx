@@ -194,6 +194,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
             error: Error()
           }), Logic_Game) : Logic_Game).setCurLayerIndex(0);
+          this.setButton();
         }
 
         onDestroy() {
@@ -400,42 +401,17 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
           const controlPoint = v2(midPoint.x + normalVectorX * controlPointDistance, midPoint.y + normalVectorY * controlPointDistance);
           return controlPoint;
-        } // playfruitsTween() {
-        //     var fruit = this.node;
-        //     var startPos = fruit.position;
-        //     var startAngle = fruit.eulerAngles;
-        //     var fruitTween = tween(startPos);
-        //     const mixY = 6;
-        //     const maxY = 12;
-        //     const mixX = 0;
-        //     const maxX = 0;
-        //     var progressX = (start: number, end: number, current: number, t: number) => {
-        //         current = bezier(start, mixX, maxX, end, t)
-        //         return current;
-        //     };
-        //     var progressY = (start: number, end: number, current: number, t: number) => {
-        //         current = bezier(start, mixY, maxY, end, t);
-        //         return current;
-        //     };
-        //     fruitTween.parallel(
-        //         tween().to(this.playTime, { x: -fruit.position.x }, {
-        //             progress: progressX, easing: "smooth", onUpdate: () => {
-        //                 fruit.setPosition(startPos);
-        //             }
-        //         }),
-        //         tween().to(this.playTime, { y: 0 }, {
-        //             progress: progressY, easing: "smooth", onUpdate: () => {
-        //                 fruit.setPosition(startPos);
-        //             }
-        //         }),
-        //     ).start();
-        //     tween(startAngle).to(this.playTime, { z: 360 }, {
-        //         onUpdate: () => {
-        //             fruit.eulerAngles = startAngle;
-        //         }
-        //     }).start();
-        // }
+        }
+        /**设置 */
 
+
+        btnsetting() {
+          (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+            error: Error()
+          }), oops) : oops).gui.open((_crd && UIID === void 0 ? (_reportPossibleCrUseOfUIID({
+            error: Error()
+          }), UIID) : UIID).UI_Setting);
+        }
 
       }, (_descriptor = _applyDecoratedDescriptor(_class2.prototype, "levelNode", [_dec], {
         configurable: true,

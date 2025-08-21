@@ -64,6 +64,7 @@ export default class UI_Game extends GameComponent {
         });
         //初始化数据
         Logic_Game.setCurLayerIndex(0);
+        this.setButton()
     }
 
 
@@ -237,41 +238,11 @@ export default class UI_Game extends GameComponent {
         return controlPoint;
     }
 
-    // playfruitsTween() {
-    //     var fruit = this.node;
-    //     var startPos = fruit.position;
-    //     var startAngle = fruit.eulerAngles;
-    //     var fruitTween = tween(startPos);
-    //     const mixY = 6;
-    //     const maxY = 12;
-    //     const mixX = 0;
-    //     const maxX = 0;
-    //     var progressX = (start: number, end: number, current: number, t: number) => {
-    //         current = bezier(start, mixX, maxX, end, t)
-    //         return current;
-    //     };
-    //     var progressY = (start: number, end: number, current: number, t: number) => {
-    //         current = bezier(start, mixY, maxY, end, t);
-    //         return current;
-    //     };
+    /**设置 */
+    private btnsetting(){
+        oops.gui.open(UIID.UI_Setting);
+    }
 
-    //     fruitTween.parallel(
-    //         tween().to(this.playTime, { x: -fruit.position.x }, {
-    //             progress: progressX, easing: "smooth", onUpdate: () => {
-    //                 fruit.setPosition(startPos);
-    //             }
-    //         }),
-    //         tween().to(this.playTime, { y: 0 }, {
-    //             progress: progressY, easing: "smooth", onUpdate: () => {
-    //                 fruit.setPosition(startPos);
-    //             }
-    //         }),
-    //     ).start();
-    //     tween(startAngle).to(this.playTime, { z: 360 }, {
-    //         onUpdate: () => {
-    //             fruit.eulerAngles = startAngle;
-    //         }
-    //     }).start();
-    // }
+    
 
 }

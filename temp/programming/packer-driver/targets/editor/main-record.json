@@ -1,7 +1,7 @@
 {
   "modules": {
     "cce:/internal/x/cc": {
-      "mTimestamp": 8839.949263,
+      "mTimestamp": 10886.920774,
       "chunkId": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b",
       "imports": [
         {
@@ -724,7 +724,7 @@
       ]
     },
     "cce:/internal/x/prerequisite-imports": {
-      "mTimestamp": 43307184.99486,
+      "mTimestamp": 171965416.41487,
       "chunkId": "6d8fd2b0177941b032ddc0733af48a561fb60657",
       "imports": [
         {
@@ -9974,7 +9974,7 @@
       ]
     },
     "cce:/internal/code-quality/cr.mjs": {
-      "mTimestamp": 1755177495613,
+      "mTimestamp": 1755613453976,
       "chunkId": "6a5019a719a9014c047e67aa1cf34453ab8392ce",
       "imports": [],
       "type": "esm",
@@ -39568,7 +39568,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameUIConfig.ts": {
       "mTimestamp": {
-        "mtime": 1753194088717.0337,
+        "mtime": 1755616250796.2393,
         "uuid": "ffa5cdbb-3d85-42be-80bb-63b60eca5ffc"
       },
       "chunkId": "8bfba63dcc093f70339b5e84b15bf8ceb97ca76a",
@@ -44024,7 +44024,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Game.ts": {
       "mTimestamp": {
-        "mtime": 1755612485267.688,
+        "mtime": 1755615653409.8118,
         "uuid": "b81eead2-4f0b-44d5-80c9-68c99150e925"
       },
       "chunkId": "58c8749e9ce0b277eaf8c15481605010c307a5da",
@@ -55239,7 +55239,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/commonscript/UI_Setting.ts": {
       "mTimestamp": {
-        "mtime": 1755177293216.0261,
+        "mtime": 1755616589588.881,
         "uuid": "61a46962-46a6-4ee4-acc8-42d844961faf"
       },
       "chunkId": "6c44043ee21bc078d79c4716513274a90cf6a74f",
@@ -55259,11 +55259,11 @@
           "loc": {
             "start": {
               "line": 1,
-              "column": 23
+              "column": 35
             },
             "end": {
               "line": 1,
-              "column": 27
+              "column": 39
             }
           }
         },
