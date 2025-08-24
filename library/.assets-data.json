@@ -1028,7 +1028,6 @@
     "value": {
       "depends": [
         "5265b7e8-d91e-4e82-86ec-79a570bc7b3e@f9941",
-        "2de28043-18d2-4ab8-85fa-2607b4f39f5f@f9941",
         "061aaec6-48cd-4b79-ac6d-48ec54f4ed90@f9941",
         "55d691b6-7d76-4dbd-9def-0963d24c3156@f9941",
         "8a7b1fbc-70b8-4533-92bc-7a347c7c4d8c@f9941",
@@ -1036,11 +1035,14 @@
         "fbeca3b7-60bf-4937-afc3-788f0a5114c3@f9941",
         "6313fa18-19bc-43dc-8823-f99663602e41@f9941",
         "dcce5dc8-3964-4480-98a5-2e3554ef50dd@f9941",
+        "07544353-e763-43ce-b1ba-a0d98618189b",
         "a6498506-3427-4cf4-ad9b-0e0977ce43d9@f9941",
         "8ce6a251-6b90-48fb-8111-7cdcc2430090@f9941",
         "bd0f072f-a0ce-4128-9b23-74c9b9616a57@f9941"
       ],
-      "dependScripts": []
+      "dependScripts": [
+        "e8973462-58f9-464d-91cc-33a4df20db8c"
+      ]
     },
     "versionCode": 1
   },
@@ -2268,7 +2270,6 @@
     "url": "db://assets/res/game/level/level1.prefab",
     "value": {
       "depends": [
-        "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941",
         "d60292a8-42a5-4061-8ba1-792f519bc1a5",
         "7c995ac2-5c2f-411f-a83f-886b32907143@f9941",
         "676638cb-c994-4357-8225-3fd047e75c9d"
@@ -4379,6 +4380,998 @@
     "value": {
       "depends": [
         "186e7fb1-36a8-4181-bc48-fd8b7738142d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "59a91f2f-e215-4527-b3a4-03ef17603739": {
+    "url": "db://assets/resources/common/font",
+    "value": {},
+    "versionCode": 1
+  },
+  "ef6fe558-8df9-435e-b5d6-9874dd830d0b": {
+    "url": "db://assets/resources/common/font/GNumber.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "ef6fe558-8df9-435e-b5d6-9874dd830d0b@6c48a": {
+    "url": "db://assets/resources/common/font/GNumber.png@6c48a",
+    "value": {
+      "depends": [
+        "ef6fe558-8df9-435e-b5d6-9874dd830d0b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ef6fe558-8df9-435e-b5d6-9874dd830d0b@f9941": {
+    "url": "db://assets/resources/common/font/GNumber.png@f9941",
+    "value": {
+      "depends": [
+        "ef6fe558-8df9-435e-b5d6-9874dd830d0b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "07544353-e763-43ce-b1ba-a0d98618189b": {
+    "url": "db://assets/resources/common/font/GNumber.fnt",
+    "value": {
+      "depends": [
+        "ef6fe558-8df9-435e-b5d6-9874dd830d0b@f9941"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5a9c09aa-047f-430a-9cc7-246100d16eb9": {
+    "url": "db://assets/res/home/prefabs/UI_Collect.prefab",
+    "value": {
+      "depends": [
+        "695eeac8-27ed-4e22-85b1-30c5e0919d96@f9941",
+        "c5b9dc76-5a1e-4260-b597-55c59267e53f@f9941",
+        "bc0ee081-8728-4b83-b898-c59bce3c83eb@f9941",
+        "c737a4ed-5e7b-4858-9a08-d0b3dabb48f9@f9941",
+        "1602c697-f7b2-4303-b872-e12f137d2a6b@f9941",
+        "3a674e1f-ae93-4ca4-adee-52af88a885bb@f9941",
+        "da367188-30ec-43ad-a4c6-2eed0570dc12@f9941"
+      ],
+      "dependScripts": [
+        "ee9e2057-3760-4e1c-b9b3-5b5e1f8467dd"
+      ]
+    },
+    "versionCode": 1
+  },
+  "33df66db-2455-4c40-96ca-8c9d1e042de4": {
+    "url": "db://assets/res/home/res/collect",
+    "value": {},
+    "versionCode": 1
+  },
+  "ae5ed4e6-7dd8-4b84-8dd8-b713bf98209e": {
+    "url": "db://assets/res/home/res/collect/多肉小精灵.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "ae5ed4e6-7dd8-4b84-8dd8-b713bf98209e@6c48a": {
+    "url": "db://assets/res/home/res/collect/多肉小精灵.jpg@6c48a",
+    "value": {
+      "depends": [
+        "ae5ed4e6-7dd8-4b84-8dd8-b713bf98209e"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ae5ed4e6-7dd8-4b84-8dd8-b713bf98209e@f9941": {
+    "url": "db://assets/res/home/res/collect/多肉小精灵.jpg@f9941",
+    "value": {
+      "depends": [
+        "ae5ed4e6-7dd8-4b84-8dd8-b713bf98209e@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bc0ee081-8728-4b83-b898-c59bce3c83eb": {
+    "url": "db://assets/res/home/res/collect/森林小精灵.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "bc0ee081-8728-4b83-b898-c59bce3c83eb@6c48a": {
+    "url": "db://assets/res/home/res/collect/森林小精灵.jpg@6c48a",
+    "value": {
+      "depends": [
+        "bc0ee081-8728-4b83-b898-c59bce3c83eb"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bc0ee081-8728-4b83-b898-c59bce3c83eb@f9941": {
+    "url": "db://assets/res/home/res/collect/森林小精灵.jpg@f9941",
+    "value": {
+      "depends": [
+        "bc0ee081-8728-4b83-b898-c59bce3c83eb@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4f43871a-bb22-43b0-a385-e4cf2a58e383": {
+    "url": "db://assets/res/home/res/collect/睡梦时的小精灵.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4f43871a-bb22-43b0-a385-e4cf2a58e383@6c48a": {
+    "url": "db://assets/res/home/res/collect/睡梦时的小精灵.jpg@6c48a",
+    "value": {
+      "depends": [
+        "4f43871a-bb22-43b0-a385-e4cf2a58e383"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1a0d7e3e-3c3c-4358-8763-4fc2e4e42701": {
+    "url": "db://assets/res/home/res/collect/花朵 小精灵.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "6c4a3d78-95dd-4a91-be9e-c9ee6d04c67b": {
+    "url": "db://assets/res/home/res/collect/玻璃杯 精灵.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "da367188-30ec-43ad-a4c6-2eed0570dc12": {
+    "url": "db://assets/res/home/res/collect/返回按钮.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1602c697-f7b2-4303-b872-e12f137d2a6b": {
+    "url": "db://assets/res/home/res/collect/收集精灵.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4f43871a-bb22-43b0-a385-e4cf2a58e383@f9941": {
+    "url": "db://assets/res/home/res/collect/睡梦时的小精灵.jpg@f9941",
+    "value": {
+      "depends": [
+        "4f43871a-bb22-43b0-a385-e4cf2a58e383@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c5b9dc76-5a1e-4260-b597-55c59267e53f": {
+    "url": "db://assets/res/home/res/collect/收集屋效果.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1a0d7e3e-3c3c-4358-8763-4fc2e4e42701@6c48a": {
+    "url": "db://assets/res/home/res/collect/花朵 小精灵.jpg@6c48a",
+    "value": {
+      "depends": [
+        "1a0d7e3e-3c3c-4358-8763-4fc2e4e42701"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6c4a3d78-95dd-4a91-be9e-c9ee6d04c67b@6c48a": {
+    "url": "db://assets/res/home/res/collect/玻璃杯 精灵.jpg@6c48a",
+    "value": {
+      "depends": [
+        "6c4a3d78-95dd-4a91-be9e-c9ee6d04c67b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c5b9dc76-5a1e-4260-b597-55c59267e53f@6c48a": {
+    "url": "db://assets/res/home/res/collect/收集屋效果.jpg@6c48a",
+    "value": {
+      "depends": [
+        "c5b9dc76-5a1e-4260-b597-55c59267e53f"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1602c697-f7b2-4303-b872-e12f137d2a6b@6c48a": {
+    "url": "db://assets/res/home/res/collect/收集精灵.png@6c48a",
+    "value": {
+      "depends": [
+        "1602c697-f7b2-4303-b872-e12f137d2a6b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "da367188-30ec-43ad-a4c6-2eed0570dc12@6c48a": {
+    "url": "db://assets/res/home/res/collect/返回按钮.png@6c48a",
+    "value": {
+      "depends": [
+        "da367188-30ec-43ad-a4c6-2eed0570dc12"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1602c697-f7b2-4303-b872-e12f137d2a6b@f9941": {
+    "url": "db://assets/res/home/res/collect/收集精灵.png@f9941",
+    "value": {
+      "depends": [
+        "1602c697-f7b2-4303-b872-e12f137d2a6b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0ce09216-be4a-4471-8b4c-118771ea4c2e": {
+    "url": "db://assets/res/home/res/collect/0.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "6c4a3d78-95dd-4a91-be9e-c9ee6d04c67b@f9941": {
+    "url": "db://assets/res/home/res/collect/玻璃杯 精灵.jpg@f9941",
+    "value": {
+      "depends": [
+        "6c4a3d78-95dd-4a91-be9e-c9ee6d04c67b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "da367188-30ec-43ad-a4c6-2eed0570dc12@f9941": {
+    "url": "db://assets/res/home/res/collect/返回按钮.png@f9941",
+    "value": {
+      "depends": [
+        "da367188-30ec-43ad-a4c6-2eed0570dc12@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "55babc79-a199-4eab-a2ca-7a2dc2fa1383": {
+    "url": "db://assets/res/home/res/collect/蘑菇精灵小屋.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "3a674e1f-ae93-4ca4-adee-52af88a885bb": {
+    "url": "db://assets/res/home/res/collect/限定场景.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1a0d7e3e-3c3c-4358-8763-4fc2e4e42701@f9941": {
+    "url": "db://assets/res/home/res/collect/花朵 小精灵.jpg@f9941",
+    "value": {
+      "depends": [
+        "1a0d7e3e-3c3c-4358-8763-4fc2e4e42701@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fd3a1995-6ade-467a-b363-67a29713405a": {
+    "url": "db://assets/res/home/res/collect/旋转木马.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c5b9dc76-5a1e-4260-b597-55c59267e53f@f9941": {
+    "url": "db://assets/res/home/res/collect/收集屋效果.jpg@f9941",
+    "value": {
+      "depends": [
+        "c5b9dc76-5a1e-4260-b597-55c59267e53f@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1f376a23-a0b4-4766-941b-edbe00e1eb70": {
+    "url": "db://assets/res/home/res/collect/9.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "0ce09216-be4a-4471-8b4c-118771ea4c2e@6c48a": {
+    "url": "db://assets/res/home/res/collect/0.png@6c48a",
+    "value": {
+      "depends": [
+        "0ce09216-be4a-4471-8b4c-118771ea4c2e"
+      ]
+    },
+    "versionCode": 1
+  },
+  "55babc79-a199-4eab-a2ca-7a2dc2fa1383@6c48a": {
+    "url": "db://assets/res/home/res/collect/蘑菇精灵小屋.jpg@6c48a",
+    "value": {
+      "depends": [
+        "55babc79-a199-4eab-a2ca-7a2dc2fa1383"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fd3a1995-6ade-467a-b363-67a29713405a@6c48a": {
+    "url": "db://assets/res/home/res/collect/旋转木马.jpg@6c48a",
+    "value": {
+      "depends": [
+        "fd3a1995-6ade-467a-b363-67a29713405a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3a674e1f-ae93-4ca4-adee-52af88a885bb@6c48a": {
+    "url": "db://assets/res/home/res/collect/限定场景.png@6c48a",
+    "value": {
+      "depends": [
+        "3a674e1f-ae93-4ca4-adee-52af88a885bb"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0ce09216-be4a-4471-8b4c-118771ea4c2e@f9941": {
+    "url": "db://assets/res/home/res/collect/0.png@f9941",
+    "value": {
+      "depends": [
+        "0ce09216-be4a-4471-8b4c-118771ea4c2e@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0e4e16c0-528a-4d44-bf3e-cc8271099145": {
+    "url": "db://assets/res/home/res/collect/6.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "55babc79-a199-4eab-a2ca-7a2dc2fa1383@f9941": {
+    "url": "db://assets/res/home/res/collect/蘑菇精灵小屋.jpg@f9941",
+    "value": {
+      "depends": [
+        "55babc79-a199-4eab-a2ca-7a2dc2fa1383@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "62f6c31e-0883-4459-b22c-da4fd5a4fe0c": {
+    "url": "db://assets/res/home/res/collect/7.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "fd3a1995-6ade-467a-b363-67a29713405a@f9941": {
+    "url": "db://assets/res/home/res/collect/旋转木马.jpg@f9941",
+    "value": {
+      "depends": [
+        "fd3a1995-6ade-467a-b363-67a29713405a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "55704bc0-8e80-4a85-8b94-79343f806e40": {
+    "url": "db://assets/res/home/res/collect/8.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1f376a23-a0b4-4766-941b-edbe00e1eb70@6c48a": {
+    "url": "db://assets/res/home/res/collect/9.png@6c48a",
+    "value": {
+      "depends": [
+        "1f376a23-a0b4-4766-941b-edbe00e1eb70"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3a674e1f-ae93-4ca4-adee-52af88a885bb@f9941": {
+    "url": "db://assets/res/home/res/collect/限定场景.png@f9941",
+    "value": {
+      "depends": [
+        "3a674e1f-ae93-4ca4-adee-52af88a885bb@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "dde72997-549c-4ba7-99ce-36313f41b3cf": {
+    "url": "db://assets/res/home/res/collect/3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1f376a23-a0b4-4766-941b-edbe00e1eb70@f9941": {
+    "url": "db://assets/res/home/res/collect/9.png@f9941",
+    "value": {
+      "depends": [
+        "1f376a23-a0b4-4766-941b-edbe00e1eb70@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b9619545-1784-4f0c-8619-22a24bb5b38c": {
+    "url": "db://assets/res/home/res/collect/4.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "0e4e16c0-528a-4d44-bf3e-cc8271099145@6c48a": {
+    "url": "db://assets/res/home/res/collect/6.png@6c48a",
+    "value": {
+      "depends": [
+        "0e4e16c0-528a-4d44-bf3e-cc8271099145"
+      ]
+    },
+    "versionCode": 1
+  },
+  "62f6c31e-0883-4459-b22c-da4fd5a4fe0c@6c48a": {
+    "url": "db://assets/res/home/res/collect/7.png@6c48a",
+    "value": {
+      "depends": [
+        "62f6c31e-0883-4459-b22c-da4fd5a4fe0c"
+      ]
+    },
+    "versionCode": 1
+  },
+  "55704bc0-8e80-4a85-8b94-79343f806e40@6c48a": {
+    "url": "db://assets/res/home/res/collect/8.png@6c48a",
+    "value": {
+      "depends": [
+        "55704bc0-8e80-4a85-8b94-79343f806e40"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0e4e16c0-528a-4d44-bf3e-cc8271099145@f9941": {
+    "url": "db://assets/res/home/res/collect/6.png@f9941",
+    "value": {
+      "depends": [
+        "0e4e16c0-528a-4d44-bf3e-cc8271099145@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e4023627-436e-45b3-bffe-5123c3cab3a0": {
+    "url": "db://assets/res/home/res/collect/5.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "dde72997-549c-4ba7-99ce-36313f41b3cf@6c48a": {
+    "url": "db://assets/res/home/res/collect/3.png@6c48a",
+    "value": {
+      "depends": [
+        "dde72997-549c-4ba7-99ce-36313f41b3cf"
+      ]
+    },
+    "versionCode": 1
+  },
+  "62f6c31e-0883-4459-b22c-da4fd5a4fe0c@f9941": {
+    "url": "db://assets/res/home/res/collect/7.png@f9941",
+    "value": {
+      "depends": [
+        "62f6c31e-0883-4459-b22c-da4fd5a4fe0c@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8a63dda7-4f6b-48a5-afea-94d38fe33a36": {
+    "url": "db://assets/res/home/res/collect/1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "55704bc0-8e80-4a85-8b94-79343f806e40@f9941": {
+    "url": "db://assets/res/home/res/collect/8.png@f9941",
+    "value": {
+      "depends": [
+        "55704bc0-8e80-4a85-8b94-79343f806e40@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "530ffc23-ce0b-4af8-b529-83d5c236bb8c": {
+    "url": "db://assets/res/home/res/collect/车上精灵.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "b9619545-1784-4f0c-8619-22a24bb5b38c@6c48a": {
+    "url": "db://assets/res/home/res/collect/4.png@6c48a",
+    "value": {
+      "depends": [
+        "b9619545-1784-4f0c-8619-22a24bb5b38c"
+      ]
+    },
+    "versionCode": 1
+  },
+  "dde72997-549c-4ba7-99ce-36313f41b3cf@f9941": {
+    "url": "db://assets/res/home/res/collect/3.png@f9941",
+    "value": {
+      "depends": [
+        "dde72997-549c-4ba7-99ce-36313f41b3cf@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "45eaf1da-20a8-4fce-b669-50057ab02ebd": {
+    "url": "db://assets/res/home/res/collect/2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "b9619545-1784-4f0c-8619-22a24bb5b38c@f9941": {
+    "url": "db://assets/res/home/res/collect/4.png@f9941",
+    "value": {
+      "depends": [
+        "b9619545-1784-4f0c-8619-22a24bb5b38c@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c737a4ed-5e7b-4858-9a08-d0b3dabb48f9": {
+    "url": "db://assets/res/home/res/collect/场景框.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "e4023627-436e-45b3-bffe-5123c3cab3a0@6c48a": {
+    "url": "db://assets/res/home/res/collect/5.png@6c48a",
+    "value": {
+      "depends": [
+        "e4023627-436e-45b3-bffe-5123c3cab3a0"
+      ]
+    },
+    "versionCode": 1
+  },
+  "45eaf1da-20a8-4fce-b669-50057ab02ebd@6c48a": {
+    "url": "db://assets/res/home/res/collect/2.png@6c48a",
+    "value": {
+      "depends": [
+        "45eaf1da-20a8-4fce-b669-50057ab02ebd"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e4023627-436e-45b3-bffe-5123c3cab3a0@f9941": {
+    "url": "db://assets/res/home/res/collect/5.png@f9941",
+    "value": {
+      "depends": [
+        "e4023627-436e-45b3-bffe-5123c3cab3a0@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "695eeac8-27ed-4e22-85b1-30c5e0919d96": {
+    "url": "db://assets/res/home/res/collect/收集屋背景.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "8a63dda7-4f6b-48a5-afea-94d38fe33a36@6c48a": {
+    "url": "db://assets/res/home/res/collect/1.png@6c48a",
+    "value": {
+      "depends": [
+        "8a63dda7-4f6b-48a5-afea-94d38fe33a36"
+      ]
+    },
+    "versionCode": 1
+  },
+  "530ffc23-ce0b-4af8-b529-83d5c236bb8c@6c48a": {
+    "url": "db://assets/res/home/res/collect/车上精灵.jpg@6c48a",
+    "value": {
+      "depends": [
+        "530ffc23-ce0b-4af8-b529-83d5c236bb8c"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8a63dda7-4f6b-48a5-afea-94d38fe33a36@f9941": {
+    "url": "db://assets/res/home/res/collect/1.png@f9941",
+    "value": {
+      "depends": [
+        "8a63dda7-4f6b-48a5-afea-94d38fe33a36@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "45eaf1da-20a8-4fce-b669-50057ab02ebd@f9941": {
+    "url": "db://assets/res/home/res/collect/2.png@f9941",
+    "value": {
+      "depends": [
+        "45eaf1da-20a8-4fce-b669-50057ab02ebd@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "530ffc23-ce0b-4af8-b529-83d5c236bb8c@f9941": {
+    "url": "db://assets/res/home/res/collect/车上精灵.jpg@f9941",
+    "value": {
+      "depends": [
+        "530ffc23-ce0b-4af8-b529-83d5c236bb8c@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "695eeac8-27ed-4e22-85b1-30c5e0919d96@6c48a": {
+    "url": "db://assets/res/home/res/collect/收集屋背景.jpg@6c48a",
+    "value": {
+      "depends": [
+        "695eeac8-27ed-4e22-85b1-30c5e0919d96"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c737a4ed-5e7b-4858-9a08-d0b3dabb48f9@6c48a": {
+    "url": "db://assets/res/home/res/collect/场景框.png@6c48a",
+    "value": {
+      "depends": [
+        "c737a4ed-5e7b-4858-9a08-d0b3dabb48f9"
+      ]
+    },
+    "versionCode": 1
+  },
+  "695eeac8-27ed-4e22-85b1-30c5e0919d96@f9941": {
+    "url": "db://assets/res/home/res/collect/收集屋背景.jpg@f9941",
+    "value": {
+      "depends": [
+        "695eeac8-27ed-4e22-85b1-30c5e0919d96@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c737a4ed-5e7b-4858-9a08-d0b3dabb48f9@f9941": {
+    "url": "db://assets/res/home/res/collect/场景框.png@f9941",
+    "value": {
+      "depends": [
+        "c737a4ed-5e7b-4858-9a08-d0b3dabb48f9@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "01564976-f2a3-45b2-bf38-a9a88c280ebc": {
+    "url": "db://assets/script/hall",
+    "value": {},
+    "versionCode": 1
+  },
+  "ee9e2057-3760-4e1c-b9b3-5b5e1f8467dd": {
+    "url": "db://assets/script/hall/Collect/UI_Collect.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "5da3da93-d9bf-403b-926d-cf1a4671b304": {
+    "url": "db://assets/script/hall/Collect",
+    "value": {},
+    "versionCode": 1
+  },
+  "20bc53fc-55d5-47ad-adae-f05da122355f": {
+    "url": "db://assets/script/common/Globel.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "4f6b8a1e-f27f-4a7a-ad07-0958260a4920": {
+    "url": "db://assets/script/hall/UI",
+    "value": {},
+    "versionCode": 1
+  },
+  "e8973462-58f9-464d-91cc-33a4df20db8c": {
+    "url": "db://assets/script/hall/UI/UI_Hall.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "9f2302c1-72e6-44a9-847d-7e697434d15f": {
+    "url": "db://assets/res/game/item/Item_Bubble3.prefab",
+    "value": {
+      "depends": [
+        "2c3fd8e1-0e86-46dd-9031-13becc03a25a@f9941",
+        "07fcd790-0e57-428e-8e81-2c0e43ee5e02",
+        "86a9be25-5a70-4e5e-857d-7888cdc32d92@f9941"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "62262119-952c-4d0b-8a9f-c9048b3de399"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fd5dbced-ab10-4c26-ba44-9d3b5cfabc14": {
+    "url": "db://assets/res/game/item/Item_Bubble4.prefab",
+    "value": {
+      "depends": [
+        "ef93b588-7b7d-4092-8da0-0dcbcb79d90c@f9941",
+        "07fcd790-0e57-428e-8e81-2c0e43ee5e02",
+        "86a9be25-5a70-4e5e-857d-7888cdc32d92@f9941"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "62262119-952c-4d0b-8a9f-c9048b3de399"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3c7f4e80-5291-4305-98ed-4e844853e233": {
+    "url": "db://assets/res/game/img/sprites/草绿色.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "3c7f4e80-5291-4305-98ed-4e844853e233@6c48a": {
+    "url": "db://assets/res/game/img/sprites/草绿色.png@6c48a",
+    "value": {
+      "depends": [
+        "3c7f4e80-5291-4305-98ed-4e844853e233"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e0d1c92c-e23a-4f8d-839f-28e5fcda7ee1": {
+    "url": "db://assets/res/game/img/sprites/水蓝色.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "3c7f4e80-5291-4305-98ed-4e844853e233@f9941": {
+    "url": "db://assets/res/game/img/sprites/草绿色.png@f9941",
+    "value": {
+      "depends": [
+        "3c7f4e80-5291-4305-98ed-4e844853e233@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b0357dc1-604c-4af1-ab3d-d60253c28ff9": {
+    "url": "db://assets/res/game/img/sprites/深绿.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9cc33b93-d234-4303-9039-209a2c531f9b": {
+    "url": "db://assets/res/game/img/sprites/浅紫色.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "0cdf84d9-9bc5-4c5a-8720-24876011e177": {
+    "url": "db://assets/res/game/img/sprites/深蓝.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9cc33b93-d234-4303-9039-209a2c531f9b@6c48a": {
+    "url": "db://assets/res/game/img/sprites/浅紫色.png@6c48a",
+    "value": {
+      "depends": [
+        "9cc33b93-d234-4303-9039-209a2c531f9b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e0d1c92c-e23a-4f8d-839f-28e5fcda7ee1@6c48a": {
+    "url": "db://assets/res/game/img/sprites/水蓝色.png@6c48a",
+    "value": {
+      "depends": [
+        "e0d1c92c-e23a-4f8d-839f-28e5fcda7ee1"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b0357dc1-604c-4af1-ab3d-d60253c28ff9@6c48a": {
+    "url": "db://assets/res/game/img/sprites/深绿.png@6c48a",
+    "value": {
+      "depends": [
+        "b0357dc1-604c-4af1-ab3d-d60253c28ff9"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0cdf84d9-9bc5-4c5a-8720-24876011e177@6c48a": {
+    "url": "db://assets/res/game/img/sprites/深蓝.png@6c48a",
+    "value": {
+      "depends": [
+        "0cdf84d9-9bc5-4c5a-8720-24876011e177"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9cc33b93-d234-4303-9039-209a2c531f9b@f9941": {
+    "url": "db://assets/res/game/img/sprites/浅紫色.png@f9941",
+    "value": {
+      "depends": [
+        "9cc33b93-d234-4303-9039-209a2c531f9b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e0d1c92c-e23a-4f8d-839f-28e5fcda7ee1@f9941": {
+    "url": "db://assets/res/game/img/sprites/水蓝色.png@f9941",
+    "value": {
+      "depends": [
+        "e0d1c92c-e23a-4f8d-839f-28e5fcda7ee1@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b0357dc1-604c-4af1-ab3d-d60253c28ff9@f9941": {
+    "url": "db://assets/res/game/img/sprites/深绿.png@f9941",
+    "value": {
+      "depends": [
+        "b0357dc1-604c-4af1-ab3d-d60253c28ff9@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0cdf84d9-9bc5-4c5a-8720-24876011e177@f9941": {
+    "url": "db://assets/res/game/img/sprites/深蓝.png@f9941",
+    "value": {
+      "depends": [
+        "0cdf84d9-9bc5-4c5a-8720-24876011e177@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ce1132de-341a-47ec-81ae-013743b8563e": {
+    "url": "db://assets/res/game/item/Item_Bubble5.prefab",
+    "value": {
+      "depends": [
+        "6fe50622-a304-487b-bf56-b91b71c1c5ac@f9941",
+        "07fcd790-0e57-428e-8e81-2c0e43ee5e02",
+        "86a9be25-5a70-4e5e-857d-7888cdc32d92@f9941"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "62262119-952c-4d0b-8a9f-c9048b3de399"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2eb77c07-98de-40e1-a601-2adcb633e888": {
+    "url": "db://assets/res/game/item/Item_Bubble6.prefab",
+    "value": {
+      "depends": [
+        "e8e4f18c-a2a2-44fd-941b-c1f1b8d1038e@f9941",
+        "07fcd790-0e57-428e-8e81-2c0e43ee5e02",
+        "86a9be25-5a70-4e5e-857d-7888cdc32d92@f9941"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "62262119-952c-4d0b-8a9f-c9048b3de399"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ffaa10f7-9ead-4bc3-9ee4-3d1b81baafdc": {
+    "url": "db://assets/res/game/item/Item_Bubble7.prefab",
+    "value": {
+      "depends": [
+        "7c995ac2-5c2f-411f-a83f-886b32907143@f9941",
+        "07fcd790-0e57-428e-8e81-2c0e43ee5e02",
+        "86a9be25-5a70-4e5e-857d-7888cdc32d92@f9941"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "62262119-952c-4d0b-8a9f-c9048b3de399"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8ec38a27-685f-4004-a2e6-eee87c3e5401": {
+    "url": "db://assets/res/game/item/Item_Bubble8.prefab",
+    "value": {
+      "depends": [
+        "fd70ef7e-d8df-43bb-b203-8cbab497d37e@f9941",
+        "07fcd790-0e57-428e-8e81-2c0e43ee5e02",
+        "86a9be25-5a70-4e5e-857d-7888cdc32d92@f9941"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "62262119-952c-4d0b-8a9f-c9048b3de399"
+      ]
+    },
+    "versionCode": 1
+  },
+  "12a1df5b-0c41-44d2-857c-ff2063a3aa83": {
+    "url": "db://assets/res/game/item/Item_Bubble9.prefab",
+    "value": {
+      "depends": [
+        "e647d986-d04d-41c0-a753-f2efec0da06d@f9941",
+        "07fcd790-0e57-428e-8e81-2c0e43ee5e02",
+        "86a9be25-5a70-4e5e-857d-7888cdc32d92@f9941"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "62262119-952c-4d0b-8a9f-c9048b3de399"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3fb038a2-3972-4e93-aad1-29f54958b146": {
+    "url": "db://assets/res/game/item/Item_Bubble10.prefab",
+    "value": {
+      "depends": [
+        "a0bc00f7-3370-43c2-9857-95be3ec299ad@f9941",
+        "07fcd790-0e57-428e-8e81-2c0e43ee5e02",
+        "86a9be25-5a70-4e5e-857d-7888cdc32d92@f9941"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "62262119-952c-4d0b-8a9f-c9048b3de399"
+      ]
+    },
+    "versionCode": 1
+  },
+  "945acc3e-2c9c-4cb5-b1e8-1a92e2d588d7": {
+    "url": "db://assets/res/game/item/Item_Bubble11.prefab",
+    "value": {
+      "depends": [
+        "64d76972-982e-4932-908d-725bd48394c9@f9941",
+        "07fcd790-0e57-428e-8e81-2c0e43ee5e02",
+        "86a9be25-5a70-4e5e-857d-7888cdc32d92@f9941"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "62262119-952c-4d0b-8a9f-c9048b3de399"
+      ]
+    },
+    "versionCode": 1
+  },
+  "79cf0a50-5125-4174-b6a8-a338e08ce998": {
+    "url": "db://assets/res/game/item/Item_Bubble12.prefab",
+    "value": {
+      "depends": [
+        "21bac4e0-e392-4076-80e8-74592fd549be@f9941",
+        "07fcd790-0e57-428e-8e81-2c0e43ee5e02",
+        "86a9be25-5a70-4e5e-857d-7888cdc32d92@f9941"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "62262119-952c-4d0b-8a9f-c9048b3de399"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5d8a9c36-8fbf-4bba-a3a5-0464da20d085": {
+    "url": "db://assets/res/game/level/level2.prefab",
+    "value": {
+      "depends": [
+        "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941",
+        "79cf0a50-5125-4174-b6a8-a338e08ce998",
+        "945acc3e-2c9c-4cb5-b1e8-1a92e2d588d7",
+        "3fb038a2-3972-4e93-aad1-29f54958b146",
+        "12a1df5b-0c41-44d2-857c-ff2063a3aa83",
+        "8ec38a27-685f-4004-a2e6-eee87c3e5401",
+        "ffaa10f7-9ead-4bc3-9ee4-3d1b81baafdc",
+        "2eb77c07-98de-40e1-a601-2adcb633e888",
+        "ce1132de-341a-47ec-81ae-013743b8563e",
+        "fd5dbced-ab10-4c26-ba44-9d3b5cfabc14",
+        "9f2302c1-72e6-44a9-847d-7e697434d15f",
+        "d60292a8-42a5-4061-8ba1-792f519bc1a5",
+        "676638cb-c994-4357-8225-3fd047e75c9d"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "f5f1d92b-f4fe-4cb6-aeb3-65f9c37195a4"
       ]
     },
     "versionCode": 1

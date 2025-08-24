@@ -14,6 +14,7 @@ import { UIID } from "../../common/config/GameUIConfig";
 import { smc } from "../../common/ecs/SingletonModuleComp";
 import { TableRoleJob } from "../../common/table/TableRoleJob";
 import { TableRoleLevelUp } from "../../common/table/TableRoleLevelUp";
+import { BundleName } from "../../../common/GameConfig";
 
 const { ccclass, property } = _decorator;
 
@@ -42,7 +43,7 @@ export class LoadingViewComp extends CCVMParentComp {
 
             // 打开游戏主界面（自定义逻辑）
             // oops.gui.open(UIID.Demo);
-            oops.gui.open(UIID.UI_Game);
+            oops.gui.open(UIID.UI_Hall);
         }, 500);
     }
 
@@ -95,6 +96,8 @@ export class LoadingViewComp extends CCVMParentComp {
         this.data.prompt = oops.language.getLangByID("loading_load_game");
 
         oops.res.loadDir("game", this.onProgressCallback.bind(this), this.onCompleteCallback.bind(this));
+        oops.res.loadDir(BundleName.Home,'');
+        
     }
 
     /** 加载进度事件 */

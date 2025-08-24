@@ -1,7 +1,7 @@
-System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5"], function (_export, _context) {
+System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5", "__unresolved_6"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, ElimLocColor, Enum, Node, Vec3, GameComponent, Item_Sprite, tween, oops, EventName, _dec, _dec2, _dec3, _dec4, _class, _class2, _descriptor, _descriptor2, _descriptor3, _descriptor4, _crd, ccclass, property, inspector, ElimLocType, Item_ElimLoc;
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, ElimLocColor, Enum, Node, Vec3, GameComponent, Item_Sprite, tween, oops, EventName, Logic_Game, _dec, _dec2, _dec3, _dec4, _class, _class2, _descriptor, _descriptor2, _descriptor3, _descriptor4, _crd, ccclass, property, inspector, ElimLocType, Item_ElimLoc;
 
   function _initializerDefineProperty(target, property, descriptor, context) { if (!descriptor) return; Object.defineProperty(target, property, { enumerable: descriptor.enumerable, configurable: descriptor.configurable, writable: descriptor.writable, value: descriptor.initializer ? descriptor.initializer.call(context) : void 0 }); }
 
@@ -29,6 +29,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
     _reporterNs.report("EventName", "../../common/EventName", _context.meta, extras);
   }
 
+  function _reportPossibleCrUseOfLogic_Game(extras) {
+    _reporterNs.report("Logic_Game", "../logic/Logic_game", _context.meta, extras);
+  }
+
   return {
     setters: [function (_unresolved_) {
       _reporterNs = _unresolved_;
@@ -51,6 +55,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       oops = _unresolved_5.oops;
     }, function (_unresolved_6) {
       EventName = _unresolved_6.default;
+    }, function (_unresolved_7) {
+      Logic_Game = _unresolved_7.default;
     }],
     execute: function () {
       _crd = true;
@@ -102,6 +108,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
             error: Error()
           }), ElimLocColor) : ElimLocColor).None;
           this.m_colorList = [];
+          this.m_spList = [];
           this.m_Tween = null;
 
           _initializerDefineProperty(this, "m_index", _descriptor, this);
@@ -140,6 +147,9 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           // this.m_Tween && this.m_Tween.stop();
           this.root.addChild(i_sp.node);
           i_sp.node.setPosition(location);
+          if ((_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game)._isOver) return;
 
           if (this.type == ElimLocType.common) {
             this._playCommonCollision();
@@ -162,6 +172,26 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           } else {
             this.m_colorList.push(color);
             return this.m_colorList.length;
+          }
+        }
+
+        checkCanEngergy(color) {
+          let sublist = this.m_colorList.filter(value => {
+            return value != (_crd && ElimLocColor === void 0 ? (_reportPossibleCrUseOfElimLocColor({
+              error: Error()
+            }), ElimLocColor) : ElimLocColor).None;
+          });
+          let isFull = sublist.length >= this.locationNode.children.length;
+          if (isFull) return false;
+
+          if (this.type == ElimLocType.unlock) {
+            if (this.m_colorList.indexOf(color) != -1) {
+              return true;
+            }
+          } else if (this.type == ElimLocType.common) {
+            if (this.m_colorList.indexOf(color) != -1) {
+              return true;
+            }
           }
         }
 
@@ -222,6 +252,21 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           }
 
           return location;
+        }
+
+        refresh() {
+          this.m_colorList = [];
+
+          for (let i = this.root.children.length - 1; i >= 0; i--) {
+            let child = this.root.children[i]; // 先从父节点移除
+
+            child.removeFromParent(); // 如果有对象池，回收到对象池
+
+            (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+              error: Error()
+            }), oops) : oops).pool.put(child); // 或者直接销毁
+            // child.destroy();
+          }
         }
 
         getLocationForIndex(index) {
@@ -297,7 +342,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
                 let center2 = sp2.getPosition();
                 let center = center1.add(center2).divide3f(2, 2, 1); //divideScalar(2);
 
-                this.m_Tween = tween(sp1).parallel(tween(sp1).delay(1).to(this.colisiontime, {
+                this.m_Tween = tween(this.node).parallel(tween(sp1).delay(1).to(this.colisiontime, {
                   position: center
                 }).start(), tween(sp2).delay(1).to(this.colisiontime, {
                   position: center

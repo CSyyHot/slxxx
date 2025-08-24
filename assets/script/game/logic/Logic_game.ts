@@ -9,6 +9,8 @@ export default class Logic_Game extends SingletonMgr<Logic_Game> {
     private logic_key:string = "Logic_Game"
     private static _layerIndex:number = 0;
     private static _level:number = 0;
+    private static _isMoving:boolean = false;
+    public static _isOver:boolean = false;
     private constructor(){
         super();
     }
@@ -29,6 +31,16 @@ export default class Logic_Game extends SingletonMgr<Logic_Game> {
 
     public static setCurLevel(level:number){
         this._level = level;
+    }
+
+    //判断是否在移动
+    public static getIsMoving():boolean{
+        
+        return this._isMoving;
+    }
+
+    public static setIsMoving(isMoving:boolean){
+        this._isMoving = isMoving;
     }
 
     

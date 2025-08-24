@@ -1749,7 +1749,7 @@
       "uuid": "11349493-059b-466d-8a63-bc29a4d895cd"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script": {
-      "time": 1753194088715.5796,
+      "time": 1755934589815.945,
       "uuid": "c71845dc-9d65-4d6d-8aca-dcb8079e4aae"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game": {
@@ -1765,7 +1765,7 @@
       "uuid": "0fcfc2fc-e17a-4f43-a59b-8b97fc052429"
     },
     "/Users/coco/Documents/creator/slxxx/assets/resources/common": {
-      "time": 1751901513650.0505,
+      "time": 1755933618679.328,
       "uuid": "b9dc5d89-1070-4f62-8a31-5b96306c192b"
     },
     "/Users/coco/Documents/creator/slxxx/assets/resources/config": {
@@ -1793,7 +1793,7 @@
       "uuid": "c2392cff-8a0b-4baa-95de-e3bfe2999f3c"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/common": {
-      "time": 1755177293215.507,
+      "time": 1755935050957.6008,
       "uuid": "b6d82f42-54e8-40a7-b01a-fea16904cfce"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game": {
@@ -1805,11 +1805,11 @@
       "uuid": "64e339e2-d19a-4c9f-a687-cc0498b31c1c"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/item": {
-      "time": 1755177293213.2578,
+      "time": 1755940498824.5276,
       "uuid": "58eb9f28-4498-4aeb-a246-7ad8dfb4c90f"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/level": {
-      "time": 1752578945141.225,
+      "time": 1756007954117.7046,
       "uuid": "12e83b14-90dd-4aeb-906c-8a1d5e1d74b1"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/prefabs": {
@@ -1817,11 +1817,11 @@
       "uuid": "970e0928-cb9e-4a2e-90f2-6f5ea29ed925"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/prefabs": {
-      "time": 1755785782470.5645,
+      "time": 1755933782117.873,
       "uuid": "baa0eb59-697f-45e1-9aba-cbb0c3179d1e"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res": {
-      "time": 1752578945142.451,
+      "time": 1755933815330.0256,
       "uuid": "ccd77cf9-1e99-456a-8a94-a356a79a9b2f"
     },
     "/Users/coco/Documents/creator/slxxx/assets/resources/common/anim": {
@@ -1917,7 +1917,7 @@
       "uuid": "cf73f441-fb62-4f5d-9342-a7ae1807cb71"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board": {
-      "time": 1751901513603.1477,
+      "time": 1755939625559.1091,
       "uuid": "cda5845a-4987-47bb-983d-a19f9db01f95"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview": {
@@ -1925,7 +1925,7 @@
       "uuid": "b763db23-5254-4fc0-9850-4a850a267ad1"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites": {
-      "time": 1751901513617.6926,
+      "time": 1755939610475.7856,
       "uuid": "6221a002-fd78-4dbd-aaad-f291cc9d8672"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall": {
@@ -2009,11 +2009,11 @@
       "uuid": "0eec0b38-aab6-45ee-89cf-95806b0fecbe"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/common/EventName.ts": {
-      "time": 1753194088714.355,
+      "time": 1756008327588.8318,
       "uuid": "23eaed58-a981-498e-8254-30c37241d8a8"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/common/GameConfig.ts": {
-      "time": 1755788314973.43,
+      "time": 1755935091943.4092,
       "uuid": "f991c2c7-8d58-4e21-9b59-cfde47752362"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/common/PoolType.ts": {
@@ -2037,15 +2037,15 @@
       "uuid": "ffbce42c-e99f-48a0-8e73-ea6b756af330"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_ElimLoc.ts": {
-      "time": 1755792042490.8457,
+      "time": 1756050820295.9888,
       "uuid": "043ba4a7-241a-47dd-9ab8-51c46c141c99"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_Sprite.ts": {
-      "time": 1755791530630.6348,
+      "time": 1756047292798.1355,
       "uuid": "5b919527-f728-46b9-b749-393dbf5913a7"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_bubble.ts": {
-      "time": 1755177293216.6375,
+      "time": 1756050273956.1104,
       "uuid": "62262119-952c-4d0b-8a9f-c9048b3de399"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/item/NewComponent.ts": {
@@ -2057,7 +2057,7 @@
       "uuid": "07ec5e0b-4f88-4cce-a301-c86fe73cbb5e"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/logic/Logic_game.ts": {
-      "time": 1755791226993.1758,
+      "time": 1756050346639.1416,
       "uuid": "4b229cad-b183-4a27-bf39-56faa427b099"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/role/Role.ts": {
@@ -2069,11 +2069,11 @@
       "uuid": "a2e7abd7-21aa-4dfc-ab5c-6dd0dfba2a7c"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/ui/LevelBase.ts": {
-      "time": 1755791254629.3206,
+      "time": 1756047269354.2485,
       "uuid": "f5f1d92b-f4fe-4cb6-aeb3-65f9c37195a4"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Game.ts": {
-      "time": 1755790901843.3088,
+      "time": 1756051318308.7244,
       "uuid": "b81eead2-4f0b-44d5-80c9-68c99150e925"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/account/bll/AccountNetData.ts": {
@@ -2093,7 +2093,7 @@
       "uuid": "da7c0e11-124d-41dc-8484-379e09c981b5"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameUIConfig.ts": {
-      "time": 1755616250796.2393,
+      "time": 1755936063765.8376,
       "uuid": "ffa5cdbb-3d85-42be-80bb-63b60eca5ffc"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/SingletonModuleComp.ts": {
@@ -2133,7 +2133,7 @@
       "uuid": "f64de890-2c08-4b87-91c6-a94a9a23da00"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/initialize/view/LoadingViewComp.ts": {
-      "time": 1751901513726.5903,
+      "time": 1756045390936.634,
       "uuid": "92429ca4-4e7c-450a-b706-c96e7c2568e3"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/role/bll/RoleChangeJob.ts": {
@@ -2614,15 +2614,15 @@
       "uuid": "07fcd790-0e57-428e-8e81-2c0e43ee5e02"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/level/level1.prefab": {
-      "time": 1755792046631.466,
+      "time": 1756051187175.5374,
       "uuid": "f3c1a152-5d73-4a05-9a74-6d2c7e6e6a92"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/prefabs/UI_Game.prefab": {
-      "time": 1755786918862.4368,
+      "time": 1756051322146.9382,
       "uuid": "f7cacafc-a860-4b44-97e3-713c6f11b70f"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/prefabs/UI_Hall.prefab": {
-      "time": 1755785782470.776,
+      "time": 1755935821469.2263,
       "uuid": "8d21798c-ac22-478f-8f1d-b28b91248187"
     },
     "/Users/coco/Documents/creator/slxxx/assets/resources/common/anim/button_scale_end.anim": {
@@ -2786,67 +2786,67 @@
       "uuid": "d7f2440f-8432-4240-863a-65b8c57b61a3"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/三角 .png": {
-      "time": 1751901513577.4167,
+      "time": 1755939625555.3647,
       "uuid": "2c3fd8e1-0e86-46dd-9031-13becc03a25a"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/五边形.png": {
-      "time": 1751901513579.4834,
+      "time": 1755939625555.9753,
       "uuid": "ef93b588-7b7d-4092-8da0-0dcbcb79d90c"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/六边形.png": {
-      "time": 1751901513582.1335,
+      "time": 1755939625557.4365,
       "uuid": "6fe50622-a304-487b-bf56-b91b71c1c5ac"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/十字.png": {
-      "time": 1751901513584.2307,
+      "time": 1755939625558.9297,
       "uuid": "e8e4f18c-a2a2-44fd-941b-c1f1b8d1038e"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/叶形.png": {
-      "time": 1751901513585.9795,
+      "time": 1755939625558.6816,
       "uuid": "7c995ac2-5c2f-411f-a83f-886b32907143"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/圆三角.png": {
-      "time": 1751901513588.3,
+      "time": 1755939625558.5093,
       "uuid": "fd70ef7e-d8df-43bb-b203-8cbab497d37e"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/大圆.png": {
-      "time": 1751901513590.5505,
+      "time": 1755939625555.118,
       "uuid": "5f91aba1-d62d-4c7a-86dd-6cb316a5b8c2"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/大方.png": {
-      "time": 1751901513592.7878,
+      "time": 1755939625557.7947,
       "uuid": "df56ce9f-8db8-4cba-b209-e61eb73ad6af"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小六边形 .png": {
-      "time": 1751901513594.098,
+      "time": 1755939625556.2615,
       "uuid": "9f46bf23-3216-4fa8-a8f6-d2c904505771"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小圆.png": {
-      "time": 1751901513595.407,
+      "time": 1755939625556.5935,
       "uuid": "c8124c19-de6e-43d3-b0fa-8ca11e59d768"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小方.png": {
-      "time": 1751901513596.4946,
+      "time": 1755939625554.62,
       "uuid": "e647d986-d04d-41c0-a753-f2efec0da06d"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小矩形.png": {
-      "time": 1751901513597.9636,
+      "time": 1755939625555.4993,
       "uuid": "a0bc00f7-3370-43c2-9857-95be3ec299ad"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/短条.png": {
-      "time": 1751901513598.8535,
+      "time": 1755939625560.2986,
       "uuid": "855329fb-4a4a-4d2d-a0e1-7e8b35af2dec"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/等边三角.png": {
-      "time": 1751901513600.186,
+      "time": 1755939625555.0513,
       "uuid": "64d76972-982e-4932-908d-725bd48394c9"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/长条.png": {
-      "time": 1751901513601.5046,
+      "time": 1755939625558.478,
       "uuid": "97e6190f-3252-4c27-b22d-34421dc145f2"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/骨头.png": {
-      "time": 1751901513603.0154,
+      "time": 1755939625554.523,
       "uuid": "21bac4e0-e392-4076-80e8-74592fd549be"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/downleave.png": {
@@ -2866,11 +2866,11 @@
       "uuid": "ebe0e99b-9be5-4399-891e-e88d1e73c1b7"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/橙色.png": {
-      "time": 1751901513608.8127,
+      "time": 1755939610464.148,
       "uuid": "c6a29d6c-15d3-45c3-970e-5e88f8245ee0"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/粉色.png": {
-      "time": 1751901513610.0112,
+      "time": 1755939610463.6436,
       "uuid": "13d831de-ebc0-4b05-a371-acd1b284077f"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/紫色.png": {
@@ -2878,7 +2878,7 @@
       "uuid": "ccde2d1c-eba7-4710-8568-42b67859b501"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/红色.png": {
-      "time": 1751901513612.3499,
+      "time": 1755939610463.549,
       "uuid": "86a9be25-5a70-4e5e-857d-7888cdc32d92"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/绿色.png": {
@@ -2886,7 +2886,7 @@
       "uuid": "6a673a45-e7ba-4f8e-8ac0-c91148fd4483"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/蓝紫.png": {
-      "time": 1751901513614.3533,
+      "time": 1755939610464.2095,
       "uuid": "e285c77b-9cc9-444e-bc8a-474b4791fb26"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/蓝色.png": {
@@ -2894,11 +2894,11 @@
       "uuid": "ee0fcb67-7665-404e-a8eb-a89839ac05c0"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/褐色.png": {
-      "time": 1751901513616.4521,
+      "time": 1755939610463.8225,
       "uuid": "4f7d130b-ed9b-435d-853a-d89b86fb1dce"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/金色.png": {
-      "time": 1751901513617.5896,
+      "time": 1755939610463.5977,
       "uuid": "087776d6-a9dc-4552-9a17-d92932abd1a4"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面背景.png": {
@@ -3243,10 +3243,10 @@
       "time": 1751901513690.2898
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/三角 .png.meta": {
-      "time": 1751901513578.155
+      "time": 1755939625613.7542
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/五边形.png.meta": {
-      "time": 1751901513580.2703
+      "time": 1755939625685.8652
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/bg/背景.png.meta": {
       "time": 1751901513575.9426
@@ -3255,46 +3255,46 @@
       "time": 1751901513573.1191
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/六边形.png.meta": {
-      "time": 1751901513583.3162
+      "time": 1755939625700.4673
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/十字.png.meta": {
-      "time": 1751901513584.7527
+      "time": 1755939625809.9912
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/叶形.png.meta": {
-      "time": 1751901513586.7476
+      "time": 1755939625803.1235
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/圆三角.png.meta": {
-      "time": 1751901513589.0813
+      "time": 1755939625808.7275
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/大圆.png.meta": {
-      "time": 1751901513591.3792
+      "time": 1755939625625.1282
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/大方.png.meta": {
-      "time": 1751901513593.3213
+      "time": 1755939625808.102
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小六边形 .png.meta": {
-      "time": 1751901513594.5537
+      "time": 1755939625695.1548
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小圆.png.meta": {
-      "time": 1751901513595.775
+      "time": 1755939625697.879
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小矩形.png.meta": {
-      "time": 1751901513598.392
+      "time": 1755939625679.9104
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/小方.png.meta": {
-      "time": 1751901513597.2021
+      "time": 1755939625609.204
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/短条.png.meta": {
-      "time": 1751901513599.348
+      "time": 1755939625837.299
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/等边三角.png.meta": {
-      "time": 1751901513600.6777
+      "time": 1755939625619.2363
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/长条.png.meta": {
-      "time": 1751901513602.3306
+      "time": 1755939625814.5461
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/board/骨头.png.meta": {
-      "time": 1751901513603.5525
+      "time": 1755939625604.7947
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/gameview/downleave.png.meta": {
       "time": 1751901513605.1636
@@ -3309,31 +3309,31 @@
       "time": 1751901513607.8477
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/粉色.png.meta": {
-      "time": 1751901513610.5134
+      "time": 1755939610512.9924
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/橙色.png.meta": {
-      "time": 1751901513609.1633
+      "time": 1755939610751.138
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/紫色.png.meta": {
       "time": 1751901513611.6973
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/红色.png.meta": {
-      "time": 1751901513612.6938
+      "time": 1755939610504.969
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/绿色.png.meta": {
       "time": 1751901513613.5488
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/蓝紫.png.meta": {
-      "time": 1751901513614.8684
+      "time": 1755939610754.2004
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/蓝色.png.meta": {
       "time": 1751901513615.8103
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/褐色.png.meta": {
-      "time": 1751901513617.059
+      "time": 1755939610696.0955
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/金色.png.meta": {
-      "time": 1751901513618.1165
+      "time": 1755939610508.836
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/关闭按钮.png.meta": {
       "time": 1752578945149.3257
@@ -3511,7 +3511,7 @@
       "uuid": "9b448b57-2fa3-4273-90c9-a23db7820ef8"
     },
     "/Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Result.ts": {
-      "time": 1753194088719.9531,
+      "time": 1756048086837.2668,
       "uuid": "a8e6aed0-b494-49c5-9ac1-4378b3239fa8"
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_ShowBall.prefab.meta": {
@@ -3737,6 +3737,363 @@
     },
     "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/顶部云.png.meta": {
       "time": 1755785782482.278
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/resources/common/font.meta": {
+      "time": 1755933618681.0288
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/resources/common/font": {
+      "time": 1755933624674.9404,
+      "uuid": "59a91f2f-e215-4527-b3a4-03ef17603739"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/resources/common/font/GNumber.png.meta": {
+      "time": 1755933624783.124
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/resources/common/font/GNumber.fnt.meta": {
+      "time": 1755933624788.7444
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/resources/common/font/GNumber.png": {
+      "time": 1755933624670.63,
+      "uuid": "ef6fe558-8df9-435e-b5d6-9874dd830d0b"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/resources/common/font/GNumber.fnt": {
+      "time": 1755933624670.7947,
+      "uuid": "07544353-e763-43ce-b1ba-a0d98618189b"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/prefabs/UI_Collect.prefab.meta": {
+      "time": 1755933782122.0544
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/prefabs/UI_Collect.prefab": {
+      "time": 1755939262127.2795,
+      "uuid": "5a9c09aa-047f-430a-9cc7-246100d16eb9"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect.meta": {
+      "time": 1755933815331.4385
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect": {
+      "time": 1755933834661.0955,
+      "uuid": "33df66db-2455-4c40-96ca-8c9d1e042de4"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/多肉小精灵.jpg.meta": {
+      "time": 1755933834702.4841
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/森林小精灵.jpg.meta": {
+      "time": 1755933834739.1265
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/睡梦时的小精灵.jpg.meta": {
+      "time": 1755933834764.9426
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/花朵 小精灵.jpg.meta": {
+      "time": 1755933834823.6484
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/玻璃杯 精灵.jpg.meta": {
+      "time": 1755933834814.999
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/返回按钮.png.meta": {
+      "time": 1755933834815.6462
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/收集精灵.png.meta": {
+      "time": 1755933834811.8755
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/收集屋效果.jpg.meta": {
+      "time": 1755933834913.011
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/0.png.meta": {
+      "time": 1755933834944.3608
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/蘑菇精灵小屋.jpg.meta": {
+      "time": 1755933834948.8513
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/限定场景.png.meta": {
+      "time": 1755933834957.4683
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/旋转木马.jpg.meta": {
+      "time": 1755933834951.61
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/9.png.meta": {
+      "time": 1755933834964.8958
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/6.png.meta": {
+      "time": 1755933834982.6553
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/7.png.meta": {
+      "time": 1755933834986.6277
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/8.png.meta": {
+      "time": 1755933834993.3547
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/3.png.meta": {
+      "time": 1755933834997.1377
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/4.png.meta": {
+      "time": 1755933835001.083
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/5.png.meta": {
+      "time": 1755933835016.2205
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/1.png.meta": {
+      "time": 1755933835075.612
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/车上精灵.jpg.meta": {
+      "time": 1755933835077.319
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/2.png.meta": {
+      "time": 1755933835076.307
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/场景框.png.meta": {
+      "time": 1755933835144.9763
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/收集屋背景.jpg.meta": {
+      "time": 1755933835106.3157
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/多肉小精灵.jpg": {
+      "time": 1755933834627.9978,
+      "uuid": "ae5ed4e6-7dd8-4b84-8dd8-b713bf98209e"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/森林小精灵.jpg": {
+      "time": 1755933834628.0964,
+      "uuid": "bc0ee081-8728-4b83-b898-c59bce3c83eb"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/睡梦时的小精灵.jpg": {
+      "time": 1755933834626.827,
+      "uuid": "4f43871a-bb22-43b0-a385-e4cf2a58e383"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/收集精灵.png": {
+      "time": 1755933834630.5818,
+      "uuid": "1602c697-f7b2-4303-b872-e12f137d2a6b"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/玻璃杯 精灵.jpg": {
+      "time": 1755933834630.0989,
+      "uuid": "6c4a3d78-95dd-4a91-be9e-c9ee6d04c67b"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/返回按钮.png": {
+      "time": 1755933834630.2253,
+      "uuid": "da367188-30ec-43ad-a4c6-2eed0570dc12"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/花朵 小精灵.jpg": {
+      "time": 1755933834629.6477,
+      "uuid": "1a0d7e3e-3c3c-4358-8763-4fc2e4e42701"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/收集屋效果.jpg": {
+      "time": 1755933834630.2576,
+      "uuid": "c5b9dc76-5a1e-4260-b597-55c59267e53f"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/0.png": {
+      "time": 1755933834630.774,
+      "uuid": "0ce09216-be4a-4471-8b4c-118771ea4c2e"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/蘑菇精灵小屋.jpg": {
+      "time": 1755933834630.7656,
+      "uuid": "55babc79-a199-4eab-a2ca-7a2dc2fa1383"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/旋转木马.jpg": {
+      "time": 1755933834628.6592,
+      "uuid": "fd3a1995-6ade-467a-b363-67a29713405a"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/限定场景.png": {
+      "time": 1755933834630.7544,
+      "uuid": "3a674e1f-ae93-4ca4-adee-52af88a885bb"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/9.png": {
+      "time": 1755933834630.9814,
+      "uuid": "1f376a23-a0b4-4766-941b-edbe00e1eb70"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/6.png": {
+      "time": 1755933834631.8506,
+      "uuid": "0e4e16c0-528a-4d44-bf3e-cc8271099145"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/7.png": {
+      "time": 1755933834632.9377,
+      "uuid": "62f6c31e-0883-4459-b22c-da4fd5a4fe0c"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/8.png": {
+      "time": 1755933834631.9639,
+      "uuid": "55704bc0-8e80-4a85-8b94-79343f806e40"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/3.png": {
+      "time": 1755933834635.404,
+      "uuid": "dde72997-549c-4ba7-99ce-36313f41b3cf"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/4.png": {
+      "time": 1755933834634.7708,
+      "uuid": "b9619545-1784-4f0c-8619-22a24bb5b38c"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/5.png": {
+      "time": 1755933834634.7532,
+      "uuid": "e4023627-436e-45b3-bffe-5123c3cab3a0"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/1.png": {
+      "time": 1755933834638.2441,
+      "uuid": "8a63dda7-4f6b-48a5-afea-94d38fe33a36"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/2.png": {
+      "time": 1755933834641.3188,
+      "uuid": "45eaf1da-20a8-4fce-b669-50057ab02ebd"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/车上精灵.jpg": {
+      "time": 1755933834640.572,
+      "uuid": "530ffc23-ce0b-4af8-b529-83d5c236bb8c"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/收集屋背景.jpg": {
+      "time": 1755933834643.2092,
+      "uuid": "695eeac8-27ed-4e22-85b1-30c5e0919d96"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/home/res/collect/场景框.png": {
+      "time": 1755933834642.5107,
+      "uuid": "c737a4ed-5e7b-4858-9a08-d0b3dabb48f9"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/script/hall.meta": {
+      "time": 1755934589817.6646
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/script/hall": {
+      "time": 1755935317182.9688,
+      "uuid": "01564976-f2a3-45b2-bf38-a9a88c280ebc"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/script/hall/Collect.meta": {
+      "time": 1755934611632.6467
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/script/hall/Collect": {
+      "time": 1755934622079.1082,
+      "uuid": "5da3da93-d9bf-403b-926d-cf1a4671b304"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/script/hall/Collect/UI_Collect.ts.meta": {
+      "time": 1755934600907.51
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/script/hall/Collect/UI_Collect.ts": {
+      "time": 1755939294634.6516,
+      "uuid": "ee9e2057-3760-4e1c-b9b3-5b5e1f8467dd"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/script/common/Globel.ts.meta": {
+      "time": 1755935050959.202
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/script/common/Globel.ts": {
+      "time": 1755935050956.5093,
+      "uuid": "20bc53fc-55d5-47ad-adae-f05da122355f"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/script/hall/UI.meta": {
+      "time": 1755935317184.6606
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/script/hall/UI": {
+      "time": 1755935327010.69,
+      "uuid": "4f6b8a1e-f27f-4a7a-ad07-0958260a4920"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/script/hall/UI/UI_Hall.ts.meta": {
+      "time": 1755935327012.3577
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/script/hall/UI/UI_Hall.ts": {
+      "time": 1756047876450.718,
+      "uuid": "e8973462-58f9-464d-91cc-33a4df20db8c"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble3.prefab.meta": {
+      "time": 1755939510459.6484
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble3.prefab": {
+      "time": 1755939537653.7268,
+      "uuid": "9f2302c1-72e6-44a9-847d-7e697434d15f"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble4.prefab.meta": {
+      "time": 1755939541527.798
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble4.prefab": {
+      "time": 1755939781272.5508,
+      "uuid": "fd5dbced-ab10-4c26-ba44-9d3b5cfabc14"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/草绿色.png.meta": {
+      "time": 1755939610509.6362
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/水蓝色.png.meta": {
+      "time": 1755939610555.8757
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/深绿.png.meta": {
+      "time": 1755939610598.672
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/浅紫色.png.meta": {
+      "time": 1755939610553.4495
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/深蓝.png.meta": {
+      "time": 1755939610609.4128
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/草绿色.png": {
+      "time": 1755939610462.8894,
+      "uuid": "3c7f4e80-5291-4305-98ed-4e844853e233"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/浅紫色.png": {
+      "time": 1755939610463.111,
+      "uuid": "9cc33b93-d234-4303-9039-209a2c531f9b"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/水蓝色.png": {
+      "time": 1755939610462.8923,
+      "uuid": "e0d1c92c-e23a-4f8d-839f-28e5fcda7ee1"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/深绿.png": {
+      "time": 1755939610463.0554,
+      "uuid": "b0357dc1-604c-4af1-ab3d-d60253c28ff9"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/img/sprites/深蓝.png": {
+      "time": 1755939610463.3604,
+      "uuid": "0cdf84d9-9bc5-4c5a-8720-24876011e177"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble5.prefab.meta": {
+      "time": 1755939747097.2993
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble5.prefab": {
+      "time": 1755939875497.3796,
+      "uuid": "ce1132de-341a-47ec-81ae-013743b8563e"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble6.prefab.meta": {
+      "time": 1755939882457.64
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble6.prefab": {
+      "time": 1755940290258.5747,
+      "uuid": "2eb77c07-98de-40e1-a601-2adcb633e888"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble7.prefab.meta": {
+      "time": 1755940293908.7805
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble7.prefab": {
+      "time": 1755940326879.5286,
+      "uuid": "ffaa10f7-9ead-4bc3-9ee4-3d1b81baafdc"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble8.prefab.meta": {
+      "time": 1755940329785.1401
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble8.prefab": {
+      "time": 1755940339148.1526,
+      "uuid": "8ec38a27-685f-4004-a2e6-eee87c3e5401"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble9.prefab.meta": {
+      "time": 1755940391374.629
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble9.prefab": {
+      "time": 1755940445087.8967,
+      "uuid": "12a1df5b-0c41-44d2-857c-ff2063a3aa83"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble10.prefab.meta": {
+      "time": 1755940454240.0752
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble10.prefab": {
+      "time": 1755940471885.659,
+      "uuid": "3fb038a2-3972-4e93-aad1-29f54958b146"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble11.prefab.meta": {
+      "time": 1755940476976.7417
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble11.prefab": {
+      "time": 1755940493714.66,
+      "uuid": "945acc3e-2c9c-4cb5-b1e8-1a92e2d588d7"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble12.prefab.meta": {
+      "time": 1755940498829.5242
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/item/Item_Bubble12.prefab": {
+      "time": 1755940523782.931,
+      "uuid": "79cf0a50-5125-4174-b6a8-a338e08ce998"
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/level/level2.prefab.meta": {
+      "time": 1756007954125.9114
+    },
+    "/Users/coco/Documents/creator/slxxx/assets/res/game/level/level2.prefab": {
+      "time": 1756051183204.9392,
+      "uuid": "5d8a9c36-8fbf-4bba-a3a5-0464da20d085"
     }
   },
   "missing": {
@@ -4904,6 +5261,11 @@
       "path": "/Users/coco/Documents/creator/slxxx/assets/res/home/res/hall/主界面.jpg",
       "time": 1752578945146.1448,
       "removeTime": 1755785868543
+    },
+    "ee9e2057-3760-4e1c-b9b3-5b5e1f8467dd": {
+      "path": "/Users/coco/Documents/creator/slxxx/assets/script/hall/Collect/NewComponent.ts",
+      "time": 1755934600904.965,
+      "removeTime": 1755934622079
     }
   }
 }

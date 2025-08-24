@@ -1,7 +1,7 @@
-System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _context) {
+System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, LayerType, _crd, UIID, UIConfigData;
+  var _reporterNs, _cclegacy, LayerType, BundleName, _crd, UIID, UIConfigData;
 
   function _reportPossibleCrUseOfLayerType(extras) {
     _reporterNs.report("LayerType", "db://oops-framework/core/gui/layer/LayerEnum", _context.meta, extras);
@@ -11,6 +11,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
     _reporterNs.report("UIConfig", "db://oops-framework/core/gui/layer/UIConfig", _context.meta, extras);
   }
 
+  function _reportPossibleCrUseOfBundleName(extras) {
+    _reporterNs.report("BundleName", "../../../common/GameConfig", _context.meta, extras);
+  }
+
   return {
     setters: [function (_unresolved_) {
       _reporterNs = _unresolved_;
@@ -18,6 +22,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
       _cclegacy = _cc.cclegacy;
     }, function (_unresolved_2) {
       LayerType = _unresolved_2.LayerType;
+    }, function (_unresolved_3) {
+      BundleName = _unresolved_3.BundleName;
     }],
     execute: function () {
       _crd = true;
@@ -37,9 +43,11 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
         UIID[UIID["Confirm"] = 3] = "Confirm";
         UIID[UIID["Demo"] = 4] = "Demo";
         UIID[UIID["Demo_Role_Info"] = 5] = "Demo_Role_Info";
-        UIID[UIID["UI_Game"] = 6] = "UI_Game";
-        UIID[UIID["UI_Result"] = 7] = "UI_Result";
-        UIID[UIID["UI_Setting"] = 8] = "UI_Setting";
+        UIID[UIID["UI_Hall"] = 6] = "UI_Hall";
+        UIID[UIID["UI_Game"] = 7] = "UI_Game";
+        UIID[UIID["UI_Result"] = 8] = "UI_Result";
+        UIID[UIID["UI_Setting"] = 9] = "UI_Setting";
+        UIID[UIID["UI_Collect"] = 10] = "UI_Collect";
         return UIID;
       }({}));
       /** 打开界面方式的配置数据 */
@@ -87,6 +95,16 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
           mask: true,
           bundle: 'game'
         },
+        [UIID.UI_Hall]: {
+          layer: (_crd && LayerType === void 0 ? (_reportPossibleCrUseOfLayerType({
+            error: Error()
+          }), LayerType) : LayerType).UI,
+          prefab: "prefabs/UI_Hall",
+          mask: true,
+          bundle: (_crd && BundleName === void 0 ? (_reportPossibleCrUseOfBundleName({
+            error: Error()
+          }), BundleName) : BundleName).Home
+        },
         [UIID.UI_Result]: {
           layer: (_crd && LayerType === void 0 ? (_reportPossibleCrUseOfLayerType({
             error: Error()
@@ -102,6 +120,14 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
           prefab: "common/prefab/UI_Setting",
           mask: true,
           bundle: "resources"
+        },
+        [UIID.UI_Collect]: {
+          layer: (_crd && LayerType === void 0 ? (_reportPossibleCrUseOfLayerType({
+            error: Error()
+          }), LayerType) : LayerType).PopUp,
+          prefab: "prefabs/UI_Collect",
+          mask: true,
+          bundle: 'home'
         }
       });
 

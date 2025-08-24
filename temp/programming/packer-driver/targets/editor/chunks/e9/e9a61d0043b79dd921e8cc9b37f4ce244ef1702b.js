@@ -22,7 +22,7 @@ System.register(["cc"], function (_export, _context) {
         property
       } = _decorator);
 
-      _export("default", EventName = ccclass(_class = (_class2 = class EventName {}, _class2.GAME_BUBBLE_BOOM = "GAME_BUBBLE_BOOM", _class2.GAME_LAYER_UP = "GAME_LAYER_UP", _class2.GAME_BUBBLE_REMOVE = "GAME_BUBBLE_REMOVE", _class2)) || _class);
+      _export("default", EventName = ccclass(_class = (_class2 = class EventName {}, _class2.GAME_BUBBLE_BOOM = "GAME_BUBBLE_BOOM", _class2.GAME_LAYER_UP = "GAME_LAYER_UP", _class2.GAME_BUBBLE_REMOVE = "GAME_BUBBLE_REMOVE", _class2.GAME_RESTART = "GAME_RESTART", _class2.GAME_NEXT_LEVEL = "GAME_NEXT_LEVEL", _class2)) || _class);
 
       _cclegacy._RF.pop();
 

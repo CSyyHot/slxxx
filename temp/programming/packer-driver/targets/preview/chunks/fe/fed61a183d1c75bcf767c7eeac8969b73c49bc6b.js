@@ -56,6 +56,15 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
 
         static setCurLevel(level) {
           this._level = level;
+        } //判断是否在移动
+
+
+        static getIsMoving() {
+          return this._isMoving;
+        }
+
+        static setIsMoving(isMoving) {
+          this._isMoving = isMoving;
         }
 
         static shuffleColors(colors) {
@@ -67,7 +76,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1"], function (_export, _
           return colors;
         }
 
-      }, _class2._layerIndex = 0, _class2._level = 0, _class2)) || _class);
+      }, _class2._layerIndex = 0, _class2._level = 0, _class2._isMoving = false, _class2._isOver = false, _class2)) || _class);
 
       _cclegacy._RF.pop();
 

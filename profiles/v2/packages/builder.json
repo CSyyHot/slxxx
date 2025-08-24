@@ -6,9 +6,82 @@
   "common": {
     "polyfills": {
       "asyncFunctions": true
-    }
+    },
+    "buildPath": "project://build",
+    "outputName": "web-mobile",
+    "mainBundleCompressionType": "merge_dep",
+    "platform": "web-mobile",
+    "debug": false,
+    "name": "slxxx"
   },
   "BuildTaskManager": {
-    "taskMap": {}
+    "taskMap": {
+      "1756051423674": {
+        "type": "build",
+        "id": "1756051423674",
+        "progress": 1,
+        "state": "success",
+        "stage": "build",
+        "message": "2025-8-25 00:05:09 build success in 1 min 25 s!",
+        "detailMessage": "builder:build-project-total (85489ms)\r",
+        "options": {
+          "name": "slxxx",
+          "server": "",
+          "platform": "web-mobile",
+          "buildPath": "project://build",
+          "debug": false,
+          "buildMode": "normal",
+          "mangleProperties": false,
+          "md5Cache": false,
+          "skipCompressTexture": false,
+          "sourceMaps": false,
+          "overwriteProjectSettings": {
+            "includeModules": {
+              "gfx-webgl2": "on",
+              "physics": "inherit-project-setting",
+              "physics-2d": "inherit-project-setting"
+            },
+            "macroConfig": {
+              "cleanupImageCache": "inherit-project-setting"
+            }
+          },
+          "nativeCodeBundleMode": "both",
+          "polyfills": {
+            "asyncFunctions": true
+          },
+          "experimentalEraseModules": false,
+          "startSceneAssetBundle": false,
+          "bundleConfigs": [],
+          "inlineEnum": true,
+          "useBuiltinServer": false,
+          "md5CacheOptions": {
+            "excludes": [],
+            "includes": [],
+            "replaceOnly": [],
+            "handleTemplateMd5Link": true
+          },
+          "mainBundleIsRemote": false,
+          "mainBundleCompressionType": "merge_dep",
+          "useSplashScreen": true,
+          "bundleCommonChunk": false,
+          "packAutoAtlas": true,
+          "startScene": "ba0b085f-f8d5-40b0-9964-2fd25728d707",
+          "outputName": "web-mobile",
+          "taskName": "web-mobile",
+          "scenes": [
+            {
+              "url": "db://assets/main.scene",
+              "uuid": "ba0b085f-f8d5-40b0-9964-2fd25728d707"
+            }
+          ],
+          "wasmCompressionMode": false,
+          "packages": {},
+          "__version__": "1.3.9",
+          "logDest": "project://temp/builder/log/web-mobile8-25-2025 00-03.log"
+        },
+        "time": "8-25-2025 00:03:43",
+        "dirty": false
+      }
+    }
   }
 }

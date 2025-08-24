@@ -1,4 +1,4 @@
-import { _decorator, Component, Prefab, UITransform } from "cc";
+import { _decorator, Component, Prefab, random, RigidBody, RigidBody2D, Tween, UITransform } from "cc";
 import EventName from "../../common/EventName";
 import Item_ElimLoc from "../item/Item_ElimLoc";
 import Item_Sprite from "../item/Item_Sprite";
@@ -27,18 +27,26 @@ const { ccclass, property, inspector } = _decorator;
 @ccclass
 export default class UI_Game extends GameComponent {
     @property(Node)
-    levelNode: Node = new Node();
+    levelNode: Node = null;
     @property(Node)
-    elimNode: Node = new Node();
+    elimNode: Node = null;
     @property(Item_ElimLoc)
-    commonNode: Item_ElimLoc = new Item_ElimLoc();
+    commonNode: Item_ElimLoc = null;
     @property(Prefab)
-    prefabElim: Prefab = new Prefab();
+    prefabElim: Prefab = null;
     @property(Prefab)
-    prefabSprite: Prefab = new Prefab();
+    prefabSprite: Prefab = null;
     //创建小球根节点
     @property(Node)
     dropRoot: Node = null!;
+
+    // private ismoving = false;
+
+
+    onAdded(param: any): boolean {
+        this.init()
+        return true;
+    }
 
     protected onLoad(): void {
         this.addEvent();
@@ -53,25 +61,43 @@ export default class UI_Game extends GameComponent {
     private addEvent() {
         oops.message.on(EventName.GAME_BUBBLE_BOOM, this.onHandler, this);
         oops.message.on(EventName.GAME_BUBBLE_REMOVE, this.onHandler, this);
+        oops.message.on(EventName.GAME_RESTART, this.onHandler, this);
+        oops.message.on(EventName.GAME_NEXT_LEVEL, this.onHandler, this);
     }
 
     protected start(): void {
+
+    }
+
+    private init() {
+        Logic_Game.setIsMoving(false);
+        Logic_Game._isOver = false;
         oops.pool.preload(30, PoolType.Item_ElimLoc, 'game');
         oops.pool.preload(30, PoolType.Item_Sprite, 'game');
         oops.pool.preload(30, PoolType.Item_ShowBall, 'game');
+
+        this.initGameState()
+        //初始化数据
+        Logic_Game.setCurLayerIndex(0);
         this.createPrefabNodeAsync(`level/level${1}`, 'game').then((node) => {
             this.levelNode.addChild(node);
             let src = node.getComponent(LevelBase);
             src.init();
+
         });
-        //初始化数据
-        Logic_Game.setCurLayerIndex(0);
+
         this.setButton()
     }
 
 
     protected onDestroy(): void {
         oops.message.off(EventName.GAME_BUBBLE_BOOM, this.onHandler, this);
+        oops.message.off(EventName.GAME_BUBBLE_REMOVE, this.onHandler, this);
+        oops.message.off(EventName.GAME_RESTART, this.onHandler, this);
+        oops.message.off(EventName.GAME_NEXT_LEVEL, this.onHandler, this);
+        // Tween.stopAll();
+        // this.initGameState();
+        // this.levelNode.removeAllChildren();
     }
 
     protected onHandler(event: string, arg: any) {
@@ -82,12 +108,19 @@ export default class UI_Game extends GameComponent {
             case EventName.GAME_BUBBLE_REMOVE:
                 this.onGetBubbleRemove(arg);
                 break;
+            case EventName.GAME_RESTART:
+                this.onRestart();
+                break;
+            case EventName.GAME_NEXT_LEVEL:
+                this.onNextLevel();
+                break;
             default:
                 break;
         }
     }
 
     private onGetBubbleBoom(bubble: Item_bubble) {
+        if (Logic_Game.getIsMoving()) return;
         let roots = this.elimNode.getComponentsInChildren(Item_ElimLoc);
         let bubbleRoot = bubble.getBubbleRoot();
         let sprites = bubbleRoot.getComponentsInChildren(Item_Sprite);
@@ -98,10 +131,14 @@ export default class UI_Game extends GameComponent {
         }
         for (let i = 0; i < sprites.length; i++) {
             let sp = sprites[i];
+            let cr = roots.find(elim => elim.checkCanEngergy(sp));
             let el = roots.find(elim => elim.checkCanMove(sp));
             let cmCanMove = commmonSrc?.checkCanMove(sp);
             let callback: Function = i == sprites.length - 1 ? call : () => { };
-            if (el) {
+            if (cr) {
+                this.move(cr, sp, callback);
+            }
+            else if (el) {
                 this.move(el, sp, callback);
             }
             else if (cmCanMove) {
@@ -116,6 +153,8 @@ export default class UI_Game extends GameComponent {
     }
 
     private GameOver(isWin: boolean) {
+        Tween.stopAll();
+        Logic_Game._isOver = true;
         oops.gui.open(UIID.UI_Result, { isWin: isWin });
     }
 
@@ -130,8 +169,10 @@ export default class UI_Game extends GameComponent {
     }
 
     private move(tree: Item_ElimLoc, sp: Item_Sprite, callback: Function) {
-        // let items = instantiate(this.prefabSprite);
+        // let items = instantiate(this.prefabSprite)
 
+        // this.ismoving = true;
+        Logic_Game.setIsMoving(true);
         let index = tree.pushCorlor(sp.color);
         let node = sp.node;
         let spPos = node.getComponent(UITransform).convertToWorldSpaceAR(v3(0, 0));
@@ -157,6 +198,8 @@ export default class UI_Game extends GameComponent {
                 cmp.init(color);
                 callback && callback();
             }
+            // this.ismoving = false;
+            Logic_Game.setIsMoving(false);
         }
         let bezier = [v2(startPos.x, startPos.y), controlPoint, v2(aimPos.x, aimPos.y)];
         UtilMgr.playBezierTween(node, bezier, 1, callBackSp);
@@ -195,7 +238,11 @@ export default class UI_Game extends GameComponent {
 
     //泡泡移除
     private onGetBubbleRemove(color: ElimLocColor) {
+        if (Logic_Game._isOver) return;
         let ball = oops.pool.show(PoolType.Item_ShowBall, this.dropRoot, { bundleName: 'game' });
+        let rgbody = ball.getComponent(RigidBody2D);
+        rgbody.linearVelocity = v2(random() * 0.5 > 0.5 ? 1 : -1, 0);
+
         let src = ball.getComponent(Item_ShowBall);
         src?.init(color);
     }
@@ -250,6 +297,83 @@ export default class UI_Game extends GameComponent {
         oops.gui.open(UIID.UI_Setting);
     }
 
+    private onRestart() {
+        this.levelNode.removeAllChildren();
+        this.createPrefabNodeAsync(`level/level${1}`, 'game').then((node) => {
+            this.levelNode.addChild(node);
+            let src = node.getComponent(LevelBase);
+            src.init();
+        });
+        //初始化数据
+        Logic_Game.setCurLayerIndex(0);
+        let roots = this.elimNode.getComponentsInChildren(Item_ElimLoc);
+        let commmonSrc = this.commonNode.getComponent(Item_ElimLoc);
+        roots.forEach(item => {
+            item.refresh();
+        })
+        commmonSrc.refresh();
+        let length = this.dropRoot.children.length;
+        for (let i = length - 1; i >= 0; i--) {
+            let item = this.dropRoot.children[i];
+            item.removeFromParent();
+            oops.pool.put(item);
+        }
+        Logic_Game.setIsMoving(false);
+        Logic_Game._isOver = false;
+    }
+
+    private onNextLevel() {
+        this.levelNode.removeAllChildren();
+        this.createPrefabNodeAsync(`level/level${2}`, 'game').then((node) => {
+            this.levelNode.addChild(node);
+            let src = node.getComponent(LevelBase);
+            src.init();
+        });
+        //初始化数据
+        Logic_Game.setCurLayerIndex(0);
+        let roots = this.elimNode.getComponentsInChildren(Item_ElimLoc);
+        let commmonSrc = this.commonNode.getComponent(Item_ElimLoc);
+        roots.forEach(item => {
+            item.refresh();
+        })
+        commmonSrc.refresh();
+        let length = this.dropRoot.children.length;
+        for (let i = length - 1; i >= 0; i--) {
+            let item = this.dropRoot.children[i];
+            item.removeFromParent();
+            oops.pool.put(item);
+        }
+        // this.ismoving = false;
+        Logic_Game.setIsMoving(false);
+        Logic_Game._isOver = false;
+    }
+
+    private btnClear() {
+        let roots = this.elimNode.getComponentsInChildren(Item_ElimLoc);
+        let commmonSrc = this.commonNode.getComponent(Item_ElimLoc);
+        roots.forEach(item => {
+            item.refresh();
+        })
+        commmonSrc.refresh();
+        let length = this.dropRoot.children.length;
+
+    }
+
+    private initGameState() {
+        let roots = this.elimNode.getComponentsInChildren(Item_ElimLoc);
+        let commmonSrc = this.commonNode.getComponent(Item_ElimLoc);
+        roots.forEach(item => {
+            item.refresh();
+        })
+        commmonSrc.refresh();
+        let length = this.dropRoot.children.length;
+        for (let i = length - 1; i >= 0; i--) {
+            let item = this.dropRoot.children[i];
+            item.removeFromParent();
+            oops.pool.put(item);
+        }
+        this.levelNode.removeAllChildren();
+    }
 
 
 }

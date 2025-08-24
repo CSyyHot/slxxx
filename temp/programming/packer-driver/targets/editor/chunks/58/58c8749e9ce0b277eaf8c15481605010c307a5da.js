@@ -1,7 +1,7 @@
 System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5", "__unresolved_6", "__unresolved_7", "__unresolved_8", "__unresolved_9", "__unresolved_10", "__unresolved_11", "__unresolved_12"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Prefab, UITransform, EventName, Item_ElimLoc, Item_Sprite, Item_bubble, v2, v3, Node, oops, PoolType, GameComponent, Logic_Game, LevelBase, PhysicsSystem2D, EPhysics2DDrawFlags, Item_ShowBall, UIID, UtilMgr, _dec, _dec2, _dec3, _dec4, _dec5, _dec6, _class, _class2, _descriptor, _descriptor2, _descriptor3, _descriptor4, _descriptor5, _descriptor6, _crd, ccclass, property, inspector, UI_Game;
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Prefab, random, RigidBody2D, Tween, UITransform, EventName, Item_ElimLoc, Item_Sprite, Item_bubble, v2, v3, Node, oops, PoolType, GameComponent, Logic_Game, LevelBase, PhysicsSystem2D, EPhysics2DDrawFlags, Item_ShowBall, UIID, UtilMgr, _dec, _dec2, _dec3, _dec4, _dec5, _dec6, _class, _class2, _descriptor, _descriptor2, _descriptor3, _descriptor4, _descriptor5, _descriptor6, _crd, ccclass, property, inspector, UI_Game;
 
   function _initializerDefineProperty(target, property, descriptor, context) { if (!descriptor) return; Object.defineProperty(target, property, { enumerable: descriptor.enumerable, configurable: descriptor.configurable, writable: descriptor.writable, value: descriptor.initializer ? descriptor.initializer.call(context) : void 0 }); }
 
@@ -70,6 +70,9 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       __checkObsoleteInNamespace__ = _cc.__checkObsoleteInNamespace__;
       _decorator = _cc._decorator;
       Prefab = _cc.Prefab;
+      random = _cc.random;
+      RigidBody2D = _cc.RigidBody2D;
+      Tween = _cc.Tween;
       UITransform = _cc.UITransform;
       v2 = _cc.v2;
       v3 = _cc.v3;
@@ -106,7 +109,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
       _cclegacy._RF.push({}, "b81eerSTwtE1YDJaMmRUOkl", "UI_Game", undefined);
 
-      __checkObsolete__(['_decorator', 'Component', 'Prefab', 'UITransform']);
+      __checkObsolete__(['_decorator', 'Component', 'Prefab', 'random', 'RigidBody', 'RigidBody2D', 'Tween', 'UITransform']);
 
       __checkObsolete__(['v2', 'tween']);
 
@@ -152,6 +155,12 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           _initializerDefineProperty(this, "dropRoot", _descriptor6, this);
         }
 
+        // private ismoving = false;
+        onAdded(param) {
+          this.init();
+          return true;
+        }
+
         onLoad() {
           this.addEvent();
           PhysicsSystem2D.instance.enable = true;
@@ -169,9 +178,27 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           }), oops) : oops).message.on((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
             error: Error()
           }), EventName) : EventName).GAME_BUBBLE_REMOVE, this.onHandler, this);
+          (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+            error: Error()
+          }), oops) : oops).message.on((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
+            error: Error()
+          }), EventName) : EventName).GAME_RESTART, this.onHandler, this);
+          (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+            error: Error()
+          }), oops) : oops).message.on((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
+            error: Error()
+          }), EventName) : EventName).GAME_NEXT_LEVEL, this.onHandler, this);
         }
 
-        start() {
+        start() {}
+
+        init() {
+          (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game).setIsMoving(false);
+          (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game)._isOver = false;
           (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
             error: Error()
           }), oops) : oops).pool.preload(30, (_crd && PoolType === void 0 ? (_reportPossibleCrUseOfPoolType({
@@ -187,17 +214,18 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           }), oops) : oops).pool.preload(30, (_crd && PoolType === void 0 ? (_reportPossibleCrUseOfPoolType({
             error: Error()
           }), PoolType) : PoolType).Item_ShowBall, 'game');
+          this.initGameState(); //初始化数据
+
+          (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game).setCurLayerIndex(0);
           this.createPrefabNodeAsync(`level/level${1}`, 'game').then(node => {
             this.levelNode.addChild(node);
             let src = node.getComponent(_crd && LevelBase === void 0 ? (_reportPossibleCrUseOfLevelBase({
               error: Error()
             }), LevelBase) : LevelBase);
             src.init();
-          }); //初始化数据
-
-          (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
-            error: Error()
-          }), Logic_Game) : Logic_Game).setCurLayerIndex(0);
+          });
           this.setButton();
         }
 
@@ -207,6 +235,23 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           }), oops) : oops).message.off((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
             error: Error()
           }), EventName) : EventName).GAME_BUBBLE_BOOM, this.onHandler, this);
+          (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+            error: Error()
+          }), oops) : oops).message.off((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
+            error: Error()
+          }), EventName) : EventName).GAME_BUBBLE_REMOVE, this.onHandler, this);
+          (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+            error: Error()
+          }), oops) : oops).message.off((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
+            error: Error()
+          }), EventName) : EventName).GAME_RESTART, this.onHandler, this);
+          (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+            error: Error()
+          }), oops) : oops).message.off((_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
+            error: Error()
+          }), EventName) : EventName).GAME_NEXT_LEVEL, this.onHandler, this); // Tween.stopAll();
+          // this.initGameState();
+          // this.levelNode.removeAllChildren();
         }
 
         onHandler(event, arg) {
@@ -223,12 +268,27 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
               this.onGetBubbleRemove(arg);
               break;
 
+            case (_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
+              error: Error()
+            }), EventName) : EventName).GAME_RESTART:
+              this.onRestart();
+              break;
+
+            case (_crd && EventName === void 0 ? (_reportPossibleCrUseOfEventName({
+              error: Error()
+            }), EventName) : EventName).GAME_NEXT_LEVEL:
+              this.onNextLevel();
+              break;
+
             default:
               break;
           }
         }
 
         onGetBubbleBoom(bubble) {
+          if ((_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game).getIsMoving()) return;
           let roots = this.elimNode.getComponentsInChildren(_crd && Item_ElimLoc === void 0 ? (_reportPossibleCrUseOfItem_ElimLoc({
             error: Error()
           }), Item_ElimLoc) : Item_ElimLoc);
@@ -247,11 +307,14 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
           for (let i = 0; i < sprites.length; i++) {
             let sp = sprites[i];
+            let cr = roots.find(elim => elim.checkCanEngergy(sp));
             let el = roots.find(elim => elim.checkCanMove(sp));
             let cmCanMove = commmonSrc == null ? void 0 : commmonSrc.checkCanMove(sp);
             let callback = i == sprites.length - 1 ? call : () => {};
 
-            if (el) {
+            if (cr) {
+              this.move(cr, sp, callback);
+            } else if (el) {
               this.move(el, sp, callback);
             } else if (cmCanMove) {
               this.move(this.commonNode, sp, callback);
@@ -264,6 +327,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
         }
 
         GameOver(isWin) {
+          Tween.stopAll();
+          (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game)._isOver = true;
           (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
             error: Error()
           }), oops) : oops).gui.open((_crd && UIID === void 0 ? (_reportPossibleCrUseOfUIID({
@@ -280,7 +347,11 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
         move(tree, sp, callback) {
           var _node$parent, _sp$node$parent;
 
-          // let items = instantiate(this.prefabSprite);
+          // let items = instantiate(this.prefabSprite)
+          // this.ismoving = true;
+          (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game).setIsMoving(true);
           let index = tree.pushCorlor(sp.color);
           let node = sp.node;
           let spPos = node.getComponent(UITransform).convertToWorldSpaceAR(v3(0, 0));
@@ -312,7 +383,12 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
               console.log(`color: ${color} aimPoslc ${aimPoslc}`);
               cmp.init(color);
               callback && callback();
-            }
+            } // this.ismoving = false;
+
+
+            (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+              error: Error()
+            }), Logic_Game) : Logic_Game).setIsMoving(false);
           };
 
           let bezier = [v2(startPos.x, startPos.y), controlPoint, v2(aimPos.x, aimPos.y)];
@@ -365,6 +441,9 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
 
 
         onGetBubbleRemove(color) {
+          if ((_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game)._isOver) return;
           let ball = (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
             error: Error()
           }), oops) : oops).pool.show((_crd && PoolType === void 0 ? (_reportPossibleCrUseOfPoolType({
@@ -372,6 +451,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           }), PoolType) : PoolType).Item_ShowBall, this.dropRoot, {
             bundleName: 'game'
           });
+          let rgbody = ball.getComponent(RigidBody2D);
+          rgbody.linearVelocity = v2(random() * 0.5 > 0.5 ? 1 : -1, 0);
           let src = ball.getComponent(_crd && Item_ShowBall === void 0 ? (_reportPossibleCrUseOfItem_ShowBall({
             error: Error()
           }), Item_ShowBall) : Item_ShowBall);
@@ -420,42 +501,161 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           }), UIID) : UIID).UI_Setting);
         }
 
+        onRestart() {
+          this.levelNode.removeAllChildren();
+          this.createPrefabNodeAsync(`level/level${1}`, 'game').then(node => {
+            this.levelNode.addChild(node);
+            let src = node.getComponent(_crd && LevelBase === void 0 ? (_reportPossibleCrUseOfLevelBase({
+              error: Error()
+            }), LevelBase) : LevelBase);
+            src.init();
+          }); //初始化数据
+
+          (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game).setCurLayerIndex(0);
+          let roots = this.elimNode.getComponentsInChildren(_crd && Item_ElimLoc === void 0 ? (_reportPossibleCrUseOfItem_ElimLoc({
+            error: Error()
+          }), Item_ElimLoc) : Item_ElimLoc);
+          let commmonSrc = this.commonNode.getComponent(_crd && Item_ElimLoc === void 0 ? (_reportPossibleCrUseOfItem_ElimLoc({
+            error: Error()
+          }), Item_ElimLoc) : Item_ElimLoc);
+          roots.forEach(item => {
+            item.refresh();
+          });
+          commmonSrc.refresh();
+          let length = this.dropRoot.children.length;
+
+          for (let i = length - 1; i >= 0; i--) {
+            let item = this.dropRoot.children[i];
+            item.removeFromParent();
+            (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+              error: Error()
+            }), oops) : oops).pool.put(item);
+          }
+
+          (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game).setIsMoving(false);
+          (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game)._isOver = false;
+        }
+
+        onNextLevel() {
+          this.levelNode.removeAllChildren();
+          this.createPrefabNodeAsync(`level/level${2}`, 'game').then(node => {
+            this.levelNode.addChild(node);
+            let src = node.getComponent(_crd && LevelBase === void 0 ? (_reportPossibleCrUseOfLevelBase({
+              error: Error()
+            }), LevelBase) : LevelBase);
+            src.init();
+          }); //初始化数据
+
+          (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game).setCurLayerIndex(0);
+          let roots = this.elimNode.getComponentsInChildren(_crd && Item_ElimLoc === void 0 ? (_reportPossibleCrUseOfItem_ElimLoc({
+            error: Error()
+          }), Item_ElimLoc) : Item_ElimLoc);
+          let commmonSrc = this.commonNode.getComponent(_crd && Item_ElimLoc === void 0 ? (_reportPossibleCrUseOfItem_ElimLoc({
+            error: Error()
+          }), Item_ElimLoc) : Item_ElimLoc);
+          roots.forEach(item => {
+            item.refresh();
+          });
+          commmonSrc.refresh();
+          let length = this.dropRoot.children.length;
+
+          for (let i = length - 1; i >= 0; i--) {
+            let item = this.dropRoot.children[i];
+            item.removeFromParent();
+            (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+              error: Error()
+            }), oops) : oops).pool.put(item);
+          } // this.ismoving = false;
+
+
+          (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game).setIsMoving(false);
+          (_crd && Logic_Game === void 0 ? (_reportPossibleCrUseOfLogic_Game({
+            error: Error()
+          }), Logic_Game) : Logic_Game)._isOver = false;
+        }
+
+        btnClear() {
+          let roots = this.elimNode.getComponentsInChildren(_crd && Item_ElimLoc === void 0 ? (_reportPossibleCrUseOfItem_ElimLoc({
+            error: Error()
+          }), Item_ElimLoc) : Item_ElimLoc);
+          let commmonSrc = this.commonNode.getComponent(_crd && Item_ElimLoc === void 0 ? (_reportPossibleCrUseOfItem_ElimLoc({
+            error: Error()
+          }), Item_ElimLoc) : Item_ElimLoc);
+          roots.forEach(item => {
+            item.refresh();
+          });
+          commmonSrc.refresh();
+          let length = this.dropRoot.children.length;
+        }
+
+        initGameState() {
+          let roots = this.elimNode.getComponentsInChildren(_crd && Item_ElimLoc === void 0 ? (_reportPossibleCrUseOfItem_ElimLoc({
+            error: Error()
+          }), Item_ElimLoc) : Item_ElimLoc);
+          let commmonSrc = this.commonNode.getComponent(_crd && Item_ElimLoc === void 0 ? (_reportPossibleCrUseOfItem_ElimLoc({
+            error: Error()
+          }), Item_ElimLoc) : Item_ElimLoc);
+          roots.forEach(item => {
+            item.refresh();
+          });
+          commmonSrc.refresh();
+          let length = this.dropRoot.children.length;
+
+          for (let i = length - 1; i >= 0; i--) {
+            let item = this.dropRoot.children[i];
+            item.removeFromParent();
+            (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+              error: Error()
+            }), oops) : oops).pool.put(item);
+          }
+
+          this.levelNode.removeAllChildren();
+        }
+
       }, (_descriptor = _applyDecoratedDescriptor(_class2.prototype, "levelNode", [_dec], {
         configurable: true,
         enumerable: true,
         writable: true,
         initializer: function () {
-          return new Node();
+          return null;
         }
       }), _descriptor2 = _applyDecoratedDescriptor(_class2.prototype, "elimNode", [_dec2], {
         configurable: true,
         enumerable: true,
         writable: true,
         initializer: function () {
-          return new Node();
+          return null;
         }
       }), _descriptor3 = _applyDecoratedDescriptor(_class2.prototype, "commonNode", [_dec3], {
         configurable: true,
         enumerable: true,
         writable: true,
         initializer: function () {
-          return new (_crd && Item_ElimLoc === void 0 ? (_reportPossibleCrUseOfItem_ElimLoc({
-            error: Error()
-          }), Item_ElimLoc) : Item_ElimLoc)();
+          return null;
         }
       }), _descriptor4 = _applyDecoratedDescriptor(_class2.prototype, "prefabElim", [_dec4], {
         configurable: true,
         enumerable: true,
         writable: true,
         initializer: function () {
-          return new Prefab();
+          return null;
         }
       }), _descriptor5 = _applyDecoratedDescriptor(_class2.prototype, "prefabSprite", [_dec5], {
         configurable: true,
         enumerable: true,
         writable: true,
         initializer: function () {
-          return new Prefab();
+          return null;
         }
       }), _descriptor6 = _applyDecoratedDescriptor(_class2.prototype, "dropRoot", [_dec6], {
         configurable: true,

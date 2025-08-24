@@ -5,8 +5,19 @@
       "web-desktop": {
         "configID": "6d4dd7",
         "services": []
+      },
+      "web-mobile": {
+        "configID": "6d4dd7",
+        "services": []
       }
-    }
+    },
+    "taskOptionsMap": {
+      "1756051423674": {
+        "configID": "6d4dd7",
+        "services": []
+      }
+    },
+    "__version__": "1.3.9"
   },
   "builder-options": {
     "configID": "6d4dd7",

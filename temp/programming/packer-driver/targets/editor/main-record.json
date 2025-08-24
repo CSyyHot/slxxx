@@ -1,7 +1,7 @@
 {
   "modules": {
     "cce:/internal/x/cc": {
-      "mTimestamp": 8678.302341,
+      "mTimestamp": 10157.755652,
       "chunkId": "93ba276ea7b26ffcdc433fab14afc1ed6f05647b",
       "imports": [
         {
@@ -724,7 +724,7 @@
       ]
     },
     "cce:/internal/x/prerequisite-imports": {
-      "mTimestamp": 5969416.495935,
+      "mTimestamp": 115620294.771498,
       "chunkId": "6d8fd2b0177941b032ddc0733af48a561fb60657",
       "imports": [
         {
@@ -854,7 +854,7 @@
           }
         },
         {
-          "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/common/PoolType.ts",
+          "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/common/Globel.ts",
           "resolved": "__unresolved_9",
           "loc": {
             "start": {
@@ -863,2835 +863,2877 @@
             },
             "end": {
               "line": 5,
-              "column": 1422
+              "column": 1420
+            }
+          }
+        },
+        {
+          "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/common/PoolType.ts",
+          "resolved": "__unresolved_10",
+          "loc": {
+            "start": {
+              "line": 5,
+              "column": 1436
+            },
+            "end": {
+              "line": 5,
+              "column": 1513
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/common/SingletonMgr.ts",
-          "resolved": "__unresolved_10",
+          "resolved": "__unresolved_11",
           "loc": {
             "start": {
               "line": 5,
-              "column": 1438
+              "column": 1529
             },
             "end": {
               "line": 5,
-              "column": 1519
+              "column": 1610
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/common/UtilMgr.ts",
-          "resolved": "__unresolved_11",
+          "resolved": "__unresolved_12",
           "loc": {
             "start": {
               "line": 5,
-              "column": 1535
+              "column": 1626
             },
             "end": {
               "line": 5,
-              "column": 1611
+              "column": 1702
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/commonscript/UI_Setting.ts",
-          "resolved": "__unresolved_12",
+          "resolved": "__unresolved_13",
           "loc": {
             "start": {
               "line": 5,
-              "column": 1627
+              "column": 1718
             },
             "end": {
               "line": 5,
-              "column": 1712
+              "column": 1803
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/account/Account.ts",
-          "resolved": "__unresolved_13",
+          "resolved": "__unresolved_14",
           "loc": {
             "start": {
               "line": 5,
-              "column": 1728
+              "column": 1819
             },
             "end": {
               "line": 5,
-              "column": 1810
+              "column": 1901
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/account/bll/AccountNetData.ts",
-          "resolved": "__unresolved_14",
+          "resolved": "__unresolved_15",
           "loc": {
             "start": {
               "line": 5,
-              "column": 1826
+              "column": 1917
             },
             "end": {
               "line": 5,
-              "column": 1919
+              "column": 2010
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/account/model/AccountModelComp.ts",
-          "resolved": "__unresolved_15",
+          "resolved": "__unresolved_16",
           "loc": {
             "start": {
               "line": 5,
-              "column": 1935
+              "column": 2026
             },
             "end": {
               "line": 5,
-              "column": 2032
+              "column": 2123
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameEvent.ts",
-          "resolved": "__unresolved_16",
+          "resolved": "__unresolved_17",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2048
+              "column": 2139
             },
             "end": {
               "line": 5,
-              "column": 2138
+              "column": 2229
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameResPath.ts",
-          "resolved": "__unresolved_17",
+          "resolved": "__unresolved_18",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2154
+              "column": 2245
             },
             "end": {
               "line": 5,
-              "column": 2246
+              "column": 2337
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameUIConfig.ts",
-          "resolved": "__unresolved_18",
+          "resolved": "__unresolved_19",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2262
+              "column": 2353
             },
             "end": {
               "line": 5,
-              "column": 2355
+              "column": 2446
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/SingletonModuleComp.ts",
-          "resolved": "__unresolved_19",
+          "resolved": "__unresolved_20",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2371
+              "column": 2462
             },
             "end": {
               "line": 5,
-              "column": 2468
+              "column": 2559
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/position/EcsPositionSystem.ts",
-          "resolved": "__unresolved_20",
+          "resolved": "__unresolved_21",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2484
+              "column": 2575
             },
             "end": {
               "line": 5,
-              "column": 2588
+              "column": 2679
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/ecs/position/MoveTo.ts",
-          "resolved": "__unresolved_21",
+          "resolved": "__unresolved_22",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2604
+              "column": 2695
             },
             "end": {
               "line": 5,
-              "column": 2697
+              "column": 2788
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/prompt/TipsManager.ts",
-          "resolved": "__unresolved_22",
+          "resolved": "__unresolved_23",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2713
+              "column": 2804
             },
             "end": {
               "line": 5,
-              "column": 2805
+              "column": 2896
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TableLanguage.ts",
-          "resolved": "__unresolved_23",
+          "resolved": "__unresolved_24",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2821
+              "column": 2912
             },
             "end": {
               "line": 5,
-              "column": 2914
+              "column": 3005
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TablePromptWindow.ts",
-          "resolved": "__unresolved_24",
+          "resolved": "__unresolved_25",
           "loc": {
             "start": {
               "line": 5,
-              "column": 2930
+              "column": 3021
             },
             "end": {
               "line": 5,
-              "column": 3027
+              "column": 3118
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TableRoleJob.ts",
-          "resolved": "__unresolved_25",
+          "resolved": "__unresolved_26",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3043
+              "column": 3134
             },
             "end": {
               "line": 5,
-              "column": 3135
+              "column": 3226
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TableRoleLevelUp.ts",
-          "resolved": "__unresolved_26",
+          "resolved": "__unresolved_27",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3151
+              "column": 3242
             },
             "end": {
               "line": 5,
-              "column": 3247
+              "column": 3338
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/demo/Demo.ts",
-          "resolved": "__unresolved_27",
+          "resolved": "__unresolved_28",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3263
+              "column": 3354
             },
             "end": {
               "line": 5,
-              "column": 3339
+              "column": 3430
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/initialize/Initialize.ts",
-          "resolved": "__unresolved_28",
+          "resolved": "__unresolved_29",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3355
+              "column": 3446
             },
             "end": {
               "line": 5,
-              "column": 3443
+              "column": 3534
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/initialize/bll/InitRes.ts",
-          "resolved": "__unresolved_29",
+          "resolved": "__unresolved_30",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3459
+              "column": 3550
             },
             "end": {
               "line": 5,
-              "column": 3548
+              "column": 3639
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/initialize/view/Hot.ts",
-          "resolved": "__unresolved_30",
+          "resolved": "__unresolved_31",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3564
+              "column": 3655
             },
             "end": {
               "line": 5,
-              "column": 3650
+              "column": 3741
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/initialize/view/HotUpdate.ts",
-          "resolved": "__unresolved_31",
+          "resolved": "__unresolved_32",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3666
+              "column": 3757
             },
             "end": {
               "line": 5,
-              "column": 3758
+              "column": 3849
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/initialize/view/LoadingViewComp.ts",
-          "resolved": "__unresolved_32",
+          "resolved": "__unresolved_33",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3774
+              "column": 3865
             },
             "end": {
               "line": 5,
-              "column": 3872
+              "column": 3963
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_ElimLoc.ts",
-          "resolved": "__unresolved_33",
+          "resolved": "__unresolved_34",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3888
+              "column": 3979
             },
             "end": {
               "line": 5,
-              "column": 3972
+              "column": 4063
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_ShowBall.ts",
-          "resolved": "__unresolved_34",
+          "resolved": "__unresolved_35",
           "loc": {
             "start": {
               "line": 5,
-              "column": 3988
+              "column": 4079
             },
             "end": {
               "line": 5,
-              "column": 4073
+              "column": 4164
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_Sprite.ts",
-          "resolved": "__unresolved_35",
+          "resolved": "__unresolved_36",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4089
+              "column": 4180
             },
             "end": {
               "line": 5,
-              "column": 4172
+              "column": 4263
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_bubble.ts",
-          "resolved": "__unresolved_36",
+          "resolved": "__unresolved_37",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4188
+              "column": 4279
             },
             "end": {
               "line": 5,
-              "column": 4271
+              "column": 4362
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/item/NewComponent.ts",
-          "resolved": "__unresolved_37",
+          "resolved": "__unresolved_38",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4287
+              "column": 4378
             },
             "end": {
               "line": 5,
-              "column": 4371
+              "column": 4462
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/level/Level1.ts",
-          "resolved": "__unresolved_38",
+          "resolved": "__unresolved_39",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4387
+              "column": 4478
             },
             "end": {
               "line": 5,
-              "column": 4466
+              "column": 4557
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/logic/Logic_game.ts",
-          "resolved": "__unresolved_39",
+          "resolved": "__unresolved_40",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4482
+              "column": 4573
             },
             "end": {
               "line": 5,
-              "column": 4565
+              "column": 4656
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/Role.ts",
-          "resolved": "__unresolved_40",
+          "resolved": "__unresolved_41",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4581
+              "column": 4672
             },
             "end": {
               "line": 5,
-              "column": 4657
+              "column": 4748
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/RoleEvent.ts",
-          "resolved": "__unresolved_41",
+          "resolved": "__unresolved_42",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4673
+              "column": 4764
             },
             "end": {
               "line": 5,
-              "column": 4754
+              "column": 4845
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/bll/RoleChangeJob.ts",
-          "resolved": "__unresolved_42",
+          "resolved": "__unresolved_43",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4770
+              "column": 4861
             },
             "end": {
               "line": 5,
-              "column": 4859
+              "column": 4950
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/bll/RoleUpgrade.ts",
-          "resolved": "__unresolved_43",
+          "resolved": "__unresolved_44",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4875
+              "column": 4966
             },
             "end": {
               "line": 5,
-              "column": 4962
+              "column": 5053
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleEnum.ts",
-          "resolved": "__unresolved_44",
+          "resolved": "__unresolved_45",
           "loc": {
             "start": {
               "line": 5,
-              "column": 4978
+              "column": 5069
             },
             "end": {
               "line": 5,
-              "column": 5064
+              "column": 5155
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleModelBaseComp.ts",
-          "resolved": "__unresolved_45",
+          "resolved": "__unresolved_46",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5080
+              "column": 5171
             },
             "end": {
               "line": 5,
-              "column": 5175
+              "column": 5266
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleModelComp.ts",
-          "resolved": "__unresolved_46",
+          "resolved": "__unresolved_47",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5191
+              "column": 5282
             },
             "end": {
               "line": 5,
-              "column": 5282
+              "column": 5373
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleModelJobComp.ts",
-          "resolved": "__unresolved_47",
+          "resolved": "__unresolved_48",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5298
+              "column": 5389
             },
             "end": {
               "line": 5,
-              "column": 5392
+              "column": 5483
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/model/RoleModelLevelComp.ts",
-          "resolved": "__unresolved_48",
+          "resolved": "__unresolved_49",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5408
+              "column": 5499
             },
             "end": {
               "line": 5,
-              "column": 5504
+              "column": 5595
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/model/attribute/RoleNumeric.ts",
-          "resolved": "__unresolved_49",
+          "resolved": "__unresolved_50",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5520
+              "column": 5611
             },
             "end": {
               "line": 5,
-              "column": 5619
+              "column": 5710
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/model/attribute/RoleNumericMap.ts",
-          "resolved": "__unresolved_50",
+          "resolved": "__unresolved_51",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5635
+              "column": 5726
             },
             "end": {
               "line": 5,
-              "column": 5737
+              "column": 5828
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewAnimator.ts",
-          "resolved": "__unresolved_51",
+          "resolved": "__unresolved_52",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5753
+              "column": 5844
             },
             "end": {
               "line": 5,
-              "column": 5846
+              "column": 5937
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewComp.ts",
-          "resolved": "__unresolved_52",
+          "resolved": "__unresolved_53",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5862
+              "column": 5953
             },
             "end": {
               "line": 5,
-              "column": 5951
+              "column": 6042
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewController.ts",
-          "resolved": "__unresolved_53",
+          "resolved": "__unresolved_54",
           "loc": {
             "start": {
               "line": 5,
-              "column": 5967
+              "column": 6058
             },
             "end": {
               "line": 5,
-              "column": 6062
+              "column": 6153
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewInfoComp.ts",
-          "resolved": "__unresolved_54",
+          "resolved": "__unresolved_55",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6078
+              "column": 6169
             },
             "end": {
               "line": 5,
-              "column": 6171
+              "column": 6262
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/view/RoleViewLoader.ts",
-          "resolved": "__unresolved_55",
+          "resolved": "__unresolved_56",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6187
+              "column": 6278
             },
             "end": {
               "line": 5,
-              "column": 6278
+              "column": 6369
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator/AnimationEventHandler.ts",
-          "resolved": "__unresolved_56",
+          "resolved": "__unresolved_57",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6294
+              "column": 6385
             },
             "end": {
               "line": 5,
-              "column": 6401
+              "column": 6492
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator/RoleStateAttack.ts",
-          "resolved": "__unresolved_57",
+          "resolved": "__unresolved_58",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6417
+              "column": 6508
             },
             "end": {
               "line": 5,
-              "column": 6518
+              "column": 6609
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator/RoleStateDead.ts",
-          "resolved": "__unresolved_58",
+          "resolved": "__unresolved_59",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6534
+              "column": 6625
             },
             "end": {
               "line": 5,
-              "column": 6633
+              "column": 6724
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/role/view/animator/RoleStateHit.ts",
-          "resolved": "__unresolved_59",
+          "resolved": "__unresolved_60",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6649
+              "column": 6740
             },
             "end": {
               "line": 5,
-              "column": 6747
+              "column": 6838
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/ui/LevelBase.ts",
-          "resolved": "__unresolved_60",
+          "resolved": "__unresolved_61",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6763
+              "column": 6854
             },
             "end": {
               "line": 5,
-              "column": 6842
+              "column": 6933
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Game.ts",
-          "resolved": "__unresolved_61",
+          "resolved": "__unresolved_62",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6858
+              "column": 6949
             },
             "end": {
               "line": 5,
-              "column": 6935
+              "column": 7026
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Result.ts",
-          "resolved": "__unresolved_62",
+          "resolved": "__unresolved_63",
           "loc": {
             "start": {
               "line": 5,
-              "column": 6951
+              "column": 7042
             },
             "end": {
               "line": 5,
-              "column": 7030
+              "column": 7121
+            }
+          }
+        },
+        {
+          "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/hall/Collect/UI_Collect.ts",
+          "resolved": "__unresolved_64",
+          "loc": {
+            "start": {
+              "line": 5,
+              "column": 7137
+            },
+            "end": {
+              "line": 5,
+              "column": 7222
+            }
+          }
+        },
+        {
+          "value": "file:///Users/coco/Documents/creator/slxxx/assets/script/hall/UI/UI_Hall.ts",
+          "resolved": "__unresolved_65",
+          "loc": {
+            "start": {
+              "line": 5,
+              "column": 7238
+            },
+            "end": {
+              "line": 5,
+              "column": 7315
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/Oops.ts",
-          "resolved": "__unresolved_63",
+          "resolved": "__unresolved_66",
           "loc": {
             "start": {
               "line": 5,
-              "column": 7046
+              "column": 7331
             },
             "end": {
               "line": 5,
-              "column": 7143
+              "column": 7428
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/Root.ts",
-          "resolved": "__unresolved_64",
+          "resolved": "__unresolved_67",
           "loc": {
             "start": {
               "line": 5,
-              "column": 7159
+              "column": 7444
             },
             "end": {
               "line": 5,
-              "column": 7256
+              "column": 7541
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/audio/AudioEffect.ts",
-          "resolved": "__unresolved_65",
+          "resolved": "__unresolved_68",
           "loc": {
             "start": {
               "line": 5,
-              "column": 7272
+              "column": 7557
             },
             "end": {
               "line": 5,
-              "column": 7389
+              "column": 7674
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/audio/AudioEffectPool.ts",
-          "resolved": "__unresolved_66",
+          "resolved": "__unresolved_69",
           "loc": {
             "start": {
               "line": 5,
-              "column": 7405
+              "column": 7690
             },
             "end": {
               "line": 5,
-              "column": 7526
+              "column": 7811
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/audio/AudioManager.ts",
-          "resolved": "__unresolved_67",
+          "resolved": "__unresolved_70",
           "loc": {
             "start": {
               "line": 5,
-              "column": 7542
+              "column": 7827
             },
             "end": {
               "line": 5,
-              "column": 7660
+              "column": 7945
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/audio/AudioMusic.ts",
-          "resolved": "__unresolved_68",
+          "resolved": "__unresolved_71",
           "loc": {
             "start": {
               "line": 5,
-              "column": 7676
+              "column": 7961
             },
             "end": {
               "line": 5,
-              "column": 7792
+              "column": 8077
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/event/EventDispatcher.ts",
-          "resolved": "__unresolved_69",
+          "resolved": "__unresolved_72",
           "loc": {
             "start": {
               "line": 5,
-              "column": 7808
+              "column": 8093
             },
             "end": {
               "line": 5,
-              "column": 7929
+              "column": 8214
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/event/EventMessage.ts",
-          "resolved": "__unresolved_70",
+          "resolved": "__unresolved_73",
           "loc": {
             "start": {
               "line": 5,
-              "column": 7945
+              "column": 8230
             },
             "end": {
               "line": 5,
-              "column": 8063
+              "column": 8348
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/event/MessageManager.ts",
-          "resolved": "__unresolved_71",
+          "resolved": "__unresolved_74",
           "loc": {
             "start": {
               "line": 5,
-              "column": 8079
+              "column": 8364
             },
             "end": {
               "line": 5,
-              "column": 8199
+              "column": 8484
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/loader/ResLoader.ts",
-          "resolved": "__unresolved_72",
+          "resolved": "__unresolved_75",
           "loc": {
             "start": {
               "line": 5,
-              "column": 8215
+              "column": 8500
             },
             "end": {
               "line": 5,
-              "column": 8331
+              "column": 8616
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/log/Logger.ts",
-          "resolved": "__unresolved_73",
+          "resolved": "__unresolved_76",
           "loc": {
             "start": {
               "line": 5,
-              "column": 8347
+              "column": 8632
             },
             "end": {
               "line": 5,
-              "column": 8457
+              "column": 8742
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/random/RandomManager.ts",
-          "resolved": "__unresolved_74",
+          "resolved": "__unresolved_77",
           "loc": {
             "start": {
               "line": 5,
-              "column": 8473
+              "column": 8758
             },
             "end": {
               "line": 5,
-              "column": 8593
+              "column": 8878
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/random/SeedRandom.ts",
-          "resolved": "__unresolved_75",
+          "resolved": "__unresolved_78",
           "loc": {
             "start": {
               "line": 5,
-              "column": 8609
+              "column": 8894
             },
             "end": {
               "line": 5,
-              "column": 8726
+              "column": 9011
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/storage/StorageManager.ts",
-          "resolved": "__unresolved_76",
+          "resolved": "__unresolved_79",
           "loc": {
             "start": {
               "line": 5,
-              "column": 8742
+              "column": 9027
             },
             "end": {
               "line": 5,
-              "column": 8864
+              "column": 9149
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/storage/StorageSecurityCrypto.ts",
-          "resolved": "__unresolved_77",
+          "resolved": "__unresolved_80",
           "loc": {
             "start": {
               "line": 5,
-              "column": 8880
+              "column": 9165
             },
             "end": {
               "line": 5,
-              "column": 9009
+              "column": 9294
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/storage/StorageSecuritySimple.ts",
-          "resolved": "__unresolved_78",
+          "resolved": "__unresolved_81",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9025
+              "column": 9310
             },
             "end": {
               "line": 5,
-              "column": 9154
+              "column": 9439
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/timer/Timer.ts",
-          "resolved": "__unresolved_79",
+          "resolved": "__unresolved_82",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9170
+              "column": 9455
             },
             "end": {
               "line": 5,
-              "column": 9281
+              "column": 9566
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/common/timer/TimerManager.ts",
-          "resolved": "__unresolved_80",
+          "resolved": "__unresolved_83",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9297
+              "column": 9582
             },
             "end": {
               "line": 5,
-              "column": 9415
+              "column": 9700
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/game/GameManager.ts",
-          "resolved": "__unresolved_81",
+          "resolved": "__unresolved_84",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9431
+              "column": 9716
             },
             "end": {
               "line": 5,
-              "column": 9540
+              "column": 9825
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/GuiEnum.ts",
-          "resolved": "__unresolved_82",
+          "resolved": "__unresolved_85",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9556
+              "column": 9841
             },
             "end": {
               "line": 5,
-              "column": 9660
+              "column": 9945
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/Defines.ts",
-          "resolved": "__unresolved_83",
+          "resolved": "__unresolved_86",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9676
+              "column": 9961
             },
             "end": {
               "line": 5,
-              "column": 9786
+              "column": 10071
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/DelegateComponent.ts",
-          "resolved": "__unresolved_84",
+          "resolved": "__unresolved_87",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9802
+              "column": 10087
             },
             "end": {
               "line": 5,
-              "column": 9922
+              "column": 10207
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerDialog.ts",
-          "resolved": "__unresolved_85",
+          "resolved": "__unresolved_88",
           "loc": {
             "start": {
               "line": 5,
-              "column": 9938
+              "column": 10223
             },
             "end": {
               "line": 5,
-              "column": 10052
+              "column": 10337
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerEnum.ts",
-          "resolved": "__unresolved_86",
+          "resolved": "__unresolved_89",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10068
+              "column": 10353
             },
             "end": {
               "line": 5,
-              "column": 10180
+              "column": 10465
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerManager.ts",
-          "resolved": "__unresolved_87",
+          "resolved": "__unresolved_90",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10196
+              "column": 10481
             },
             "end": {
               "line": 5,
-              "column": 10311
+              "column": 10596
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerNotify.ts",
-          "resolved": "__unresolved_88",
+          "resolved": "__unresolved_91",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10327
+              "column": 10612
             },
             "end": {
               "line": 5,
-              "column": 10441
+              "column": 10726
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerPopup.ts",
-          "resolved": "__unresolved_89",
+          "resolved": "__unresolved_92",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10457
+              "column": 10742
             },
             "end": {
               "line": 5,
-              "column": 10570
+              "column": 10855
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerUI.ts",
-          "resolved": "__unresolved_90",
+          "resolved": "__unresolved_93",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10586
+              "column": 10871
             },
             "end": {
               "line": 5,
-              "column": 10696
+              "column": 10981
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/UIConfig.ts",
-          "resolved": "__unresolved_91",
+          "resolved": "__unresolved_94",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10712
+              "column": 10997
             },
             "end": {
               "line": 5,
-              "column": 10823
+              "column": 11108
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/prompt/CommonPrompt.ts",
-          "resolved": "__unresolved_92",
+          "resolved": "__unresolved_95",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10839
+              "column": 11124
             },
             "end": {
               "line": 5,
-              "column": 10955
+              "column": 11240
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/prompt/LoadingIndicator.ts",
-          "resolved": "__unresolved_93",
+          "resolved": "__unresolved_96",
           "loc": {
             "start": {
               "line": 5,
-              "column": 10971
+              "column": 11256
             },
             "end": {
               "line": 5,
-              "column": 11091
+              "column": 11376
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/prompt/Notify.ts",
-          "resolved": "__unresolved_94",
+          "resolved": "__unresolved_97",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11107
+              "column": 11392
             },
             "end": {
               "line": 5,
-              "column": 11217
+              "column": 11502
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/ArrayUtil.ts",
-          "resolved": "__unresolved_95",
+          "resolved": "__unresolved_98",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11233
+              "column": 11518
             },
             "end": {
               "line": 5,
-              "column": 11341
+              "column": 11626
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/CameraUtil.ts",
-          "resolved": "__unresolved_96",
+          "resolved": "__unresolved_99",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11357
+              "column": 11642
             },
             "end": {
               "line": 5,
-              "column": 11466
+              "column": 11751
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/DeviceUtil.ts",
-          "resolved": "__unresolved_97",
+          "resolved": "__unresolved_100",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11482
+              "column": 11767
             },
             "end": {
               "line": 5,
-              "column": 11591
+              "column": 11876
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/EncryptUtil.ts",
-          "resolved": "__unresolved_98",
+          "resolved": "__unresolved_101",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11607
+              "column": 11892
             },
             "end": {
               "line": 5,
-              "column": 11717
+              "column": 12002
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/ImageUtil.ts",
-          "resolved": "__unresolved_99",
+          "resolved": "__unresolved_102",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11733
+              "column": 12018
             },
             "end": {
               "line": 5,
-              "column": 11841
+              "column": 12126
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/JsonUtil.ts",
-          "resolved": "__unresolved_100",
+          "resolved": "__unresolved_103",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11857
+              "column": 12142
             },
             "end": {
               "line": 5,
-              "column": 11964
+              "column": 12249
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/LayerUtil.ts",
-          "resolved": "__unresolved_101",
+          "resolved": "__unresolved_104",
           "loc": {
             "start": {
               "line": 5,
-              "column": 11980
+              "column": 12265
             },
             "end": {
               "line": 5,
-              "column": 12088
+              "column": 12373
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/MathUtil.ts",
-          "resolved": "__unresolved_102",
+          "resolved": "__unresolved_105",
           "loc": {
             "start": {
               "line": 5,
-              "column": 12104
+              "column": 12389
             },
             "end": {
               "line": 5,
-              "column": 12211
+              "column": 12496
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/ObjectUtil.ts",
-          "resolved": "__unresolved_103",
+          "resolved": "__unresolved_106",
           "loc": {
             "start": {
               "line": 5,
-              "column": 12227
+              "column": 12512
             },
             "end": {
               "line": 5,
-              "column": 12336
+              "column": 12621
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/PhysicsUtil.ts",
-          "resolved": "__unresolved_104",
+          "resolved": "__unresolved_107",
           "loc": {
             "start": {
               "line": 5,
-              "column": 12352
+              "column": 12637
             },
             "end": {
               "line": 5,
-              "column": 12462
+              "column": 12747
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/PlatformUtil.ts",
-          "resolved": "__unresolved_105",
+          "resolved": "__unresolved_108",
           "loc": {
             "start": {
               "line": 5,
-              "column": 12478
+              "column": 12763
             },
             "end": {
               "line": 5,
-              "column": 12589
+              "column": 12874
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/RegexUtil.ts",
-          "resolved": "__unresolved_106",
+          "resolved": "__unresolved_109",
           "loc": {
             "start": {
               "line": 5,
-              "column": 12605
+              "column": 12890
             },
             "end": {
               "line": 5,
-              "column": 12713
+              "column": 12998
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/RotateUtil.ts",
-          "resolved": "__unresolved_107",
+          "resolved": "__unresolved_110",
           "loc": {
             "start": {
               "line": 5,
-              "column": 12729
+              "column": 13014
             },
             "end": {
               "line": 5,
-              "column": 12838
+              "column": 13123
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/StringUtil.ts",
-          "resolved": "__unresolved_108",
+          "resolved": "__unresolved_111",
           "loc": {
             "start": {
               "line": 5,
-              "column": 12854
+              "column": 13139
             },
             "end": {
               "line": 5,
-              "column": 12963
+              "column": 13248
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/TimeUtils.ts",
-          "resolved": "__unresolved_109",
+          "resolved": "__unresolved_112",
           "loc": {
             "start": {
               "line": 5,
-              "column": 12979
+              "column": 13264
             },
             "end": {
               "line": 5,
-              "column": 13087
+              "column": 13372
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/Vec3Util.ts",
-          "resolved": "__unresolved_110",
+          "resolved": "__unresolved_113",
           "loc": {
             "start": {
               "line": 5,
-              "column": 13103
+              "column": 13388
             },
             "end": {
               "line": 5,
-              "column": 13210
+              "column": 13495
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/utils/ViewUtil.ts",
-          "resolved": "__unresolved_111",
+          "resolved": "__unresolved_114",
           "loc": {
             "start": {
               "line": 5,
-              "column": 13226
+              "column": 13511
             },
             "end": {
               "line": 5,
-              "column": 13333
+              "column": 13618
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/2d/Ambilight.ts",
-          "resolved": "__unresolved_112",
+          "resolved": "__unresolved_115",
           "loc": {
             "start": {
               "line": 5,
-              "column": 13349
+              "column": 13634
             },
             "end": {
               "line": 5,
-              "column": 13470
+              "column": 13755
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/2d/FlashSpine.ts",
-          "resolved": "__unresolved_113",
+          "resolved": "__unresolved_116",
           "loc": {
             "start": {
               "line": 5,
-              "column": 13486
+              "column": 13771
             },
             "end": {
               "line": 5,
-              "column": 13608
+              "column": 13893
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/2d/FlashSprite.ts",
-          "resolved": "__unresolved_114",
+          "resolved": "__unresolved_117",
           "loc": {
             "start": {
               "line": 5,
-              "column": 13624
+              "column": 13909
             },
             "end": {
               "line": 5,
-              "column": 13747
+              "column": 14032
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/2d/SpineFinishedRelease.ts",
-          "resolved": "__unresolved_115",
+          "resolved": "__unresolved_118",
           "loc": {
             "start": {
               "line": 5,
-              "column": 13763
+              "column": 14048
             },
             "end": {
               "line": 5,
-              "column": 13895
+              "column": 14180
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/Effect2DFollow3D.ts",
-          "resolved": "__unresolved_116",
+          "resolved": "__unresolved_119",
           "loc": {
             "start": {
               "line": 5,
-              "column": 13911
+              "column": 14196
             },
             "end": {
               "line": 5,
-              "column": 14036
+              "column": 14321
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/EffectDelayRelease.ts",
-          "resolved": "__unresolved_117",
+          "resolved": "__unresolved_120",
           "loc": {
             "start": {
               "line": 5,
-              "column": 14052
+              "column": 14337
             },
             "end": {
               "line": 5,
-              "column": 14179
+              "column": 14464
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/EffectEvent.ts",
-          "resolved": "__unresolved_118",
+          "resolved": "__unresolved_121",
           "loc": {
             "start": {
               "line": 5,
-              "column": 14195
+              "column": 14480
             },
             "end": {
               "line": 5,
-              "column": 14315
+              "column": 14600
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/EffectFinishedRelease.ts",
-          "resolved": "__unresolved_119",
+          "resolved": "__unresolved_122",
           "loc": {
             "start": {
               "line": 5,
-              "column": 14331
+              "column": 14616
             },
             "end": {
               "line": 5,
-              "column": 14461
+              "column": 14746
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-effect/EffectSingleCase.ts",
-          "resolved": "__unresolved_120",
+          "resolved": "__unresolved_123",
           "loc": {
             "start": {
               "line": 5,
-              "column": 14477
+              "column": 14762
             },
             "end": {
               "line": 5,
-              "column": 14602
+              "column": 14887
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-move/MoveRigidBody.ts",
-          "resolved": "__unresolved_121",
+          "resolved": "__unresolved_124",
           "loc": {
             "start": {
               "line": 5,
-              "column": 14618
+              "column": 14903
             },
             "end": {
               "line": 5,
-              "column": 14738
+              "column": 15023
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-move/MoveTo.ts",
-          "resolved": "__unresolved_122",
+          "resolved": "__unresolved_125",
           "loc": {
             "start": {
               "line": 5,
-              "column": 14754
+              "column": 15039
             },
             "end": {
               "line": 5,
-              "column": 14867
+              "column": 15152
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator-move/MoveTranslate.ts",
-          "resolved": "__unresolved_123",
+          "resolved": "__unresolved_126",
           "loc": {
             "start": {
               "line": 5,
-              "column": 14883
+              "column": 15168
             },
             "end": {
               "line": 5,
-              "column": 15003
+              "column": 15288
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorAnimation.ts",
-          "resolved": "__unresolved_124",
+          "resolved": "__unresolved_127",
           "loc": {
             "start": {
               "line": 5,
-              "column": 15019
+              "column": 15304
             },
             "end": {
               "line": 5,
-              "column": 15138
+              "column": 15423
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorCustomization.ts",
-          "resolved": "__unresolved_125",
+          "resolved": "__unresolved_128",
           "loc": {
             "start": {
               "line": 5,
-              "column": 15154
+              "column": 15439
             },
             "end": {
               "line": 5,
-              "column": 15277
+              "column": 15562
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorDragonBones.ts",
-          "resolved": "__unresolved_126",
+          "resolved": "__unresolved_129",
           "loc": {
             "start": {
               "line": 5,
-              "column": 15293
+              "column": 15578
             },
             "end": {
               "line": 5,
-              "column": 15414
+              "column": 15699
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorSkeletal.ts",
-          "resolved": "__unresolved_127",
+          "resolved": "__unresolved_130",
           "loc": {
             "start": {
               "line": 5,
-              "column": 15430
+              "column": 15715
             },
             "end": {
               "line": 5,
-              "column": 15548
+              "column": 15833
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorSpine.ts",
-          "resolved": "__unresolved_128",
+          "resolved": "__unresolved_131",
           "loc": {
             "start": {
               "line": 5,
-              "column": 15564
+              "column": 15849
             },
             "end": {
               "line": 5,
-              "column": 15679
+              "column": 15964
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/AnimatorSpineSecondary.ts",
-          "resolved": "__unresolved_129",
+          "resolved": "__unresolved_132",
           "loc": {
             "start": {
               "line": 5,
-              "column": 15695
+              "column": 15980
             },
             "end": {
               "line": 5,
-              "column": 15819
+              "column": 16104
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorBase.ts",
-          "resolved": "__unresolved_130",
+          "resolved": "__unresolved_133",
           "loc": {
             "start": {
               "line": 5,
-              "column": 15835
+              "column": 16120
             },
             "end": {
               "line": 5,
-              "column": 15954
+              "column": 16239
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorCondition.ts",
-          "resolved": "__unresolved_131",
+          "resolved": "__unresolved_134",
           "loc": {
             "start": {
               "line": 5,
-              "column": 15970
+              "column": 16255
             },
             "end": {
               "line": 5,
-              "column": 16094
+              "column": 16379
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorController.ts",
-          "resolved": "__unresolved_132",
+          "resolved": "__unresolved_135",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16110
+              "column": 16395
             },
             "end": {
               "line": 5,
-              "column": 16235
+              "column": 16520
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorParams.ts",
-          "resolved": "__unresolved_133",
+          "resolved": "__unresolved_136",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16251
+              "column": 16536
             },
             "end": {
               "line": 5,
-              "column": 16372
+              "column": 16657
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorState.ts",
-          "resolved": "__unresolved_134",
+          "resolved": "__unresolved_137",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16388
+              "column": 16673
             },
             "end": {
               "line": 5,
-              "column": 16508
+              "column": 16793
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorStateLogic.ts",
-          "resolved": "__unresolved_135",
+          "resolved": "__unresolved_138",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16524
+              "column": 16809
             },
             "end": {
               "line": 5,
-              "column": 16649
+              "column": 16934
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/animator/core/AnimatorTransition.ts",
-          "resolved": "__unresolved_136",
+          "resolved": "__unresolved_139",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16665
+              "column": 16950
             },
             "end": {
               "line": 5,
-              "column": 16790
+              "column": 17075
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/BTreeNode.ts",
-          "resolved": "__unresolved_137",
+          "resolved": "__unresolved_140",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16806
+              "column": 17091
             },
             "end": {
               "line": 5,
-              "column": 16922
+              "column": 17207
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/BehaviorTree.ts",
-          "resolved": "__unresolved_138",
+          "resolved": "__unresolved_141",
           "loc": {
             "start": {
               "line": 5,
-              "column": 16938
+              "column": 17223
             },
             "end": {
               "line": 5,
-              "column": 17057
+              "column": 17342
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/BranchNode.ts",
-          "resolved": "__unresolved_139",
+          "resolved": "__unresolved_142",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17073
+              "column": 17358
             },
             "end": {
               "line": 5,
-              "column": 17190
+              "column": 17475
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/Decorator.ts",
-          "resolved": "__unresolved_140",
+          "resolved": "__unresolved_143",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17206
+              "column": 17491
             },
             "end": {
               "line": 5,
-              "column": 17322
+              "column": 17607
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/IControl.ts",
-          "resolved": "__unresolved_141",
+          "resolved": "__unresolved_144",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17338
+              "column": 17623
             },
             "end": {
               "line": 5,
-              "column": 17453
+              "column": 17738
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/Priority.ts",
-          "resolved": "__unresolved_142",
+          "resolved": "__unresolved_145",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17469
+              "column": 17754
             },
             "end": {
               "line": 5,
-              "column": 17584
+              "column": 17869
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/Selector.ts",
-          "resolved": "__unresolved_143",
+          "resolved": "__unresolved_146",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17600
+              "column": 17885
             },
             "end": {
               "line": 5,
-              "column": 17715
+              "column": 18000
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/Sequence.ts",
-          "resolved": "__unresolved_144",
+          "resolved": "__unresolved_147",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17731
+              "column": 18016
             },
             "end": {
               "line": 5,
-              "column": 17846
+              "column": 18131
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/Task.ts",
-          "resolved": "__unresolved_145",
+          "resolved": "__unresolved_148",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17862
+              "column": 18147
             },
             "end": {
               "line": 5,
-              "column": 17973
+              "column": 18258
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/behavior-tree/index.ts",
-          "resolved": "__unresolved_146",
+          "resolved": "__unresolved_149",
           "loc": {
             "start": {
               "line": 5,
-              "column": 17989
+              "column": 18274
             },
             "end": {
               "line": 5,
-              "column": 18101
+              "column": 18386
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/camera/FreeFlightCamera.ts",
-          "resolved": "__unresolved_147",
+          "resolved": "__unresolved_150",
           "loc": {
             "start": {
               "line": 5,
-              "column": 18117
+              "column": 18402
             },
             "end": {
               "line": 5,
-              "column": 18233
+              "column": 18518
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/camera/OrbitCamera.ts",
-          "resolved": "__unresolved_148",
+          "resolved": "__unresolved_151",
           "loc": {
             "start": {
               "line": 5,
-              "column": 18249
+              "column": 18534
             },
             "end": {
               "line": 5,
-              "column": 18360
+              "column": 18645
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/collection/AsyncQueue.ts",
-          "resolved": "__unresolved_149",
+          "resolved": "__unresolved_152",
           "loc": {
             "start": {
               "line": 5,
-              "column": 18376
+              "column": 18661
             },
             "end": {
               "line": 5,
-              "column": 18490
+              "column": 18775
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/collection/Collection.ts",
-          "resolved": "__unresolved_150",
+          "resolved": "__unresolved_153",
           "loc": {
             "start": {
               "line": 5,
-              "column": 18506
+              "column": 18791
             },
             "end": {
               "line": 5,
-              "column": 18620
+              "column": 18905
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/collection/List.ts",
-          "resolved": "__unresolved_151",
+          "resolved": "__unresolved_154",
           "loc": {
             "start": {
               "line": 5,
-              "column": 18636
+              "column": 18921
             },
             "end": {
               "line": 5,
-              "column": 18744
+              "column": 19029
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECS.ts",
-          "resolved": "__unresolved_152",
+          "resolved": "__unresolved_155",
           "loc": {
             "start": {
               "line": 5,
-              "column": 18760
+              "column": 19045
             },
             "end": {
               "line": 5,
-              "column": 18860
+              "column": 19145
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSComp.ts",
-          "resolved": "__unresolved_153",
+          "resolved": "__unresolved_156",
           "loc": {
             "start": {
               "line": 5,
-              "column": 18876
+              "column": 19161
             },
             "end": {
               "line": 5,
-              "column": 18980
+              "column": 19265
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSEntity.ts",
-          "resolved": "__unresolved_154",
+          "resolved": "__unresolved_157",
           "loc": {
             "start": {
               "line": 5,
-              "column": 18996
+              "column": 19281
             },
             "end": {
               "line": 5,
-              "column": 19102
+              "column": 19387
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSGroup.ts",
-          "resolved": "__unresolved_155",
+          "resolved": "__unresolved_158",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19118
+              "column": 19403
             },
             "end": {
               "line": 5,
-              "column": 19223
+              "column": 19508
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSMask.ts",
-          "resolved": "__unresolved_156",
+          "resolved": "__unresolved_159",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19239
+              "column": 19524
             },
             "end": {
               "line": 5,
-              "column": 19343
+              "column": 19628
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSMatcher.ts",
-          "resolved": "__unresolved_157",
+          "resolved": "__unresolved_160",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19359
+              "column": 19644
             },
             "end": {
               "line": 5,
-              "column": 19466
+              "column": 19751
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSModel.ts",
-          "resolved": "__unresolved_158",
+          "resolved": "__unresolved_161",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19482
+              "column": 19767
             },
             "end": {
               "line": 5,
-              "column": 19587
+              "column": 19872
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/ecs/ECSSystem.ts",
-          "resolved": "__unresolved_159",
+          "resolved": "__unresolved_162",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19603
+              "column": 19888
             },
             "end": {
               "line": 5,
-              "column": 19709
+              "column": 19994
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/extension/ArrayExt.ts",
-          "resolved": "__unresolved_160",
+          "resolved": "__unresolved_163",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19725
+              "column": 20010
             },
             "end": {
               "line": 5,
-              "column": 19836
+              "column": 20121
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/extension/DateExt.ts",
-          "resolved": "__unresolved_161",
+          "resolved": "__unresolved_164",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19852
+              "column": 20137
             },
             "end": {
               "line": 5,
-              "column": 19962
+              "column": 20247
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/extension/DirectorExt.ts",
-          "resolved": "__unresolved_162",
+          "resolved": "__unresolved_165",
           "loc": {
             "start": {
               "line": 5,
-              "column": 19978
+              "column": 20263
             },
             "end": {
               "line": 5,
-              "column": 20092
+              "column": 20377
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/extension/NodeDragExt.ts",
-          "resolved": "__unresolved_163",
+          "resolved": "__unresolved_166",
           "loc": {
             "start": {
               "line": 5,
-              "column": 20108
+              "column": 20393
             },
             "end": {
               "line": 5,
-              "column": 20222
+              "column": 20507
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/extension/NodeExt.ts",
-          "resolved": "__unresolved_164",
+          "resolved": "__unresolved_167",
           "loc": {
             "start": {
               "line": 5,
-              "column": 20238
+              "column": 20523
             },
             "end": {
               "line": 5,
-              "column": 20348
+              "column": 20633
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/button/ButtonEffect.ts",
-          "resolved": "__unresolved_165",
+          "resolved": "__unresolved_168",
           "loc": {
             "start": {
               "line": 5,
-              "column": 20364
+              "column": 20649
             },
             "end": {
               "line": 5,
-              "column": 20480
+              "column": 20765
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/button/ButtonSimple.ts",
-          "resolved": "__unresolved_166",
+          "resolved": "__unresolved_169",
           "loc": {
             "start": {
               "line": 5,
-              "column": 20496
+              "column": 20781
             },
             "end": {
               "line": 5,
-              "column": 20612
+              "column": 20897
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/button/ButtonTouchLong.ts",
-          "resolved": "__unresolved_167",
+          "resolved": "__unresolved_170",
           "loc": {
             "start": {
               "line": 5,
-              "column": 20628
+              "column": 20913
             },
             "end": {
               "line": 5,
-              "column": 20747
+              "column": 21032
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/button/UIButton.ts",
-          "resolved": "__unresolved_168",
+          "resolved": "__unresolved_171",
           "loc": {
             "start": {
               "line": 5,
-              "column": 20763
+              "column": 21048
             },
             "end": {
               "line": 5,
-              "column": 20875
+              "column": 21160
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/label/LabelChange.ts",
-          "resolved": "__unresolved_169",
+          "resolved": "__unresolved_172",
           "loc": {
             "start": {
               "line": 5,
-              "column": 20891
+              "column": 21176
             },
             "end": {
               "line": 5,
-              "column": 21005
+              "column": 21290
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/label/LabelNumber.ts",
-          "resolved": "__unresolved_170",
+          "resolved": "__unresolved_173",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21021
+              "column": 21306
             },
             "end": {
               "line": 5,
-              "column": 21135
+              "column": 21420
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/label/LabelTime.ts",
-          "resolved": "__unresolved_171",
+          "resolved": "__unresolved_174",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21151
+              "column": 21436
             },
             "end": {
               "line": 5,
-              "column": 21263
+              "column": 21548
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/Language.ts",
-          "resolved": "__unresolved_172",
+          "resolved": "__unresolved_175",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21279
+              "column": 21564
             },
             "end": {
               "line": 5,
-              "column": 21393
+              "column": 21678
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/LanguageData.ts",
-          "resolved": "__unresolved_173",
+          "resolved": "__unresolved_176",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21409
+              "column": 21694
             },
             "end": {
               "line": 5,
-              "column": 21527
+              "column": 21812
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/LanguageLabel.ts",
-          "resolved": "__unresolved_174",
+          "resolved": "__unresolved_177",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21543
+              "column": 21828
             },
             "end": {
               "line": 5,
-              "column": 21662
+              "column": 21947
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/LanguagePack.ts",
-          "resolved": "__unresolved_175",
+          "resolved": "__unresolved_178",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21678
+              "column": 21963
             },
             "end": {
               "line": 5,
-              "column": 21796
+              "column": 22081
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/LanguageSpine.ts",
-          "resolved": "__unresolved_176",
+          "resolved": "__unresolved_179",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21812
+              "column": 22097
             },
             "end": {
               "line": 5,
-              "column": 21931
+              "column": 22216
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/gui/language/LanguageSprite.ts",
-          "resolved": "__unresolved_177",
+          "resolved": "__unresolved_180",
           "loc": {
             "start": {
               "line": 5,
-              "column": 21947
+              "column": 22232
             },
             "end": {
               "line": 5,
-              "column": 22067
+              "column": 22352
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/JsonOb.ts",
-          "resolved": "__unresolved_178",
+          "resolved": "__unresolved_181",
           "loc": {
             "start": {
               "line": 5,
-              "column": 22083
+              "column": 22368
             },
             "end": {
               "line": 5,
-              "column": 22193
+              "column": 22478
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/StringFormat.ts",
-          "resolved": "__unresolved_179",
+          "resolved": "__unresolved_182",
           "loc": {
             "start": {
               "line": 5,
-              "column": 22209
+              "column": 22494
             },
             "end": {
               "line": 5,
-              "column": 22325
+              "column": 22610
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMBase.ts",
-          "resolved": "__unresolved_180",
+          "resolved": "__unresolved_183",
           "loc": {
             "start": {
               "line": 5,
-              "column": 22341
+              "column": 22626
             },
             "end": {
               "line": 5,
-              "column": 22451
+              "column": 22736
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMCompsEdit.ts",
-          "resolved": "__unresolved_181",
+          "resolved": "__unresolved_184",
           "loc": {
             "start": {
               "line": 5,
-              "column": 22467
+              "column": 22752
             },
             "end": {
               "line": 5,
-              "column": 22582
+              "column": 22867
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMCustom.ts",
-          "resolved": "__unresolved_182",
+          "resolved": "__unresolved_185",
           "loc": {
             "start": {
               "line": 5,
-              "column": 22598
+              "column": 22883
             },
             "end": {
               "line": 5,
-              "column": 22710
+              "column": 22995
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMEnv.ts",
-          "resolved": "__unresolved_183",
+          "resolved": "__unresolved_186",
           "loc": {
             "start": {
               "line": 5,
-              "column": 22726
+              "column": 23011
             },
             "end": {
               "line": 5,
-              "column": 22835
+              "column": 23120
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMEvent.ts",
-          "resolved": "__unresolved_184",
+          "resolved": "__unresolved_187",
           "loc": {
             "start": {
               "line": 5,
-              "column": 22851
+              "column": 23136
             },
             "end": {
               "line": 5,
-              "column": 22962
+              "column": 23247
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMLabel.ts",
-          "resolved": "__unresolved_185",
+          "resolved": "__unresolved_188",
           "loc": {
             "start": {
               "line": 5,
-              "column": 22978
+              "column": 23263
             },
             "end": {
               "line": 5,
-              "column": 23089
+              "column": 23374
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMModify.ts",
-          "resolved": "__unresolved_186",
+          "resolved": "__unresolved_189",
           "loc": {
             "start": {
               "line": 5,
-              "column": 23105
+              "column": 23390
             },
             "end": {
               "line": 5,
-              "column": 23217
+              "column": 23502
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMParent.ts",
-          "resolved": "__unresolved_187",
+          "resolved": "__unresolved_190",
           "loc": {
             "start": {
               "line": 5,
-              "column": 23233
+              "column": 23518
             },
             "end": {
               "line": 5,
-              "column": 23345
+              "column": 23630
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMProgress.ts",
-          "resolved": "__unresolved_188",
+          "resolved": "__unresolved_191",
           "loc": {
             "start": {
               "line": 5,
-              "column": 23361
+              "column": 23646
             },
             "end": {
               "line": 5,
-              "column": 23475
+              "column": 23760
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/VMState.ts",
-          "resolved": "__unresolved_189",
+          "resolved": "__unresolved_192",
           "loc": {
             "start": {
               "line": 5,
-              "column": 23491
+              "column": 23776
             },
             "end": {
               "line": 5,
-              "column": 23602
+              "column": 23887
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/ViewModel.ts",
-          "resolved": "__unresolved_190",
+          "resolved": "__unresolved_193",
           "loc": {
             "start": {
               "line": 5,
-              "column": 23618
+              "column": 23903
             },
             "end": {
               "line": 5,
-              "column": 23731
+              "column": 24016
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/ui/BhvButtonGroup.ts",
-          "resolved": "__unresolved_191",
+          "resolved": "__unresolved_194",
           "loc": {
             "start": {
               "line": 5,
-              "column": 23747
+              "column": 24032
             },
             "end": {
               "line": 5,
-              "column": 23868
+              "column": 24153
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/ui/BhvFrameIndex.ts",
-          "resolved": "__unresolved_192",
+          "resolved": "__unresolved_195",
           "loc": {
             "start": {
               "line": 5,
-              "column": 23884
+              "column": 24169
             },
             "end": {
               "line": 5,
-              "column": 24004
+              "column": 24289
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/ui/BhvRollNumber.ts",
-          "resolved": "__unresolved_193",
+          "resolved": "__unresolved_196",
           "loc": {
             "start": {
               "line": 5,
-              "column": 24020
+              "column": 24305
             },
             "end": {
               "line": 5,
-              "column": 24140
+              "column": 24425
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/model-view/ui/BhvSwitchPage.ts",
-          "resolved": "__unresolved_194",
+          "resolved": "__unresolved_197",
           "loc": {
             "start": {
               "line": 5,
-              "column": 24156
+              "column": 24441
             },
             "end": {
               "line": 5,
-              "column": 24276
+              "column": 24561
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/network/HttpRequest.ts",
-          "resolved": "__unresolved_195",
+          "resolved": "__unresolved_198",
           "loc": {
             "start": {
               "line": 5,
-              "column": 24292
+              "column": 24577
             },
             "end": {
               "line": 5,
-              "column": 24404
+              "column": 24689
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/network/NetInterface.ts",
-          "resolved": "__unresolved_196",
+          "resolved": "__unresolved_199",
           "loc": {
             "start": {
               "line": 5,
-              "column": 24420
+              "column": 24705
             },
             "end": {
               "line": 5,
-              "column": 24533
+              "column": 24818
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/network/NetManager.ts",
-          "resolved": "__unresolved_197",
+          "resolved": "__unresolved_200",
           "loc": {
             "start": {
               "line": 5,
-              "column": 24549
+              "column": 24834
             },
             "end": {
               "line": 5,
-              "column": 24660
+              "column": 24945
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/network/NetNode.ts",
-          "resolved": "__unresolved_198",
+          "resolved": "__unresolved_201",
           "loc": {
             "start": {
               "line": 5,
-              "column": 24676
+              "column": 24961
             },
             "end": {
               "line": 5,
-              "column": 24784
+              "column": 25069
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/network/NetProtocolPako.ts",
-          "resolved": "__unresolved_199",
+          "resolved": "__unresolved_202",
           "loc": {
             "start": {
               "line": 5,
-              "column": 24800
+              "column": 25085
             },
             "end": {
               "line": 5,
-              "column": 24916
+              "column": 25201
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/network/WebSock.ts",
-          "resolved": "__unresolved_200",
+          "resolved": "__unresolved_203",
           "loc": {
             "start": {
               "line": 5,
-              "column": 24932
+              "column": 25217
             },
             "end": {
               "line": 5,
-              "column": 25040
+              "column": 25325
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/render-texture/RtToModel.ts",
-          "resolved": "__unresolved_201",
+          "resolved": "__unresolved_204",
           "loc": {
             "start": {
               "line": 5,
-              "column": 25056
+              "column": 25341
             },
             "end": {
               "line": 5,
-              "column": 25173
+              "column": 25458
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/libs/render-texture/RtToSprite.ts",
-          "resolved": "__unresolved_202",
+          "resolved": "__unresolved_205",
           "loc": {
             "start": {
               "line": 5,
-              "column": 25189
+              "column": 25474
             },
             "end": {
               "line": 5,
-              "column": 25307
+              "column": 25592
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/common/CCComp.ts",
-          "resolved": "__unresolved_203",
+          "resolved": "__unresolved_206",
           "loc": {
             "start": {
               "line": 5,
-              "column": 25323
+              "column": 25608
             },
             "end": {
               "line": 5,
-              "column": 25431
+              "column": 25716
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/common/CCVMParentComp.ts",
-          "resolved": "__unresolved_204",
+          "resolved": "__unresolved_207",
           "loc": {
             "start": {
               "line": 5,
-              "column": 25447
+              "column": 25732
             },
             "end": {
               "line": 5,
-              "column": 25563
+              "column": 25848
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/common/GameCollision.ts",
-          "resolved": "__unresolved_205",
+          "resolved": "__unresolved_208",
           "loc": {
             "start": {
               "line": 5,
-              "column": 25579
+              "column": 25864
             },
             "end": {
               "line": 5,
-              "column": 25694
+              "column": 25979
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/common/GameComponent.ts",
-          "resolved": "__unresolved_206",
+          "resolved": "__unresolved_209",
           "loc": {
             "start": {
               "line": 5,
-              "column": 25710
+              "column": 25995
             },
             "end": {
               "line": 5,
-              "column": 25825
+              "column": 26110
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/common/ModuleUtil.ts",
-          "resolved": "__unresolved_207",
+          "resolved": "__unresolved_210",
           "loc": {
             "start": {
               "line": 5,
-              "column": 25841
+              "column": 26126
             },
             "end": {
               "line": 5,
-              "column": 25953
+              "column": 26238
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/config/BuildTimeConstants.ts",
-          "resolved": "__unresolved_208",
+          "resolved": "__unresolved_211",
           "loc": {
             "start": {
               "line": 5,
-              "column": 25969
+              "column": 26254
             },
             "end": {
               "line": 5,
-              "column": 26089
+              "column": 26374
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/config/Config.ts",
-          "resolved": "__unresolved_209",
+          "resolved": "__unresolved_212",
           "loc": {
             "start": {
               "line": 5,
-              "column": 26105
+              "column": 26390
             },
             "end": {
               "line": 5,
-              "column": 26213
+              "column": 26498
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/config/GameConfig.ts",
-          "resolved": "__unresolved_210",
+          "resolved": "__unresolved_213",
           "loc": {
             "start": {
               "line": 5,
-              "column": 26229
+              "column": 26514
             },
             "end": {
               "line": 5,
-              "column": 26341
+              "column": 26626
             }
           }
         },
         {
           "value": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/config/GameQueryConfig.ts",
-          "resolved": "__unresolved_211",
+          "resolved": "__unresolved_214",
           "loc": {
             "start": {
               "line": 5,
-              "column": 26357
+              "column": 26642
             },
             "end": {
               "line": 5,
-              "column": 26474
+              "column": 26759
             }
           }
         }
@@ -3758,6 +3800,13 @@
           "resolved": {
             "type": "module",
             "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/common/GameConfig.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/common/Globel.ts"
           },
           "messages": []
         },
@@ -4136,6 +4185,20 @@
           "resolved": {
             "type": "module",
             "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Result.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/hall/Collect/UI_Collect.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/hall/UI/UI_Hall.ts"
           },
           "messages": []
         },
@@ -9974,7 +10037,7 @@
       ]
     },
     "cce:/internal/code-quality/cr.mjs": {
-      "mTimestamp": 1755786075136,
+      "mTimestamp": 1755935699902,
       "chunkId": "6a5019a719a9014c047e67aa1cf34453ab8392ce",
       "imports": [],
       "type": "esm",
@@ -39016,7 +39079,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/common/EventName.ts": {
       "mTimestamp": {
-        "mtime": 1753194088714.355,
+        "mtime": 1756008327588.8318,
         "uuid": "23eaed58-a981-498e-8254-30c37241d8a8"
       },
       "chunkId": "e9a61d0043b79dd921e8cc9b37f4ce244ef1702b",
@@ -39068,7 +39131,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/common/GameConfig.ts": {
       "mTimestamp": {
-        "mtime": 1755788314973.43,
+        "mtime": 1755935091943.4092,
         "uuid": "f991c2c7-8d58-4e21-9b59-cfde47752362"
       },
       "chunkId": "e36c6e8b27ccfd0a32239782aaeaa716c2d8a846",
@@ -39568,7 +39631,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameUIConfig.ts": {
       "mTimestamp": {
-        "mtime": 1755616250796.2393,
+        "mtime": 1755936063765.8376,
         "uuid": "ffa5cdbb-3d85-42be-80bb-63b60eca5ffc"
       },
       "chunkId": "8bfba63dcc093f70339b5e84b15bf8ceb97ca76a",
@@ -39593,6 +39656,20 @@
               "column": 72
             }
           }
+        },
+        {
+          "value": "../../../common/GameConfig",
+          "resolved": "__unresolved_2",
+          "loc": {
+            "start": {
+              "line": 9,
+              "column": 27
+            },
+            "end": {
+              "line": 9,
+              "column": 55
+            }
+          }
         }
       ],
       "type": "esm",
@@ -39615,6 +39692,13 @@
           "resolved": {
             "type": "module",
             "url": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerEnum.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/common/GameConfig.ts"
           },
           "messages": []
         }
@@ -40894,7 +40978,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/game/initialize/view/LoadingViewComp.ts": {
       "mTimestamp": {
-        "mtime": 1751901513726.5903,
+        "mtime": 1756045390936.634,
         "uuid": "92429ca4-4e7c-450a-b706-c96e7c2568e3"
       },
       "chunkId": "67d66bc8c5dcd9a5db84783610e420e9e25658f0",
@@ -41047,6 +41131,20 @@
               "column": 70
             }
           }
+        },
+        {
+          "value": "../../../common/GameConfig",
+          "resolved": "__unresolved_10",
+          "loc": {
+            "start": {
+              "line": 17,
+              "column": 27
+            },
+            "end": {
+              "line": 17,
+              "column": 55
+            }
+          }
         }
       ],
       "type": "esm",
@@ -41141,12 +41239,19 @@
             "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/table/TableRoleLevelUp.ts"
           },
           "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/common/GameConfig.ts"
+          },
+          "messages": []
         }
       ]
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_ElimLoc.ts": {
       "mTimestamp": {
-        "mtime": 1755792042490.8457,
+        "mtime": 1756050820295.9888,
         "uuid": "043ba4a7-241a-47dd-9ab8-51c46c141c99"
       },
       "chunkId": "70875da124055c16e554c570251b0b4cff34d9b8",
@@ -41295,6 +41400,20 @@
               "column": 46
             }
           }
+        },
+        {
+          "value": "../logic/Logic_game",
+          "resolved": "__unresolved_6",
+          "loc": {
+            "start": {
+              "line": 14,
+              "column": 23
+            },
+            "end": {
+              "line": 14,
+              "column": 44
+            }
+          }
         }
       ],
       "type": "esm",
@@ -41389,12 +41508,19 @@
             "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/common/EventName.ts"
           },
           "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/logic/Logic_game.ts"
+          },
+          "messages": []
         }
       ]
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_Sprite.ts": {
       "mTimestamp": {
-        "mtime": 1755791530630.6348,
+        "mtime": 1756047292798.1355,
         "uuid": "5b919527-f728-46b9-b749-393dbf5913a7"
       },
       "chunkId": "4c76c30df8f7081f17a3cbae0da655805006693f",
@@ -41519,7 +41645,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/game/item/Item_bubble.ts": {
       "mTimestamp": {
-        "mtime": 1755177293216.6375,
+        "mtime": 1756050273956.1104,
         "uuid": "62262119-952c-4d0b-8a9f-c9048b3de399"
       },
       "chunkId": "dc148a1debcebac0fb263b5b5a5e401508baf8dc",
@@ -41628,6 +41754,20 @@
               "column": 44
             }
           }
+        },
+        {
+          "value": "db://oops-framework/module/common/GameComponent",
+          "resolved": "__unresolved_5",
+          "loc": {
+            "start": {
+              "line": 8,
+              "column": 30
+            },
+            "end": {
+              "line": 8,
+              "column": 79
+            }
+          }
         }
       ],
       "type": "esm",
@@ -41699,6 +41839,13 @@
           "resolved": {
             "type": "module",
             "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/logic/Logic_game.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/common/GameComponent.ts"
           },
           "messages": []
         }
@@ -41842,7 +41989,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/game/logic/Logic_game.ts": {
       "mTimestamp": {
-        "mtime": 1755791226993.1758,
+        "mtime": 1756050346639.1416,
         "uuid": "4b229cad-b183-4a27-bf39-56faa427b099"
       },
       "chunkId": "fed61a183d1c75bcf767c7eeac8969b73c49bc6b",
@@ -43941,7 +44088,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/game/ui/LevelBase.ts": {
       "mTimestamp": {
-        "mtime": 1755791254629.3206,
+        "mtime": 1756047269354.2485,
         "uuid": "f5f1d92b-f4fe-4cb6-aeb3-65f9c37195a4"
       },
       "chunkId": "84934a7c56f6011decd4affb97ca6ddd1016ac07",
@@ -44051,6 +44198,20 @@
               "column": 44
             }
           }
+        },
+        {
+          "value": "db://oops-framework/module/common/GameComponent",
+          "resolved": "__unresolved_6",
+          "loc": {
+            "start": {
+              "line": 8,
+              "column": 30
+            },
+            "end": {
+              "line": 8,
+              "column": 79
+            }
+          }
         }
       ],
       "type": "esm",
@@ -44124,12 +44285,19 @@
             "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/logic/Logic_game.ts"
           },
           "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/common/GameComponent.ts"
+          },
+          "messages": []
         }
       ]
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Game.ts": {
       "mTimestamp": {
-        "mtime": 1755790901843.3088,
+        "mtime": 1756051318308.7244,
         "uuid": "b81eead2-4f0b-44d5-80c9-68c99150e925"
       },
       "chunkId": "58c8749e9ce0b277eaf8c15481605010c307a5da",
@@ -44149,11 +44317,11 @@
           "loc": {
             "start": {
               "line": 1,
-              "column": 59
+              "column": 98
             },
             "end": {
               "line": 1,
-              "column": 63
+              "column": 102
             }
           }
         },
@@ -46381,7 +46549,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/gui/layer/LayerManager.ts": {
       "mTimestamp": {
-        "mtime": 1750251101993.9136,
+        "mtime": 1756045952491.1028,
         "uuid": "7ba67e71-1467-47a8-83b2-913cac37312e"
       },
       "chunkId": "43946f7070ded9b8d69d0e8d26cb68e61a5c613e",
@@ -55615,7 +55783,7 @@
     },
     "file:///Users/coco/Documents/creator/slxxx/assets/script/game/ui/UI_Result.ts": {
       "mTimestamp": {
-        "mtime": 1753194088719.9531,
+        "mtime": 1756048086837.2668,
         "uuid": "a8e6aed0-b494-49c5-9ac1-4378b3239fa8"
       },
       "chunkId": "3877d488f182a30b62598c503becf1da7efafb2a",
@@ -55644,16 +55812,58 @@
           }
         },
         {
-          "value": "db://oops-framework/module/common/GameComponent",
+          "value": "db://oops-framework/core/Oops",
           "resolved": "__unresolved_1",
           "loc": {
             "start": {
               "line": 3,
-              "column": 30
+              "column": 21
             },
             "end": {
               "line": 3,
+              "column": 52
+            }
+          }
+        },
+        {
+          "value": "db://oops-framework/module/common/GameComponent",
+          "resolved": "__unresolved_2",
+          "loc": {
+            "start": {
+              "line": 4,
+              "column": 30
+            },
+            "end": {
+              "line": 4,
               "column": 79
+            }
+          }
+        },
+        {
+          "value": "../common/config/GameUIConfig",
+          "resolved": "__unresolved_3",
+          "loc": {
+            "start": {
+              "line": 5,
+              "column": 21
+            },
+            "end": {
+              "line": 5,
+              "column": 52
+            }
+          }
+        },
+        {
+          "value": "../../common/EventName",
+          "resolved": "__unresolved_4",
+          "loc": {
+            "start": {
+              "line": 6,
+              "column": 22
+            },
+            "end": {
+              "line": 6,
+              "column": 46
             }
           }
         }
@@ -55691,7 +55901,28 @@
         {
           "resolved": {
             "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/Oops.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
             "url": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/common/GameComponent.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameUIConfig.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/common/EventName.ts"
           },
           "messages": []
         }
@@ -55784,6 +56015,414 @@
           "resolved": {
             "type": "module",
             "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        }
+      ]
+    },
+    "file:///Users/coco/Documents/creator/slxxx/assets/script/hall/NewComponent.ts": {
+      "mTimestamp": {
+        "mtime": 1755934600904.965,
+        "uuid": "ee9e2057-3760-4e1c-b9b3-5b5e1f8467dd"
+      },
+      "chunkId": "f9ce2ee7b383e3df09a701a9f092e74baa916f29",
+      "imports": [
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc",
+          "loc": {
+            "start": {
+              "line": 1,
+              "column": 44
+            },
+            "end": {
+              "line": 1,
+              "column": 48
+            }
+          }
+        }
+      ],
+      "type": "esm",
+      "resolutions": [
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        }
+      ]
+    },
+    "file:///Users/coco/Documents/creator/slxxx/assets/script/hall/Collect/NewComponent.ts": {
+      "mTimestamp": {
+        "mtime": 1755934600904.965,
+        "uuid": "ee9e2057-3760-4e1c-b9b3-5b5e1f8467dd"
+      },
+      "chunkId": "96f8f1f06ce2af7a323152a5b765824794d07b0d",
+      "imports": [
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc",
+          "loc": {
+            "start": {
+              "line": 1,
+              "column": 44
+            },
+            "end": {
+              "line": 1,
+              "column": 48
+            }
+          }
+        }
+      ],
+      "type": "esm",
+      "resolutions": [
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        }
+      ]
+    },
+    "file:///Users/coco/Documents/creator/slxxx/assets/script/hall/Collect/UI_Collect.ts": {
+      "mTimestamp": {
+        "mtime": 1755939294634.6516,
+        "uuid": "ee9e2057-3760-4e1c-b9b3-5b5e1f8467dd"
+      },
+      "chunkId": "6c3222f820ca8835544bd331676e5a4e414b1312",
+      "imports": [
+        {
+          "value": "cce:/internal/code-quality/cr.mjs",
+          "resolved": "__unresolved_0"
+        },
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc",
+          "loc": {
+            "start": {
+              "line": 1,
+              "column": 44
+            },
+            "end": {
+              "line": 1,
+              "column": 48
+            }
+          }
+        },
+        {
+          "value": "db://oops-framework/core/Oops",
+          "resolved": "__unresolved_1",
+          "loc": {
+            "start": {
+              "line": 2,
+              "column": 21
+            },
+            "end": {
+              "line": 2,
+              "column": 52
+            }
+          }
+        },
+        {
+          "value": "db://oops-framework/module/common/GameComponent",
+          "resolved": "__unresolved_2",
+          "loc": {
+            "start": {
+              "line": 3,
+              "column": 30
+            },
+            "end": {
+              "line": 3,
+              "column": 79
+            }
+          }
+        },
+        {
+          "value": "../../game/common/config/GameUIConfig",
+          "resolved": "__unresolved_3",
+          "loc": {
+            "start": {
+              "line": 4,
+              "column": 21
+            },
+            "end": {
+              "line": 4,
+              "column": 60
+            }
+          }
+        }
+      ],
+      "type": "esm",
+      "resolutions": [
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/code-quality/cr.mjs"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/Oops.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/common/GameComponent.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameUIConfig.ts"
+          },
+          "messages": []
+        }
+      ]
+    },
+    "file:///Users/coco/Documents/creator/slxxx/assets/script/common/Globel.ts": {
+      "mTimestamp": {
+        "mtime": 1755935050956.5093,
+        "uuid": "20bc53fc-55d5-47ad-adae-f05da122355f"
+      },
+      "chunkId": "588e99a2f0f06be18a0772cfd62f938b41ebc9e8",
+      "imports": [
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc",
+          "loc": {
+            "start": {
+              "line": 1,
+              "column": 44
+            },
+            "end": {
+              "line": 1,
+              "column": 48
+            }
+          }
+        }
+      ],
+      "type": "esm",
+      "resolutions": [
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        }
+      ]
+    },
+    "file:///Users/coco/Documents/creator/slxxx/assets/script/hall/UI/UI_Hall.ts": {
+      "mTimestamp": {
+        "mtime": 1756047876450.718,
+        "uuid": "e8973462-58f9-464d-91cc-33a4df20db8c"
+      },
+      "chunkId": "f1e792a1124b1cb14e9da64926eb8503dfc0813a",
+      "imports": [
+        {
+          "value": "cce:/internal/code-quality/cr.mjs",
+          "resolved": "__unresolved_0"
+        },
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc"
+        },
+        {
+          "value": "cc",
+          "loc": {
+            "start": {
+              "line": 1,
+              "column": 51
+            },
+            "end": {
+              "line": 1,
+              "column": 55
+            }
+          }
+        },
+        {
+          "value": "db://oops-framework/core/Oops",
+          "resolved": "__unresolved_1",
+          "loc": {
+            "start": {
+              "line": 2,
+              "column": 21
+            },
+            "end": {
+              "line": 2,
+              "column": 52
+            }
+          }
+        },
+        {
+          "value": "db://oops-framework/module/common/GameComponent",
+          "resolved": "__unresolved_2",
+          "loc": {
+            "start": {
+              "line": 3,
+              "column": 30
+            },
+            "end": {
+              "line": 3,
+              "column": 79
+            }
+          }
+        },
+        {
+          "value": "../../game/common/config/GameUIConfig",
+          "resolved": "__unresolved_3",
+          "loc": {
+            "start": {
+              "line": 4,
+              "column": 21
+            },
+            "end": {
+              "line": 4,
+              "column": 60
+            }
+          }
+        }
+      ],
+      "type": "esm",
+      "resolutions": [
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/code-quality/cr.mjs"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "cce:/internal/x/cc"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/core/Oops.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/extensions/oops-plugin-framework/assets/module/common/GameComponent.ts"
+          },
+          "messages": []
+        },
+        {
+          "resolved": {
+            "type": "module",
+            "url": "file:///Users/coco/Documents/creator/slxxx/assets/script/game/common/config/GameUIConfig.ts"
           },
           "messages": []
         }

@@ -5,14 +5,15 @@ import Item_Sprite from "../item/Item_Sprite";
 import { oops } from "db://oops-framework/core/Oops";
 import { ElimLocColor } from "../../common/GameConfig";
 import Logic_Game from "../logic/Logic_game";
+import { GameComponent } from "db://oops-framework/module/common/GameComponent";
 
 const { ccclass, property, inspector } = _decorator;
 
 @ccclass
-export default class LevelBase extends Component {
+export default class LevelBase extends GameComponent {
 
     @property(Node)
-    node_BubbleRoot: Node = new Node();
+    node_BubbleRoot: Node = null;
 
     private _totalLayer: number = 0;
     get totalLayer() {
@@ -27,7 +28,7 @@ export default class LevelBase extends Component {
     private _currentShowLayer: number = 3;
 
     protected onLoad(): void {
-        this._initlayer();
+
     }
 
     protected start(): void {
@@ -37,7 +38,7 @@ export default class LevelBase extends Component {
     public init() {
         let allSp = this.node.getComponentsInChildren(Item_Sprite);
         let size = allSp.length;
-        if (size % 2 != 0) { oops.gui.toast('请设置整数个泡泡') }
+        if (size % 2 != 0) { oops.gui.toast(`请设置整数个泡泡 , 当前泡泡为${size}个`) }
         let allColor = [];
         for (let i = 0; i < size / 2; i++) {
             let enumValue = Object.values(ElimLocColor);
@@ -52,6 +53,7 @@ export default class LevelBase extends Component {
             allSp[i].init(allColor[i]);
         }
 
+        this._initlayer();
     }
 
     // 初始化气泡层
@@ -69,7 +71,8 @@ export default class LevelBase extends Component {
         children?.forEach((child, index) => {
             let cmp = child.getComponent(Item_bubble);
             cmp && (cmp.layer = layer);
-        })
+            cmp.init();
+        });
         let show = layer < this._currentShowLayer;
         layerRoot.active = show;
     }

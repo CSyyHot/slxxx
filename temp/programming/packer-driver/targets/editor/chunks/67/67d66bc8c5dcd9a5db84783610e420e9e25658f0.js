@@ -1,7 +1,7 @@
-System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5", "__unresolved_6", "__unresolved_7", "__unresolved_8", "__unresolved_9"], function (_export, _context) {
+System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5", "__unresolved_6", "__unresolved_7", "__unresolved_8", "__unresolved_9", "__unresolved_10"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, sys, oops, JsonUtil, ecs, CCVMParentComp, GameEvent, UIID, smc, TableRoleJob, TableRoleLevelUp, _dec, _dec2, _class, _crd, ccclass, property, LoadingViewComp;
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, sys, oops, JsonUtil, ecs, CCVMParentComp, GameEvent, UIID, smc, TableRoleJob, TableRoleLevelUp, BundleName, _dec, _dec2, _class, _crd, ccclass, property, LoadingViewComp;
 
   function _reportPossibleCrUseOfoops(extras) {
     _reporterNs.report("oops", "../../../../../extensions/oops-plugin-framework/assets/core/Oops", _context.meta, extras);
@@ -39,6 +39,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
     _reporterNs.report("TableRoleLevelUp", "../../common/table/TableRoleLevelUp", _context.meta, extras);
   }
 
+  function _reportPossibleCrUseOfBundleName(extras) {
+    _reporterNs.report("BundleName", "../../../common/GameConfig", _context.meta, extras);
+  }
+
   return {
     setters: [function (_unresolved_) {
       _reporterNs = _unresolved_;
@@ -66,6 +70,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       TableRoleJob = _unresolved_9.TableRoleJob;
     }, function (_unresolved_10) {
       TableRoleLevelUp = _unresolved_10.TableRoleLevelUp;
+    }, function (_unresolved_11) {
+      BundleName = _unresolved_11.BundleName;
     }],
     execute: function () {
       _crd = true;
@@ -126,7 +132,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
               error: Error()
             }), oops) : oops).gui.open((_crd && UIID === void 0 ? (_reportPossibleCrUseOfUIID({
               error: Error()
-            }), UIID) : UIID).UI_Game);
+            }), UIID) : UIID).UI_Hall);
           }, 500);
         }
 
@@ -198,6 +204,11 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
             error: Error()
           }), oops) : oops).res.loadDir("game", this.onProgressCallback.bind(this), this.onCompleteCallback.bind(this));
+          (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
+            error: Error()
+          }), oops) : oops).res.loadDir((_crd && BundleName === void 0 ? (_reportPossibleCrUseOfBundleName({
+            error: Error()
+          }), BundleName) : BundleName).Home, '');
         }
         /** 加载进度事件 */
 

@@ -1,7 +1,7 @@
 System.register(["cc"], function (_export, _context) {
   "use strict";
 
-  var _cclegacy, _crd, ElimLocColor, Local_Key;
+  var _cclegacy, _crd, ElimLocColor, Local_Key, BundleName;
 
   return {
     setters: [function (_cc) {
@@ -29,6 +29,12 @@ System.register(["cc"], function (_export, _context) {
       _export("Local_Key", Local_Key = /*#__PURE__*/function (Local_Key) {
         Local_Key["bLocal_Shake"] = "bLocal_Shake";
         return Local_Key;
+      }({}));
+
+      _export("BundleName", BundleName = /*#__PURE__*/function (BundleName) {
+        BundleName["Game"] = "game";
+        BundleName["Home"] = "home";
+        return BundleName;
       }({}));
 
       _cclegacy._RF.pop();

@@ -1,7 +1,7 @@
-System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5"], function (_export, _context) {
+System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__unresolved_3", "__unresolved_4", "__unresolved_5", "__unresolved_6"], function (_export, _context) {
   "use strict";
 
-  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Component, Node, Item_bubble, Item_Sprite, oops, ElimLocColor, Logic_Game, _dec, _class, _class2, _descriptor, _crd, ccclass, property, inspector, LevelBase;
+  var _reporterNs, _cclegacy, __checkObsolete__, __checkObsoleteInNamespace__, _decorator, Node, Item_bubble, Item_Sprite, oops, ElimLocColor, Logic_Game, GameComponent, _dec, _class, _class2, _descriptor, _crd, ccclass, property, inspector, LevelBase;
 
   function _initializerDefineProperty(target, property, descriptor, context) { if (!descriptor) return; Object.defineProperty(target, property, { enumerable: descriptor.enumerable, configurable: descriptor.configurable, writable: descriptor.writable, value: descriptor.initializer ? descriptor.initializer.call(context) : void 0 }); }
 
@@ -29,6 +29,10 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
     _reporterNs.report("Logic_Game", "../logic/Logic_game", _context.meta, extras);
   }
 
+  function _reportPossibleCrUseOfGameComponent(extras) {
+    _reporterNs.report("GameComponent", "db://oops-framework/module/common/GameComponent", _context.meta, extras);
+  }
+
   return {
     setters: [function (_unresolved_) {
       _reporterNs = _unresolved_;
@@ -37,7 +41,6 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       __checkObsolete__ = _cc.__checkObsolete__;
       __checkObsoleteInNamespace__ = _cc.__checkObsoleteInNamespace__;
       _decorator = _cc._decorator;
-      Component = _cc.Component;
       Node = _cc.Node;
     }, function (_unresolved_2) {
       Item_bubble = _unresolved_2.default;
@@ -49,6 +52,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
       ElimLocColor = _unresolved_5.ElimLocColor;
     }, function (_unresolved_6) {
       Logic_Game = _unresolved_6.default;
+    }, function (_unresolved_7) {
+      GameComponent = _unresolved_7.GameComponent;
     }],
     execute: function () {
       _crd = true;
@@ -65,7 +70,9 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
         inspector
       } = _decorator);
 
-      _export("default", LevelBase = (_dec = property(Node), ccclass(_class = (_class2 = class LevelBase extends Component {
+      _export("default", LevelBase = (_dec = property(Node), ccclass(_class = (_class2 = class LevelBase extends (_crd && GameComponent === void 0 ? (_reportPossibleCrUseOfGameComponent({
+        error: Error()
+      }), GameComponent) : GameComponent) {
         constructor() {
           super(...arguments);
 
@@ -84,9 +91,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           this._totalLayer = value;
         }
 
-        onLoad() {
-          this._initlayer();
-        }
+        onLoad() {}
 
         start() {}
 
@@ -99,7 +104,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           if (size % 2 != 0) {
             (_crd && oops === void 0 ? (_reportPossibleCrUseOfoops({
               error: Error()
-            }), oops) : oops).gui.toast('请设置整数个泡泡');
+            }), oops) : oops).gui.toast("\u8BF7\u8BBE\u7F6E\u6574\u6570\u4E2A\u6CE1\u6CE1 , \u5F53\u524D\u6CE1\u6CE1\u4E3A" + size + "\u4E2A");
           }
 
           var allColor = [];
@@ -122,6 +127,8 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
           for (var _i = 0; _i < allSp.length; _i++) {
             allSp[_i].init(allColor[_i]);
           }
+
+          this._initlayer();
         } // 初始化气泡层
 
 
@@ -142,6 +149,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
               error: Error()
             }), Item_bubble) : Item_bubble);
             cmp && (cmp.layer = layer);
+            cmp.init();
           });
           var show = layer < this._currentShowLayer;
           layerRoot.active = show;
@@ -196,7 +204,7 @@ System.register(["__unresolved_0", "cc", "__unresolved_1", "__unresolved_2", "__
         enumerable: true,
         writable: true,
         initializer: function initializer() {
-          return new Node();
+          return null;
         }
       })), _class2)) || _class));
 

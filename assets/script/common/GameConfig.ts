@@ -16,3 +16,8 @@ export enum ElimLocColor {
 export enum Local_Key{
     bLocal_Shake = 'bLocal_Shake', //是否震动开关
 }
+
+export enum BundleName{
+    Game = 'game',
+    Home = 'home',
+}

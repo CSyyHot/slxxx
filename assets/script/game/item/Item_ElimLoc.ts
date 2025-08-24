@@ -11,6 +11,7 @@ import Item_Sprite from "./Item_Sprite";
 import { tween } from "cc";
 import { oops } from "db://oops-framework/core/Oops";
 import EventName from "../../common/EventName";
+import Logic_Game from "../logic/Logic_game";
 
 const { ccclass, property, inspector } = _decorator;
 
@@ -31,6 +32,8 @@ export default class Item_ElimLoc extends GameComponent {
     private m_color: ElimLocColor = ElimLocColor.None;
 
     private m_colorList: ElimLocColor[] = [];
+
+    private m_spList: Item_Sprite[] = [];
 
     private m_Tween: Tween = null;
 
@@ -68,6 +71,7 @@ export default class Item_ElimLoc extends GameComponent {
         // this.m_Tween && this.m_Tween.stop();
         this.root.addChild(i_sp.node);
         i_sp.node.setPosition(location);
+        if(Logic_Game._isOver) return;
         if (this.type == ElimLocType.common) {
             this._playCommonCollision();
         }
@@ -86,6 +90,25 @@ export default class Item_ElimLoc extends GameComponent {
         } else {
             this.m_colorList.push(color);
             return this.m_colorList.length;
+        }
+    }
+
+    public checkCanEngergy(color) {
+        let sublist = this.m_colorList.filter((value) => {
+            return value != ElimLocColor.None
+        })
+        let isFull = sublist.length >= this.locationNode.children.length;
+        if (isFull) return false;
+
+        if (this.type == ElimLocType.unlock) {
+            if (this.m_colorList.indexOf(color) != -1) {
+                return true;
+            }
+        }
+        else if (this.type == ElimLocType.common) {
+            if (this.m_colorList.indexOf(color) != -1) {
+                return true;
+            }
         }
     }
 
@@ -139,6 +162,19 @@ export default class Item_ElimLoc extends GameComponent {
         }
 
         return location;
+    }
+
+    public refresh() {
+        this.m_colorList = [];
+        for (let i = this.root.children.length - 1; i >= 0; i--) {
+            let child = this.root.children[i];
+            // 先从父节点移除
+            child.removeFromParent();
+            // 如果有对象池，回收到对象池
+            oops.pool.put(child);
+            // 或者直接销毁
+            // child.destroy();
+        }
     }
 
     public getLocationForIndex(index: number) {
